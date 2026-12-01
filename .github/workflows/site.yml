@@ -21,16 +21,23 @@ jobs:
   lint:
     name: Lint
     runs-on: ubuntu-24.04
+    outputs:
+      build_changed: ${{ steps.changes.outputs.build_changed }}
     steps:
       - name: Check out Python sources
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          fetch-depth: ${{ github.event_name == 'pull_request' && 2 || 1 }}
           sparse-checkout: |
             .github
             src
             stubs
             tests
           persist-credentials: false
+      - name: Detect archive build changes
+        id: changes
+        if: ${{ github.event_name == 'pull_request' }}
+        run: python3 .github/scripts/detect-build-changes.py >> "$GITHUB_OUTPUT"
       - name: Set up uv
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
@@ -88,7 +95,12 @@ jobs:
   plan:
     name: Build pull request
     needs: [lint, test]
-    if: ${{ github.repository == 'maxmakesmagic/ormos' && github.event_name == 'pull_request' }}
+    if: >-
+      ${{
+        github.repository == 'maxmakesmagic/ormos' &&
+        github.event_name == 'pull_request' &&
+        needs.lint.outputs.build_changed == 'true'
+      }}
     runs-on: >-
       ${{
         (github.event.pull_request.head.repo.full_name == github.repository &&
@@ -125,24 +137,6 @@ jobs:
             ${{ runner.temp }}/upload-plan/upload.ndjson
             ${{ runner.temp }}/upload-plan/removed.ndjson
           if-no-files-found: ignore
-          retention-days: 7
-      - name: Record candidate inventory
-        id: inventory
-        if: >-
-          ${{
-            github.event.pull_request.head.repo.full_name != github.repository ||
-            github.event.pull_request.user.login == 'dependabot[bot]'
-          }}
-        run: >-
-          uv run --locked --no-sync ormos-inventory
-          --site "$RUNNER_TEMP/site" --output "$RUNNER_TEMP/candidate.ndjson"
-      - name: Save candidate inventory
-        if: ${{ steps.inventory.outcome == 'success' }}
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: candidate-inventory-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/candidate.ndjson
-          if-no-files-found: error
           retention-days: 7
 
   deploy:
