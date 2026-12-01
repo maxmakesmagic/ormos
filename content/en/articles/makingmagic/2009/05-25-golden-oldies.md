@@ -120,7 +120,7 @@ After much thinking, it dawned on me that black and green were the two colors th
 
 That's when I came up with the idea that the card could be an enchantment that allowed you to turn any card in your hand into a ritual. This way the mana was both temporary (in that you only got it the turn you sacrificed the card) and permanent (in that the enchantment stuck around allowing you to reuse it). Little did I know what a can of worms I had opened up.
 
-The one last design note is that if I were designing the card today, I would have allowed the choice of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) in addition to ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) and ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif).
+The one last design note is that if I were designing the card today, I would have allowed the choice of ![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg) in addition to ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) and ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg).
 
 ### [Dracoplasm](https://web.archive.org/web/20090525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dracoplasm) (*Tempest*)
 

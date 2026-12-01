@@ -242,11 +242,11 @@ Many of these cards didn’t start out in this category. Both [Ravenous Baloth](
 The other interesting story is [Voidmage Prodigy](https://web.archive.org/web/20021014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidmage+Prodigy). Kai Budde’s original submission from winning last year's **Magic** Invitational was:
 
 **Wisedrafter's Will**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)  
 Enchantment  
 Opponents play with their hands revealed.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), Sacrifice Wisedrafter's Will: Draw a card.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), Sacrifice Wisedrafter's Will: Counter target spell.
+![Blue mana](/assets/mana/blue.svg), Sacrifice Wisedrafter's Will: Draw a card.  
+![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg), Sacrifice Wisedrafter's Will: Counter target spell.
 
 One of the challenges of R&D has with the Invitational card is to maintain the spirit of the original while keeping the card balanced and synergistic with the current block. Randy and I talked with Kai about the advantages of making the card a creature. Many past Invitational winners have talked about the fun of beating down an opponent with their cards. Also, creatures are far easier to make iconic and the Invitational winner’s card is important enough that we want to make it as iconic as possible.
 

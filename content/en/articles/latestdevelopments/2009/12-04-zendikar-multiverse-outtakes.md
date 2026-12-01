@@ -222,7 +222,7 @@ This guy's first tentative name was "Abducting [Gomazoa](https://web.archive.org
 >  GM 1/8: Let's not underestimate the appeal of feldon's cane. Could this cost "U" so that it compares better to ole' feldy?  
 >  AF 1/26: Was 1U. Test!
 
-Aaron's request that we test this at ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) was, as you might guess, not serious. We all knew the card would be fine at either cost. 
+Aaron's request that we test this at ![Blue mana](/assets/mana/blue.svg) was, as you might guess, not serious. We all knew the card would be fine at either cost. 
 
 **[Hedron Crab](https://web.archive.org/web/20091204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crab)**
 

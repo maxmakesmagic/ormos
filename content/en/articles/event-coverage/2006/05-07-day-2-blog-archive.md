@@ -97,20 +97,20 @@ render_recovery:
 
 かたや、プロツアー・サンデーを二回経験している世界屈指のリミテッダー 。今一人も、日本人としてはじめてプロツアー王者に輝いた名手なのである。
 
-**黒田**：![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
-**大礒**：![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)
+**黒田**：![Green mana](/assets/mana/green.svg)![Black mana](/assets/mana/black.svg)![White mana](/assets/mana/white.svg)  
+**大礒**：![White mana](/assets/mana/white.svg)![Red mana](/assets/mana/red.svg)![Blue mana](/assets/mana/blue.svg)
 
 ### Game 1
 
 緑黒白（黒田）と青白赤（大礒）の対決。ラヴニカブロックのリミテッド戦では一般的なことだが、彼らはともに三色のマナベースで戦っている。そして、これもまたよくあることなのだが、色マナをきちんと揃えることが出来るかどうか、というのがこの緒戦の大きなポイントとなった。
 
-先手をとった黒田 正城は2ターン目に《水辺の蜘蛛/[Aquastrand Spider](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquastrand+Spider)》召喚、3ターン目に《破滅の印章/[Seal of Doom](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Doom)》設置、5ターン目に《仮面の工作員/[Agent of Masks](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Masks)》という具合に綺麗に![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)のマナを確保。
+先手をとった黒田 正城は2ターン目に《水辺の蜘蛛/[Aquastrand Spider](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquastrand+Spider)》召喚、3ターン目に《破滅の印章/[Seal of Doom](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Doom)》設置、5ターン目に《仮面の工作員/[Agent of Masks](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Masks)》という具合に綺麗に![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)のマナを確保。
 
-対する大礒 正嗣も2ターン目に《検分するスプライト/[Surveilling Sprite](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surveilling+Sprite)》、3ターン目に《魂誓いの陪審/[Soulsworn Jury](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulsworn+Jury)》、5ターン目に《ボロスのギルド魔道士/[Boros Guildmage](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Guildmage)》という具合にクリーチャーこそ展開できたのだが……マナベースは![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)の2色しか供給してくれない。
+対する大礒 正嗣も2ターン目に《検分するスプライト/[Surveilling Sprite](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surveilling+Sprite)》、3ターン目に《魂誓いの陪審/[Soulsworn Jury](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulsworn+Jury)》、5ターン目に《ボロスのギルド魔道士/[Boros Guildmage](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Guildmage)》という具合にクリーチャーこそ展開できたのだが……マナベースは![Blue mana](/assets/mana/blue.svg)![White mana](/assets/mana/white.svg)の2色しか供給してくれない。
 
 大礒は上空からのダメージレースを仕掛け、ならば、と、黒田も《印章》で1/4《陪審》を除去して殴り返しにかかるという展開となり、お互いが6ターン目に3/3飛行の《議事会の乗馬兵/[Conclave Equenaut](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conclave+Equenaut)》を召喚しあった。
 
-クリーチャーをある程度ならべることはできてはいるものの、依然として欠如したままの![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)。大礒の動きは本調子とは言い難い状態。そこに黒田はゴルガリ＝ギルドの誇る《禿鷹ゾンビ/[Vulturous Zombie](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulturous+Zombie)》を召喚し、手札から《屈辱/[Mortify](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify)》、《すがりつく闇/[Clinging Darkness](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clinging+Darkness)》と除去スペルを連打してこれをみるみるうちに巨大化させる。
+クリーチャーをある程度ならべることはできてはいるものの、依然として欠如したままの![Red mana](/assets/mana/red.svg)。大礒の動きは本調子とは言い難い状態。そこに黒田はゴルガリ＝ギルドの誇る《禿鷹ゾンビ/[Vulturous Zombie](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulturous+Zombie)》を召喚し、手札から《屈辱/[Mortify](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify)》、《すがりつく闇/[Clinging Darkness](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clinging+Darkness)》と除去スペルを連打してこれをみるみるうちに巨大化させる。
 
 かくて、巨大なモンスターの召喚と敵陣のクリーチャーの除去という緑黒系デッキの王道パターンを完成させ、プロツアー神戸チャンピオンが貴重な白星を先行させた。
 
@@ -955,7 +955,7 @@ Olivierは4マナの「移植」クリーチャー《細胞質の根の血族/[C
 
  
 
-予選二日目の見事な追い上げによって最終順位を19位にまでもってきた若き鬼才のデッキリストで注目してもらいたいのは、そのマナベースだ。![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)すべての色を供給可能という脅威の土地ラインナップであり、それをバックボーンに彼は4枚の、4種類のギルド魔道士をデッキに搭載しているのである。
+予選二日目の見事な追い上げによって最終順位を19位にまでもってきた若き鬼才のデッキリストで注目してもらいたいのは、そのマナベースだ。![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)すべての色を供給可能という脅威の土地ラインナップであり、それをバックボーンに彼は4枚の、4種類のギルド魔道士をデッキに搭載しているのである。
 
 実際に八十岡のマルチカラーストラテジーは大成功をおさめており、彼が意図したデッキ（上記のようなもの）を組み上げた場合はすべからく3連勝を飾っている。
 
@@ -1031,7 +1031,7 @@ Olivierは4マナの「移植」クリーチャー《細胞質の根の血族/[C
 
 ![Scab-Clan Mauler](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scab-Clan+Mauler)
 
-森がプラハで実行した「赤緑純正2色作戦」に関していえば、実際にギルドパクトで「狂喜」というシステムを活かすためには第１パックの頃から仕込み――たとえば、![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)3/3として《瘡蓋族のやっかい者/[Scab-Clan Mauler](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Mauler)》を機能させるために1マナの優良アタッカーをしっかり確保するとか――をしておく必要があり、自分自身が赤緑のカードをしっかりとおさえておけば、逆サイドから十分なカードが流れてくるという計算が見込める。
+森がプラハで実行した「赤緑純正2色作戦」に関していえば、実際にギルドパクトで「狂喜」というシステムを活かすためには第１パックの頃から仕込み――たとえば、![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)3/3として《瘡蓋族のやっかい者/[Scab-Clan Mauler](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Mauler)》を機能させるために1マナの優良アタッカーをしっかり確保するとか――をしておく必要があり、自分自身が赤緑のカードをしっかりとおさえておけば、逆サイドから十分なカードが流れてくるという計算が見込める。
 
 もっとも、八十岡のやり方がどうとか、森の方法論がどうとか言いたいのではない。なぜなら、彼らは彼らのやり方でともに成功しているからだ。
 

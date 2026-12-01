@@ -120,7 +120,7 @@ The reason I'm showing this in my column today is twofold. First, I know that th
 
 4.  The creative choices highlighted in the pack are representative of the creative choices made in the set, meaning that these cards are not examples of single exceptions in *Shadowmoor*. If you see it here, you will see similar flavor choices elsewhere.
 
-**#2 – The mana symbols on Beseech the Queen are half a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) and half a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif).** Yes, this is a new twist on hybrid. (And in other ways it isn't at all—but more on that during Beseech the Queen Week.) No, I'm not going to tell you how it works (although common sense should help). How does one figure out the converted mana cost of it and other cards like it (yes, there's more)? Don't worry, it's written on the card.
+**#2 – The mana symbols on Beseech the Queen are half a ![2 generic mana](/assets/mana/colorless2.svg) and half a ![Black mana](/assets/mana/black.svg).** Yes, this is a new twist on hybrid. (And in other ways it isn't at all—but more on that during Beseech the Queen Week.) No, I'm not going to tell you how it works (although common sense should help). How does one figure out the converted mana cost of it and other cards like it (yes, there's more)? Don't worry, it's written on the card.
 
 ...Okay, okay, it's six. You can stop the email bombing now.
 

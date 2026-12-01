@@ -481,7 +481,7 @@ associated_pages:
 
 **[Scathe Zombies](https://web.archive.org/web/20050725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scathe+Zombies)**: I'm the poster child for “under the radar”.
 
-**[Shatter](https://web.archive.org/web/20050725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)**: The secret to my game is to suck early. But no so much that no one will play you. If I had cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), I'd have been gone many sets ago.
+**[Shatter](https://web.archive.org/web/20050725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)**: The secret to my game is to suck early. But no so much that no one will play you. If I had cost ![Red mana](/assets/mana/red.svg), I'd have been gone many sets ago.
 
 **[Stone Rain](https://web.archive.org/web/20050725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain)**: The key to this game is being short and simple. Three words!
 

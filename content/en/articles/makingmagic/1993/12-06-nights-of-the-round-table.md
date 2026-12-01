@@ -194,7 +194,7 @@ Before I let you go for today, I have a few more little teasers about *Arabian N
 
 *   A land that can kill creatures  
 
-*   A 0/1 creature with a casting cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) that will be played  
+*   A 0/1 creature with a casting cost of ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) that will be played  
 
 *   A card for your elephant deck  
 

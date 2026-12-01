@@ -57,8 +57,8 @@ render_recovery:
 
 そんな正念場で、浅原晃は古くからツアーで活躍しているMattias Jrstedtと対戦することとなった。双方ともに《魔の魅惑/[Aluren](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)》デッキだが、基本となっているカラーコンビネーションは･･･
 
-**浅原：**![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
-**Mattias：**![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)
+**浅原：**![White mana](/assets/mana/white.svg)![Green mana](/assets/mana/green.svg)![Black mana](/assets/mana/black.svg)  
+**Mattias：**![Blue mana](/assets/mana/blue.svg)![Green mana](/assets/mana/green.svg)![Black mana](/assets/mana/black.svg)
 
 と大きく異なっている。
 

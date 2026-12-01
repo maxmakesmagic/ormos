@@ -87,12 +87,12 @@ render_recovery: []
 It may not be possible to put the Wish card into your sideboard (for example, if you used [Mirari](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) to copy a Wish). If this situation occurs, your sideboard will contain only fourteen cards for the rest of the game; this is legal. Just make sure your sideboard has fifteen cards in it at the start of the next game you play.
 
 **2)** **[Vengeful Dreams](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Dreams) and [Riftstone Portal](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftstone+Portal)**  
-[Vengeful Dreams](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Dreams) has a mana cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) and an additional cost of discarding any number of cards from your hand. As long as [Riftstone Portal](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftstone+Portal) is in your graveyard, lands you control have ": Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) to your mana pool." Rule 409.1f of the **Magic®** Comprehensive Rules has changed; it now states that you must have enough mana in your mana pool before you pay **any** costs of that spell or ability (see RULES CHANGES). This means that you can't play [Vengeful Dreams](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Dreams) if you have only mountains in play. You must have ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) in your mana pool before you discard cards to pay for [Vengeful Dreams](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Dreams).  
+[Vengeful Dreams](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Dreams) has a mana cost of ![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) and an additional cost of discarding any number of cards from your hand. As long as [Riftstone Portal](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftstone+Portal) is in your graveyard, lands you control have ": Add ![Green mana](/assets/mana/green.svg) or ![White mana](/assets/mana/white.svg) to your mana pool." Rule 409.1f of the **Magic®** Comprehensive Rules has changed; it now states that you must have enough mana in your mana pool before you pay **any** costs of that spell or ability (see RULES CHANGES). This means that you can't play [Vengeful Dreams](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Dreams) if you have only mountains in play. You must have ![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) in your mana pool before you discard cards to pay for [Vengeful Dreams](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Dreams).  
   
 **3)** **[Aluren](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) and Morph**  
-[Aluren](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) and the morph ability both give players alternative ways to play creatures. [Aluren](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) reads, "Any player may play creature cards with converted mana cost 3 or less without paying their mana cost any time he or she could play an instant." A creature spell with the morph ability may be played face down by paying ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif) rather than its mana cost.
+[Aluren](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) and the morph ability both give players alternative ways to play creatures. [Aluren](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) reads, "Any player may play creature cards with converted mana cost 3 or less without paying their mana cost any time he or she could play an instant." A creature spell with the morph ability may be played face down by paying ![3 generic mana](/assets/mana/colorless3.svg) rather than its mana cost.
 
-[Aluren](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) and the morph mechanic are mutually exclusive; you can't apply both to the same spell. When you want to play a spell, you determine the way in which you want to play it. You can either play the creature spell "as an instant for free" or play it face down for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), but you can't do both. (Note that since [Aluren](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) modifies the rule for **when** you can play the creature spell, its effect applies **before** the spell is put onto the stack. [Aluren](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) doesn't just apply during the paying of costs (rule 409.1f). It modifies the whole process of playing the spell.)
+[Aluren](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) and the morph mechanic are mutually exclusive; you can't apply both to the same spell. When you want to play a spell, you determine the way in which you want to play it. You can either play the creature spell "as an instant for free" or play it face down for ![3 generic mana](/assets/mana/colorless3.svg), but you can't do both. (Note that since [Aluren](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) modifies the rule for **when** you can play the creature spell, its effect applies **before** the spell is put onto the stack. [Aluren](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) doesn't just apply during the paying of costs (rule 409.1f). It modifies the whole process of playing the spell.)
 
 **4)** **[Aquamoeba](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) and Rule 418.3c**  
  (Warning: This section is guru-level stuff.) Rule 418.3c used to cover "variable effects," but that rule has been clarified. Here's the new version of the rule:
@@ -114,32 +114,32 @@ Example 2: I have [Aquamoeba](https://web.archive.org/web/20021018000000/https:/
  The *Invasion* cards [Bend or Break](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bend+or+Break), [Death or Glory](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+or+Glory), [Do or Die](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Do+or+Die), [Fact or Fiction](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction), [Fight or Flight](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fight+or+Flight), and [Stand or Fall](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stand+or+Fall) used the phrase "separate . . . into two face-up piles." That wording results in a confusing interaction with face-down creatures. The word "face-up" should be removed. The cards in the piles remain face up or face down as appropriate. This change will be included in the Oracle™ update published in conjunction with the *Legions™* set, but the new wordings are effective immediately.
 
 [Bend or Break](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bend+or+Break)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Each player separates all land cards he or she controls into two piles. For each player, an opponent chooses a pile. Destroy all lands in the chosen piles. Tap all lands in the other piles.
 
 [Death or Glory](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+or+Glory)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg)  
  Sorcery  
  Separate all creature cards in your graveyard into two piles. Remove the pile of an opponent's choice from the game and return the other to play.
 
 [Do or Die](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Do+or+Die)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Separate all creatures target player controls into two piles. Destroy all creatures in the pile of that player's choice. They can't be regenerated.
 
 [Fact or Fiction](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Reveal the top five cards of your library. An opponent separates those cards into two piles. Put one pile into your hand and the other into your graveyard.
 
 [Fight or Flight](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fight+or+Flight)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  At the beginning of each opponent's combat phase, separate all creatures that player controls into two piles. Only creatures in the pile of his or her choice may attack this turn.
 
 [Stand or Fall](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stand+or+Fall)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Enchantment  
  At the beginning of your combat phase, separate all creatures defending player controls into two piles. Only creatures in the pile of that player's choice may block this turn.
 
@@ -157,20 +157,20 @@ In Japanese, the card [Mobilization](https://web.archive.org/web/20021018000000/
  The three *Apocalypse™* cards that refer to Flagbearers have been functionally changed. Their previous wordings did not work when combined with the *Onslaught* card [Artificial Evolution](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificial+Evolution).
 
 [Coalition Flag](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Flag)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)  
  Enchant Creature  
  Coalition Flag can enchant only a creature you control.  
  Enchanted creature's type is Flagbearer.  
  Whenever a spell or ability an opponent controls is put onto the stack, if that spell or ability could target a Flagbearer in play but doesn't, that opponent changes one of its targets to a Flagbearer.
 
 [Coalition Honor Guard](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Honor+Guard)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Creature –- Flagbearer  
  2/4  
  Whenever a spell or ability an opponent controls is put onto the stack, if that spell or ability could target a Flagbearer in play but doesn't, that opponent changes one of its targets to a Flagbearer.
 
 [Standard Bearer](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standard+Bearer)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
  Creature –- Flagbearer  
  1/1  
  Whenever a spell or ability an opponent controls is put onto the stack, if that spell or ability could target a Flagbearer in play but doesn't, that opponent changes one of its targets to a Flagbearer.
@@ -184,26 +184,26 @@ The interactions between the Flagbearers and certain cards has changed:
  The previous wording of [Camouflage](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Camouflage) turned creatures in play face down. [Camouflage](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Camouflage)'s new wording produces the same results as its old wording, without the need for turning creatures face down.
 
 [Camouflage](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Camouflage)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![Green mana](/assets/mana/green.svg)  
  Instant  
  Play Camouflage only during the declare attackers step.  
  This turn, instead of declaring blockers, the defending player chooses any number of creatures he or she controls and divides them into a number of piles equal to the number of attacking creatures. Assign each pile to a different attacking creature at random, and any creatures in that pile that can block the creature do so. *(Piles can be empty)*
 
 **6)** **[Illusionary Mask](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask)**  
- Due to the introduction of the morph mechanic, [Illusionary Mask](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask)'s wording has changed. [Illusionary Mask](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask)'s ability functions a lot like creatures with morph, but it uses named counters to mark the creature (unless that creature has a printed mana cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif), of course). The face-down creatures put into play by [Illusionary Mask](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask) are 0/1, not 2/2. The Mask doesn't require you to pay the creature's colored mana cost. For example, you could pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless8.gif) to put a card with mana cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) into play.
+ Due to the introduction of the morph mechanic, [Illusionary Mask](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask)'s wording has changed. [Illusionary Mask](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask)'s ability functions a lot like creatures with morph, but it uses named counters to mark the creature (unless that creature has a printed mana cost of ![0 generic mana](/assets/mana/colorless0.svg), of course). The face-down creatures put into play by [Illusionary Mask](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask) are 0/1, not 2/2. The Mask doesn't require you to pay the creature's colored mana cost. For example, you could pay ![8 generic mana](/assets/mana/colorless8.svg) to put a card with mana cost ![5 generic mana](/assets/mana/colorless5.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg) into play.
 
-The [Illusionary Mask](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask)/[Phyrexian Dreadnought](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought) combo still works. You can pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to use [Illusionary Mask](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask)'s ability to put the Dreadnought into play face down, then turn it face up by removing the mask counter from it. This allows you to circumvent the Dreadnought's drawback of sacrificing creatures with total power 12 power or greater.
+The [Illusionary Mask](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask)/[Phyrexian Dreadnought](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought) combo still works. You can pay ![1 generic mana](/assets/mana/colorless1.svg) to use [Illusionary Mask](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask)'s ability to put the Dreadnought into play face down, then turn it face up by removing the mask counter from it. This allows you to circumvent the Dreadnought's drawback of sacrificing creatures with total power 12 power or greater.
 
 [Illusionary Mask](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif): Put a creature card with converted mana cost X or less from your hand into play face down as a 0/1 creature. Put X mask counters on that creature. Play this ability only any time you could play a sorcery. You may turn the creature face up any time you could play an instant by removing all mask counters from it.
+![X generic mana](/assets/mana/x.svg): Put a creature card with converted mana cost X or less from your hand into play face down as a 0/1 creature. Put X mask counters on that creature. Play this ability only any time you could play a sorcery. You may turn the creature face up any time you could play an instant by removing all mask counters from it.
 
 **7)** **[Johan](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Johan)**  
  The previous wording for [Johan](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Johan) did not work due to the order of actions in the declare attackers step. The new wording is a minor functional change, but it allows [Johan](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Johan) to work correctly when attackers are declared.
 
 [Johan](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Johan)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Legend  
  5/4  
  At the beginning of your combat phase, you may have Johan gain "Johan can't attack" until end of combat. If you do, attacking doesn't cause creatures you control to tap this combat if Johan is untapped.
@@ -213,7 +213,7 @@ The [Illusionary Mask](https://web.archive.org/web/20021018000000/https://gather
  has been reworded to remove the need for piles.
 
 [Raging River](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+River)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Enchantment  
  At the beginning of your combat phase, each opponent chooses "east" or "west" for each creature without flying he or she controls.  
  As you declare attacking creatures, choose "east" or "west" for each attacking creature.  
@@ -223,12 +223,12 @@ The [Illusionary Mask](https://web.archive.org/web/20021018000000/https://gather
  Both [Spore Cloud](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spore+Cloud) and [Tangle](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle) were vague about identifying which creatures wouldn't untap during which untap step. The wordings of both cards have been modified to make the functionality clearer. This isn't a functional change.
 
 [Spore Cloud](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spore+Cloud)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Instant  
  Tap all blocking creatures. Prevent all combat damage that would be dealt this turn. Each attacking creature and each blocking creature doesn't untap during its controller's next untap step.
 
 [Tangle](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
  Instant  
  Prevent all combat damage that would be dealt this turn. Each attacking creature doesn't untap during its controller's next untap step.
 
@@ -236,7 +236,7 @@ The [Illusionary Mask](https://web.archive.org/web/20021018000000/https://gather
  Changing permanent types caused problems with the previous wording of [Teferi's Realm](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Realm). The new wording checks the permanent type rather than the card type of noncreature permanents.
 
 [Teferi's Realm](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Realm)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchant World  
  At the beginning of each player's upkeep, that player chooses artifacts, creatures, lands, or global enchantments. All nontoken permanents of that type phase out.
 

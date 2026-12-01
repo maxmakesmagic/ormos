@@ -111,7 +111,7 @@ render_recovery: []
 
 ![Curse of Chains](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Curse+of+Chains)
 
-**[Curse of Chains](https://web.archive.org/web/20090101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Chains)** – *Shadowmoor* common. Although [Curse of Chains](https://web.archive.org/web/20090101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Chains) is normally used as a straightforward [Pacifism](https://web.archive.org/web/20090101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) variant, it also had the potential to provide extra uses for creatures with the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/untap.gif) mechanic.
+**[Curse of Chains](https://web.archive.org/web/20090101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Chains)** – *Shadowmoor* common. Although [Curse of Chains](https://web.archive.org/web/20090101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Chains) is normally used as a straightforward [Pacifism](https://web.archive.org/web/20090101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) variant, it also had the potential to provide extra uses for creatures with the ![Untap](/assets/mana/untap.svg) mechanic.
 
 ![Sylvok Explorer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvok+Explorer)
 

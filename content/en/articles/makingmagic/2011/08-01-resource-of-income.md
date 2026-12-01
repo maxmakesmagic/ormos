@@ -127,11 +127,11 @@ As the game starts getting its footing, there's more acknowledgement that a futu
 
 ![](https://i.ormos.uk/76/e4/76e4c58d88d5cd75c41861dd461835ca71dc0baf41ababb0791d009b222b0ff5.jpg)  
 
-I believe this stage comes about when the game designers stumble upon a mechanic bigger than needed for the slot it's going to be used in. For **Magic**, my earliest memory of this happening was with the cycling mechanic in *Urza's Saga*. We realized very early that there was a lot we could do with cycling, but we also realized that cycling ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) could get us pretty far. In fact, as it turned out, it got us through the entire block. (Okay, I did "cycling from play" as a twist on cycling in *Urza's Destiny* but even that was cycling ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), and no one but me and four guys noticed what I was up to.)
+I believe this stage comes about when the game designers stumble upon a mechanic bigger than needed for the slot it's going to be used in. For **Magic**, my earliest memory of this happening was with the cycling mechanic in *Urza's Saga*. We realized very early that there was a lot we could do with cycling, but we also realized that cycling ![2 generic mana](/assets/mana/colorless2.svg) could get us pretty far. In fact, as it turned out, it got us through the entire block. (Okay, I did "cycling from play" as a twist on cycling in *Urza's Destiny* but even that was cycling ![2 generic mana](/assets/mana/colorless2.svg), and no one but me and four guys noticed what I was up to.)
 
 ![](https://i.ormos.uk/56/6a/566aee4f5fac1877cfcfc73996b59e9383bdd6d7f03f160d989bf73c8b447086.jpg)  
 
-Cycling was the first time where we left ourselves space to bring the mechanic back. It wasn't that we knew we were going to bring it back as much as that we knew we didn't need any more than cycling ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) to make the block work.
+Cycling was the first time where we left ourselves space to bring the mechanic back. It wasn't that we knew we were going to bring it back as much as that we knew we didn't need any more than cycling ![2 generic mana](/assets/mana/colorless2.svg) to make the block work.
 
 ![](https://i.ormos.uk/3e/86/3e86ba7b419725bb31398520716e8b85eb4fe7ab2ec52c8a117c63229d1a183c.jpg)  
 
@@ -143,7 +143,7 @@ The previous stage helps set this stage up, but there is a big difference betwee
 
 ![](https://i.ormos.uk/66/ce/66cee9814a6234d21f5c66c01454ef59ac009004e79ad8edd710ef549235bb08.jpg)  
 
-This is exactly how it happened in **Magic**. We were working on *Onslaught* and we were looking for a mechanic like cycling. One day I had the big epiphany: what if we just used cycling? In order to sell this to the rest of Ramp;D, I had to come up with a new twist for cycling. Costs other than ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) were the obvious go-to answer, but it was my suggestion of cycling triggers that got everyone on board.
+This is exactly how it happened in **Magic**. We were working on *Onslaught* and we were looking for a mechanic like cycling. One day I had the big epiphany: what if we just used cycling? In order to sell this to the rest of Ramp;D, I had to come up with a new twist for cycling. Costs other than ![2 generic mana](/assets/mana/colorless2.svg) were the obvious go-to answer, but it was my suggestion of cycling triggers that got everyone on board.
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Rift"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invigorating+Boon"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Invigorating+Boon"></a></div></div></td></tr></tbody></table>
 

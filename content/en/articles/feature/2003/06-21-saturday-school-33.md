@@ -112,13 +112,13 @@ Can't find the answer to your question? Maybe he's already answered it! Try the 
 
 **Q:** If I have two **[Krosan Drover](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Drover)**s in play, does that mean that creatures with converted mana cost six or more now cost four mana less? 
 
-**A:** Yes, it does. Each Drover will reduce the cost by ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif). You only reduce the generic mana cost, you don’t reduce the colored mana requirements.
+**A:** Yes, it does. Each Drover will reduce the cost by ![2 generic mana](/assets/mana/colorless2.svg). You only reduce the generic mana cost, you don’t reduce the colored mana requirements.
 
 Note that the spell's converted mana cost is still 6. Drovers don't actually change the cost of a spell, they just reduce the amount you have to pay when you play it.
 
 ![Illusionary Mask](https://i.ormos.uk/e3/92/e392691d69d908e3bfb6e52c55048da91777e8e9e2ef14b32afd1f97a2a223f9.jpg)
 
-**Q:** My opponent activates his **[Illusionary Mask](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask)** for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), and I **[Stifle](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle)** it. Does whatever the face-down creature is get put into the graveyard?  
+**Q:** My opponent activates his **[Illusionary Mask](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask)** for ![1 generic mana](/assets/mana/colorless1.svg), and I **[Stifle](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle)** it. Does whatever the face-down creature is get put into the graveyard?  
  --Carl Wauer, Muskegon, MI
 
 **A:** No, it doesn’t. Stifle counters the entire ability, which is everything after the colon in the text. Your opponent would never be allowed to put the creature card into play at all, and has to keep it in his hand.
@@ -166,7 +166,7 @@ Psychatog's ability goes on the stack on top of Disenchant, then Confessor's abi
 
 **A:** That’s not possible. Shaman’s Trance only allows cards to be *played* from the graveyard (put on the stack, and paying their costs), the player can’t use them for any other purpose.
 
-**Q:** I play **[Time Stretch](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stretch)** and pay the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif) to copy it with **[Mirari](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari)**. If I target myself with the copy, are the turns cumulative? It only says "...takes two extra turns after this one." so it doesn't sound like it stacks up. And if I choose a different target player, would I go first after I finish this turn? I take my 2 turns, then he takes his?
+**Q:** I play **[Time Stretch](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stretch)** and pay the ![3 generic mana](/assets/mana/colorless3.svg) to copy it with **[Mirari](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari)**. If I target myself with the copy, are the turns cumulative? It only says "...takes two extra turns after this one." so it doesn't sound like it stacks up. And if I choose a different target player, would I go first after I finish this turn? I take my 2 turns, then he takes his?
 
 **A:** Yes, the extra turns are cumulative. After this turn, you will take two extra turns, then two more extra turns.
 

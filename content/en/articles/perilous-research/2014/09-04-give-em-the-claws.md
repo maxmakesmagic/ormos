@@ -72,7 +72,7 @@ Still, the allure of big X-damage spells is undeniable. There are countless game
 
 More recently, we've seen some X-damage burn spells with some serious upside. [Devil's Play](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devil%27s+Play) had some Constructed success, but the printing of [Sphinx's Revelation](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) quickly made it irrelevant. Now, with [Sphinx's Revelation](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) rotating out of Standard, the biggest burn spells are up for consideration again.
 
-We need more than X damage for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif). We need some kind of upside. Luckily, Crater's Claws does not disappoint.
+We need more than X damage for ![X generic mana](/assets/mana/x.svg)![Red mana](/assets/mana/red.svg). We need some kind of upside. Luckily, Crater's Claws does not disappoint.
 
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_5w8qcczhcs.png)
 

@@ -106,12 +106,12 @@ All split cards have two card faces on a single card. You can choose which half 
 Fuse introduces a third option if you're casting a *Dragon's Maze* split card from your hand: cast the entire card as a single spell by paying both of its mana costs. 
 
 > ![](https://i.ormos.uk/a3/86/a38601f17b5318987f4c82a7446ae2f716141ad87ccab94e75eaa55da2da9224.jpg) Down  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)  
 >  Sorcery  
 >  Target player discards two cards.  
 >   
 >  Dirty  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)  
 >  Sorcery  
 >  Return target card from your graveyard to your hand.  
 >   
@@ -160,7 +160,7 @@ The *Dragon's Maze*set includes a cycle of nonbasic lands with the subtype Gate.
 > ![](https://i.ormos.uk/8e/62/8e62e943f75f1d253de16eb6cc543e277abc921cd9018695220cde489aa063af.jpg)Simic Guildgate  
 >  Land — Gate  
 >  Simic Guildgate enters the battlefield tapped.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) to your mana pool.
+> ![Tap](/assets/mana/tap.svg): Add ![Green mana](/assets/mana/green.svg) or ![Blue mana](/assets/mana/blue.svg) to your mana pool.
 
 *   The subtype Gate has no special rules significance, but other spells and abilities may refer to it.  
 
@@ -173,7 +173,7 @@ The *Dragon's Maze*set includes a cycle of nonbasic lands with the subtype Gate.
 The *Dragon's Maze* set includes a cycle of Gatekeepers with enters-the-battlefield abilities that give you a bonus for controlling two or more Gates. 
 
 > ![](https://i.ormos.uk/0c/4c/0c4cbb092104f74b6e7ba90726dfa624c3ed0beb4fc97352b50ebc592de75086.jpg)Opal Lake Gatekeepers  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Vedalken Soldier  
 >  2/4  
 >  When Opal Lake Gatekeepers enters the battlefield, if you control two or more Gates, you may draw a card.
@@ -204,12 +204,12 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
 ### CARD-SPECIFIC NOTES
 
 > ![](https://i.ormos.uk/a0/83/a083f3c9bdea86e9e89cd6004eb4b3a6cd5638cd0cfae0453f1dc03e19e01648.jpg)Ætherling  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Shapeshifter  
 >  4/5  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Exile Ætherling. Return it to the battlefield under its owner’s control at the beginning of the next end step. ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Ætherling is unblockable this turn.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): Ætherling gets +1/-1 until end of turn.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): Ætherling gets -1/+1 until end of turn
+> ![Blue mana](/assets/mana/blue.svg): Exile Ætherling. Return it to the battlefield under its owner’s control at the beginning of the next end step. ![Blue mana](/assets/mana/blue.svg): Ætherling is unblockable this turn.  
+> ![1 generic mana](/assets/mana/colorless1.svg): Ætherling gets +1/-1 until end of turn.  
+> ![1 generic mana](/assets/mana/colorless1.svg): Ætherling gets -1/+1 until end of turn
 
 *   Ætherling’s first ability will return it to the battlefield only if that ability also exiled it. If Ætherling left the battlefield in response to that ability, it won’t return, even if it was exiled by another spell or ability.  
   
@@ -219,12 +219,12 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/e0/26/e026aaae3b01a30788e8afe9bd4d3a7ef9db05e78c64c5d9a4079802c0da6360.jpg) Alive  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
 >  Sorcery  
 >  Put a 3/3 green Centaur creature token onto the battlefield.  
 >   
 >  Well  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![White mana](/assets/mana/white.svg)  
 >  Sorcery  
 >  You gain 2 life for each creature you control.  
 >   
@@ -237,12 +237,12 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/56/dc/56dcd18af822cd5a6bcf555bc9facb3d5dcae73aab7fcbdb945da5d0c74d2c20.jpg) Armed  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
 >  Sorcery  
 >  Target creature gets +1/+1 and gains double strike until end of turn.  
 >   
 >  Dangerous  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
 >  Sorcery  
 >  All creatures able to block target creature this turn do so.  
 >   
@@ -257,7 +257,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/86/fd/86fd3e36b5808b460eaa6c4776f7f409009e4b7f78a9607edab28b557a1afb55.jpg)Awe for the Guilds  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
 >  Sorcery  
 >  Monocolored creatures can’t block this turn.
 
@@ -268,12 +268,12 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/3c/6f/3c6fc359c21cca24b2ed6a8763db01ed1c095fbb8f1a11bb36fa90736cb43e85.jpg) Beck  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Sorcery  
 >  Whenever a creature enters the battlefield this turn, you may draw a card.  
 >   
 >  Call  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Sorcery  
 >  Put four 1/1 white Bird creature tokens with flying onto the battlefield.  
 >   
@@ -286,10 +286,10 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/3d/b4/3db43800a214d5465bbeba92abfc81122addbb0fd4506507810e505bf03b265b.jpg)Beetleform Mage  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Human Insect Wizard  
 >  2/2  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Beetleform Mage gets +2/+2 and gains flying until end of turn. Activate this ability only once each turn.
+> ![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg): Beetleform Mage gets +2/+2 and gains flying until end of turn. Activate this ability only once each turn.
 
 *   If Beetleform Mage’s ability is activated by one player, then another player gains control of it during the same turn, the second player can’t activate its ability that turn.  
 
@@ -298,7 +298,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/4b/2a/4b2af7010f2f91cf04cc53bb4b7ae943b1c5a4578c667d3d6bb2b9fabdfb7ebb.jpg)Blast of Genius  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
 >  Sorcery  
 >  Choose target creature or player. Draw three cards, then discard a card. Blast of Genius deals damage equal to the discarded card’s converted mana cost to that creature or player.
 
@@ -306,12 +306,12 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
 
 *   If you discard a split card, Blast of Genius will deal damage equal the sum of its two converted mana costs as a single damage-dealing event.  
 
-*   If you discard a card with ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost, the value of X is zero.  
+*   If you discard a card with ![X generic mana](/assets/mana/x.svg) in its mana cost, the value of X is zero.  
 
   
 
 > ![](https://i.ormos.uk/d8/c6/d8c6ea9a5143979a2e87281b6dae6a3fa133e2ce80a8621b20fb2648568150f4.jpg)Blaze Commando  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)  
 >  Creature — Minotaur Soldier  
 >  5/3  
 >  Whenever an instant or sorcery spell you control deals damage, put two 1/1 red and white Soldier creature tokens with haste onto the battlefield.
@@ -323,7 +323,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/20/51/20517a3066e50c33f3f70b9316a3f00a2ca0f5c5138eb6b8543c2469660b87eb.jpg)Blood Baron of Vizkopa  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Vampire  
 >  4/4  
 >  Lifelink, protection from white and from black  
@@ -334,7 +334,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/de/ca/deca33402c03343321a71378dde300b1c912ce4c618bf4a6660029cdef24b61c.jpg)Blood Scrivener  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Zombie Wizard  
 >  2/1  
 >  If you would draw a card while you have no cards in hand, instead draw two cards and lose 1 life.
@@ -346,7 +346,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/fc/fa/fcfaa644386f342c4bcda40ad8c3fa4761b7c9d7fef959051e50b7eeb75d485b.jpg)Boros Battleshaper  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![5 generic mana](/assets/mana/colorless5.svg)![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)  
 >  Creature — Minotaur Soldier  
 >  5/5  
 >  At the beginning of each combat, up to one target creature attacks or blocks this combat if able and up to one target creature can’t attack or block this combat.
@@ -364,12 +364,12 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/3d/4c/3d4c746be7074869a1435af6ff9f301ef3ed4cc72a35f4c50194ba588a3d74c4.jpg) Breaking  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
 >  Sorcery  
 >  Target player puts the top eight cards of his or her library into his or her graveyard.  
 >   
 >  Entering  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)  
 >  Sorcery  
 >  Put a creature card from a graveyard onto the battlefield under your control. It gains haste until end of turn.  
 >   
@@ -380,7 +380,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/4b/c4/4bc48e6376544787dc7adbca9528f8c22fbb3f6e0951e43ef7ab4dce15896bd8.jpg)Bred for the Hunt  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Enchantment  
 >  Whenever a creature you control with a +1/+1 counter on it deals combat damage to a player, you may draw a card.
 
@@ -389,10 +389,10 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/75/63/7563940e4b324b26302d0e287084907a968af52c81a514fc3aac505e1c999ca9.jpg)Carnage Gladiator  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Skeleton Warrior  
 >  4/2  
->  Whenever a creature blocks, that creature’s controller loses 1 life. ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): Regenerate Carnage Gladiator.
+>  Whenever a creature blocks, that creature’s controller loses 1 life. ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg): Regenerate Carnage Gladiator.
 
 *   Carnage Gladiator’s ability triggers whenever any creature blocks, regardless of who controls that creature or which creature it blocked.  
 
@@ -401,12 +401,12 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/f7/c2/f7c2af9edfaea3feca5a47f8f2d8163f0b018616960853123beb9d0e92442595.jpg) Catch  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
 >  Sorcery  
 >  Gain control of target permanent until end of turn. Untap it. It gains haste until end of turn.  
 >   
 >  Release  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)  
 >  Sorcery  
 >  Each player sacrifices an artifact, a creature, an enchantment, a land, and a planeswalker.  
 >  Fuse *(You may cast one or both halves of this card from your hand.)*
@@ -423,7 +423,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/9a/8c/9a8cd9df00483962ac05cb872c2776291adcb7884dfdaa4857d2ef479e977817.jpg)Council of the Absolute  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Human Advisor  
 >  2/4  
 >  As Council of the Absolute enters the battlefield, name a card other than a creature or land card.  
@@ -436,7 +436,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
 
 *   The last ability can reduce alternative costs such as overload costs.  
 
-*   If a spell with the chosen name includes one generic mana in its cost to cast, that cost will be reduced by ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif).  
+*   If a spell with the chosen name includes one generic mana in its cost to cast, that cost will be reduced by ![1 generic mana](/assets/mana/colorless1.svg).  
 
 *   You can name either half of a split card, but not both. If you name half of a split card, your opponents can cast the other half. (This is a recent rules change.) If that split card has fuse, your opponents can’t cast that card as a fused split card.  
 
@@ -446,7 +446,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/04/9e/049e0444d731d5634340dbd505e52a08482c00289af31f22de1d24bec33bc853.jpg) Deadbridge Chant  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
 >  Enchantment  
 >  When Deadbridge Chant enters the battlefield, put the top ten cards of your library into your graveyard. At the beginning of your upkeep, choose a card at random in your graveyard. If it’s a creature card, put it onto the battlefield. Otherwise, put it into your hand.
 
@@ -459,10 +459,10 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/b5/a1/b5a1e3bfb205d768fea1ed05af192045d7ad42f279c0086d5291e8915983caab.jpg)Dragonshift  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
 >  Instant  
 >  Until end of turn, target creature you control becomes a 4/4 blue and red Dragon, loses all abilities, and gains flying.  
->  Overload ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) *(You may cast this spell for its overload cost. If you do, change its text by replacing all instances of “target” with “each.”)*
+>  Overload ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) *(You may cast this spell for its overload cost. If you do, change its text by replacing all instances of “target” with “each.”)*
 
 *   If you cast Dragonshift using overload, only creatures you control when it resolves will be affected. Creatures that come under your control later in the turn will not.  
 
@@ -480,7 +480,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/0d/3a/0d3a30b80af338d31f223f474c9c12c88ea9e8db84f944d12de6f1bd7404a140.jpg)Drown in Filth  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
 >  Sorcery  
 >  Choose target creature. Put the top four cards of your library into your graveyard, then that creature gets -1/-1 until end of turn for each land card in your graveyard.
 
@@ -489,7 +489,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/6b/78/6b78b64409a7e14f4130bfdb4c595b87849079325e7dffcd04484e0b6852d171.jpg)Emmara Tandris  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![5 generic mana](/assets/mana/colorless5.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)  
 >  Legendary Creature — Elf Shaman  
 >  5/7  
 >  Prevent all damage that would be dealt to creature tokens you control.
@@ -501,11 +501,11 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/15/ce/15ce4bbb5cccbe255555c35a9c3f5ceeda15e6d81635dac0d2f0bf03d25a66ad.jpg) Far  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Instant  
 >  Return target creature to its owner’s hand.  
 >  Away  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
 >  Instant  
 >  Target player sacrifices a creature.  
 >  Fuse *(You may cast one or both halves of this card from your hand.)*
@@ -516,10 +516,10 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/95/c9/95c907ea7f0f8153050791fb277f10999f81a54603e5e2df66948591b0aa3813.jpg)Feral Animist  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
 >  Creature — Goblin Shaman  
 >  2/1  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif): Feral Animist gets +X/+0 until end of turn, where X is its power.
+> ![3 generic mana](/assets/mana/colorless3.svg): Feral Animist gets +X/+0 until end of turn, where X is its power.
 
 *   You don’t choose the value of X. The bonus Feral Animist gets is based on its power when the ability resolves. For example, if you activate the ability twice, the first ability will give it +2/+0 and the second one will give it +4/+0.  
 
@@ -529,12 +529,12 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/89/98/899823d675f78f264f6b76d6cc5a56f5212382f58ad7ae33dd9a6c4bd48257e6.jpg) Flesh  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
 >  Sorcery  
 >  Exile target creature card from a graveyard. Put X +1/+1 counters on target creature, where X is the power of the card you exiled.  
 >   
 >  Blood  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
 >  Sorcery  
 >  Target creature you control deals damage equal to its power to target creature or player.  
 >  Fuse *(You may cast one or both halves of this card from your hand.)*
@@ -552,7 +552,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/39/11/3911a493ca3f5efa2a6fc41bb5da311c7f12e9a546acf57af648e926f9db5bc5.jpg)Fluxcharger  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Weird  
 >  1/5  
 >  Flying  
@@ -565,23 +565,23 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/cb/3b/cb3ba058845014f1dfa648b3501d73387c2f88370968536d33879eaeacad66fc.jpg)Gaze of Granite  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![X generic mana](/assets/mana/x.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
 >  Sorcery  
 >  Destroy each nonland permanent with converted mana cost X or less.
 
-*   If a permanent has ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost, the value of that X is 0.  
+*   If a permanent has ![X generic mana](/assets/mana/x.svg) in its mana cost, the value of that X is 0.  
 
 *   The converted mana cost of a creature token is 0 unless that token is a copy of another creature, in which case it copies that creature’s mana cost.  
 
   
 
 > ![](https://i.ormos.uk/10/8b/108b9bcfd60b1b88762480feffaf4f3718d02d6d205fb8a2be344fa1716d001f.jpg) Give  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)  
 >  Sorcery  
 >  Put three +1/+1 counters on target creature.  
 >   
 >  Take  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Sorcery  
 >  Remove all +1/+1 counters from target creature you control. Draw that many cards.  
 >  Fuse *(You may cast one or both halves of this card from your hand.)*
@@ -591,7 +591,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/45/21/45213a443ce603fde5e8be5019e4b70805a59f7882344b304c34cd05f7ad2dad.jpg)Gleam of Battle  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)  
 >  Enchantment  
 >  Whenever a creature you control attacks, put a +1/+1 counter on it.
 
@@ -603,11 +603,11 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/05/23/05236b95d38c68bb883bee9485136e5a68e06a884296dc3280e9182d0893f536.jpg)Goblin Test Pilot  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Goblin Wizard  
 >  0/2  
 >  Flying  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Goblin Test Pilot deals 2 damage to target creature or player chosen at random.
+> ![Tap](/assets/mana/tap.svg): Goblin Test Pilot deals 2 damage to target creature or player chosen at random.
 
 *   To choose a target at random, all possible legal targets (including creatures and players) must have an equal chance of being chosen. There are many ways to do this, including assigning each possible legal target a number and rolling a die.  
 
@@ -619,22 +619,22 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/a3/50/a350776987806f89d3c5a9cdac2388e14616e0f6eef0b699c82cd3a329f06116.jpg)Haazda Snare Squad  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
 >  Creature — Human Soldier  
 >  1/4  
->  Whenever Haazda Snare Squad attacks, you may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif). If you do, tap target creature an opponent controls.
+>  Whenever Haazda Snare Squad attacks, you may pay ![White mana](/assets/mana/white.svg). If you do, tap target creature an opponent controls.
 
-*   You choose the target creature when the ability triggers and goes on the stack. You choose whether to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) when that ability resolves. You may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) only once. The creature will be tapped before blockers are chosen.  
+*   You choose the target creature when the ability triggers and goes on the stack. You choose whether to pay ![White mana](/assets/mana/white.svg) when that ability resolves. You may pay ![White mana](/assets/mana/white.svg) only once. The creature will be tapped before blockers are chosen.  
   
 
   
 
 > ![](https://i.ormos.uk/a4/2c/a42c81d252ab3c1f05a79917a0791df106b4e6c5a646b664bd2eacb904ba145f.jpg)Hired Torturer  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Human Rogue  
 >  2/3  
 >  Defender  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target opponent loses 2 life, then reveals a card at random from his or her hand.
+> ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg), ![Tap](/assets/mana/tap.svg): Target opponent loses 2 life, then reveals a card at random from his or her hand.
 
 *   The card stops being revealed after Hired Torturer’s ability resolves.  
   
@@ -648,18 +648,18 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/a7/bc/a7bcb47b454cacdca76fb9995a14cdf2687105fd03dac7304341fa7150e3103f.jpg)Krasis Incubation  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Enchantment — Aura  
 >  Enchant creature  
 >  Enchanted creature can’t attack or block, and its activated abilities can’t be activated.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), Return Krasis Incubation to its owner’s hand: Put two +1/+1 counters on enchanted creature.
+> ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg), Return Krasis Incubation to its owner’s hand: Put two +1/+1 counters on enchanted creature.
 
 *   Returning Krasis Incubation to its owner’s hand is part of the cost to activate its last ability. Once that ability is announced, players can’t respond to it until after you’ve paid its activation cost and returned Krasis Incubation to hand.  
 
   
 
 > ![](https://i.ormos.uk/fa/f4/faf4517e63b5ea522150f2127d1ef39fdeec45690db103bab11eada2dd576666.jpg)Lavinia of the Tenth  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Legendary Creature — Human Soldier  
 >  4/4  
 >  Protection from red  
@@ -672,11 +672,11 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/c8/30/c8305592e14606f96988c58d74f6d57336c94c1becb668e6d04503649744ad00.jpg)Legion’s Initiative  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)  
 >  Enchantment  
 >  Red creatures you control get +1/+0.  
 >  White creatures you control get +0/+1.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), Exile Legion’s Initiative: Exile all creatures you control. At the beginning of the next combat, return those cards to the battlefield under their owner’s control and those creatures gain haste until end of turn.
+> ![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg), Exile Legion’s Initiative: Exile all creatures you control. At the beginning of the next combat, return those cards to the battlefield under their owner’s control and those creatures gain haste until end of turn.
 
 *   The beginning of the next combat will happen even if the player whose turn it is doesn’t intend to attack with any creatures.  
 
@@ -685,7 +685,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/9c/c4/9cc4015e51b0819a9ed10402dac00d64818295a3cb5fd0addd0e8fddf76f09c0.jpg)Master of Cruelties  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Demon  
 >  1/4  
 >  First strike, deathtouch  
@@ -707,8 +707,8 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
 > ![](https://i.ormos.uk/d7/b5/d7b5c374cf19c9afbaa5ae048bac69b0ec6ddb473416bba21d47ed9e50a59ac6.jpg)Maze’s End  
 >  Land  
 >  Maze’s End enters the battlefield tapped.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to your mana pool.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Return Maze’s End to its owner’s hand: Search your library for a Gate card, put it onto the battlefield, then shuffle your library. If you control ten or more Gates with different names, you win the game.
+> ![Tap](/assets/mana/tap.svg): Add ![1 generic mana](/assets/mana/colorless1.svg) to your mana pool.  
+> ![3 generic mana](/assets/mana/colorless3.svg), ![Tap](/assets/mana/tap.svg), Return Maze’s End to its owner’s hand: Search your library for a Gate card, put it onto the battlefield, then shuffle your library. If you control ten or more Gates with different names, you win the game.
 
 *   Returning Maze’s End to its owner’s hand is part of the cost to activate its last ability. Once that ability is announced, players can’t respond to it until after you’ve paid its activation cost and returned Maze’s End to hand.  
 
@@ -721,7 +721,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/81/4a/814a955b4fc3f794b86f4cb0b8319e19d303cf8eb777cf786223c003930ff1ea.jpg)Melek, Izzet Paragon  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
 >  Legendary Creature — Weird Wizard  
 >  2/4  
 >  Play with the top card of your library revealed.  
@@ -751,7 +751,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/02/7c/027c21967cca1aa5c94eb7acf95271751af97ca07c9638a227ac7f85885ff427.jpg)Mirko Vosk, Mind Drinker  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
 >  Legendary Creature — Vampire  
 >  2/4  
 >  Flying  
@@ -762,7 +762,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/82/57/8257c66fb3902154cc215596e9734a1a9d0374e6bc98e1feb3b70b490fe7a740.jpg)Morgue Burst  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)  
 >  Sorcery  
 >  Return target creature card from your graveyard to your hand. Morgue Burst deals damage to target creature or player equal to the power of the card returned this way.
 
@@ -773,7 +773,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/c4/03/c403156d744a06cb99307ac0ab0fd2f7b3d13d960005ff674037c53624ae89e9.jpg)Mutant’s Prey  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![Green mana](/assets/mana/green.svg)  
 >  Instant  
 >  Target creature you control with a +1/+1 counter on it fights target creature an opponent controls. (Each deals damage equal to its power to the other.)
 
@@ -784,7 +784,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/2e/e0/2ee0cd1ffa23551a7491c809cc3c06645d939de0ae54757ae6576d18b4cd3bb1.jpg)Nivix Cyclops  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Cyclops  
 >  1/4  
 >  Defender  
@@ -795,7 +795,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/4a/d8/4ad8537d7ffcc1258c13683e15e0dde91c78010c8a1a7b82e8e7abb321d38982.jpg)Notion Thief  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Human Wizard  
 >  3/1  
 >  Flash  
@@ -806,7 +806,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/0c/1b/0c1bd8097a01abf20df2eba148616fe9d65cc1841ce39d56639323da5b60cf65.jpg)Obzedat’s Aid  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
 >  Sorcery  
 >  Return target permanent card from your graveyard to the battlefield.
 
@@ -817,7 +817,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/9b/e4/9be4a5878d5e8c0dec7cedbbe76f80cc29070ce48a72296f9616305d619177c5.jpg)Pilfered Plans  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
 >  Sorcery  
 >  Target player puts the top two cards of his or her library into his or her graveyard. Draw two cards.
 
@@ -827,11 +827,11 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/ae/d8/aed846406ed9be8ae1f6fd11c9886a55116d18ce63d6c39e8795a35218c1f9ee.jpg)Plasm Capture  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Instant  
 >  Counter target spell. At the beginning of your next precombat main phase, add X mana in any combination of colors to your mana pool, where X is that spell’s converted mana cost.
 
-*   If the countered spell had ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost, include the value chosen for that X when determining how much mana to add to your pool. For example, if you counter a spell that costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) with X equal to 5, you’ll add six mana to your mana pool.  
+*   If the countered spell had ![X generic mana](/assets/mana/x.svg) in its mana cost, include the value chosen for that X when determining how much mana to add to your pool. For example, if you counter a spell that costs ![X generic mana](/assets/mana/x.svg)![Red mana](/assets/mana/red.svg) with X equal to 5, you’ll add six mana to your mana pool.  
   
 
 *   Your precombat main phase is the main phase that happens immediately after your draw step, not any other main phase.  
@@ -840,7 +840,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/37/cd/37cd93df507af36863b91311193c7e7186ab8bfbcd3aebd5803246afacf844d5.jpg)Possibility Storm  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
 >  Enchantment  
 >  Whenever a player casts a spell from his or her hand, that player exiles it, then exiles cards from the top of his or her library until he or she exiles a card that shares a card type with it. That player may cast that card without paying its mana cost. Then he or she puts all cards exiled with Possibility Storm on the bottom of his or her library in a random order.
 
@@ -859,7 +859,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/7d/4b/7d4b12e085ddf09de3b6b4165406128bc8762f38f52d75da57d7fda0cd346f5d.jpg)Progenitor Mimic  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Shapeshifter  
 >  0/0  
 >  You may have Progenitor Mimic enter the battlefield as a copy of any creature on the battlefield except it gains “At the beginning of your upkeep, if this creature isn’t a token, put a token onto the battlefield that’s a copy of this creature.”
@@ -868,13 +868,13 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
 
 *   The original Progenitor Mimic will create tokens, but those token copies will not.  
 
-*   If you choose to have Progenitor Mimic enter the battlefield as a copy of a creature, the triggered ability it gains will become part of its copiable values. For example, suppose Progenitor Mimic enters the battlefield as a copy of Runeclaw Bear, a 2/2 green Bear creature with mana cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif). The resulting object is a 2/2 green Bear creature named Runeclaw Bear with mana cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) and with “At the beginning of your upkeep, if this creature isn’t a token, put a token onto the battlefield that’s a copy of this creature.” If another Progenitor Mimic enters the battlefield as a copy of that creature, it will be a Runeclaw Bear with *two* instances of the triggered ability.  
+*   If you choose to have Progenitor Mimic enter the battlefield as a copy of a creature, the triggered ability it gains will become part of its copiable values. For example, suppose Progenitor Mimic enters the battlefield as a copy of Runeclaw Bear, a 2/2 green Bear creature with mana cost ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg). The resulting object is a 2/2 green Bear creature named Runeclaw Bear with mana cost ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg) and with “At the beginning of your upkeep, if this creature isn’t a token, put a token onto the battlefield that’s a copy of this creature.” If another Progenitor Mimic enters the battlefield as a copy of that creature, it will be a Runeclaw Bear with *two* instances of the triggered ability.  
 
 *   If the chosen creature is a token, Progenitor Mimic copies the original characteristics of that token as stated by the effect that put it onto the battlefield. Copying a token doesn’t make Progenitor Mimic become a token.  
 
 *   Any enters-the-battlefield abilities of the copied creature will trigger when Progenitor Mimic enters the battlefield. Any “as \[this creature\] enters the battlefield” or “\[this creature\] enters the battlefield with” abilities of the chosen creature will also work.  
 
-*   If the chosen creature has ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost (such as Protean Hydra), X is considered to be zero.  
+*   If the chosen creature has ![X generic mana](/assets/mana/x.svg) in its mana cost (such as Protean Hydra), X is considered to be zero.  
 
 *   If Progenitor Mimic somehow enters the battlefield at the same time as another creature, it can’t become a copy of that creature. You may only choose a creature that’s already on the battlefield.  
 
@@ -883,7 +883,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/7d/12/7d12d6856175b7fdaeb6e812897b81ec27af8fee2d524c8768540c0d83cd8ca7.jpg)Punish the Enemy  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)  
 >  Instant  
 >  Punish the Enemy deals 3 damage to target player and 3 damage to target creature.
 
@@ -894,11 +894,11 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/4e/fb/4efb67798a5ec59082378e7b1440cf4e9a7a993960048e2355b90e62fd2227bc.jpg)Pyrewild Shaman  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Goblin Shaman  
 >  3/1  
-> *Bloodrush* — ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), Discard Pyrewild Shaman: Target attacking creature gets +3/+1 until end of turn.  
->  Whenever one or more creatures you control deal combat damage to a player, if Pyrewild Shaman is in your graveyard, you may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). If you do, return Pyrewild Shaman to your hand.
+> *Bloodrush* — ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg), Discard Pyrewild Shaman: Target attacking creature gets +3/+1 until end of turn.  
+>  Whenever one or more creatures you control deal combat damage to a player, if Pyrewild Shaman is in your graveyard, you may pay ![3 generic mana](/assets/mana/colorless3.svg). If you do, return Pyrewild Shaman to your hand.
 
 *   Pyrewild Shaman’s last ability triggers only once for each time combat damage is dealt, no matter how many creatures are dealing damage at that time.  
 
@@ -911,11 +911,11 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/c6/41/c6415304dbc90fdf8bbb45f1491489ea4afb5611075390fdef1c24f7e71cd76e.jpg) Ready  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)  
 >  Instant  
 >  Creatures you control are indestructible this turn. Untap each creature you control.  
 >  Willing  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
 >  Instant  
 >  Creatures you control gain deathtouch and lifelink until end of turn.  
 >  Fuse *(You may cast one or both halves of this card from your hand.)*
@@ -929,7 +929,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/52/5b/525b1574448db72699f1526d97eb88d85bca9d511ab387b1c5ff81d14806d7b1.jpg)Reap Intellect  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![X generic mana](/assets/mana/x.svg)![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
 >  Sorcery  
 >  4  
 >  Target opponent reveals his or her hand. You choose up to X nonland cards from it and exile them. For each card exiled this way, search that player’s graveyard, hand, and library for any number of cards with the same name as that card and exile them. Then that player shuffles his or her library.
@@ -943,7 +943,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/05/10/0510c0e0c1df4e18846a77ea875d04a6d348473b34b352b7c459eefd9728526c.jpg)Render Silent  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Instant  
 >  Counter target spell. Its controller can’t cast spells this turn.
 
@@ -960,7 +960,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/f7/ce/f7ce137bc0bd8317987b52ff3f645344e683bd7605f92e9d8f79c08cb8db6e2d.jpg)Renegade Krasis  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
 >  Creature — Beast Mutant  
 >  3/2  
 > *Evolve* (Whenever a creature enters the battlefield under your control, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.)  
@@ -973,7 +973,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/a1/cc/a1cca9d1728a7cbd07f86494c5f0589f02775eede029fd4ccd0b284477558a77.jpg)Renounce the Guilds  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
 >  Instant  
 >  Each player sacrifices a multicolored permanent.
 
@@ -984,7 +984,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/02/e5/02e5506de652e516d8dcda01ff9b28d4f83bbe80e78d0bf32f7023aeac8925cf.jpg)Restore the Peace  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Instant  
 >  Return each creature that dealt damage this turn to its owner’s hand.
 
@@ -995,7 +995,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/cc/52/cc5263b9b716dc5ce55a605bd2fa328a7b13d9906af3215a154be60735894bcd.jpg)Riot Control  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
 >  Instant  
 >  You gain 1 life for each creature your opponents control. Prevent all damage that would be dealt to you this turn.
 
@@ -1008,11 +1008,11 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/14/27/1427513d6add74c2b17a2f42c66cc2724d253ff0fd53618e28601f340c8cf82c.jpg)Rot Farm Skeleton  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
 >  Creature — Plant Skeleton  
 >  4/1  
 >  Rot Farm Skeleton can’t block.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), Put the top four cards of your library into your graveyard: Return Rot Farm Skeleton from your graveyard to the battlefield. Activate this ability only any time you could cast a sorcery.
+> ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg), Put the top four cards of your library into your graveyard: Return Rot Farm Skeleton from your graveyard to the battlefield. Activate this ability only any time you could cast a sorcery.
 
 *   You can activate the last ability only if Rot Farm Skeleton is in your graveyard.  
 
@@ -1023,7 +1023,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/40/79/407964c3ed0a25d8a359f6a12ab59695e7a5409dafa11122c7363de9edc4606c.jpg)Runner’s Bane  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Enchantment — Aura  
 >  Enchant creature with power 3 or less  
 >  When Runner’s Bane enters the battlefield, tap enchanted creature.  
@@ -1036,7 +1036,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/b4/ce/b4ce14f59390d75c82fec57902be89de414bf0458b5e80ea749c35b19c8365c4.jpg)Ruric Thar, the Unbowed  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
 >  Legendary Creature — Ogre Warrior  
 >  6/6  
 >  Vigilance, reach  
@@ -1050,7 +1050,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/d0/58/d0585f3f127b8e31005983dab90f99348442d1996bea5fdd1d83b32b46f23cd6.jpg)Scab-Clan Giant  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
 >  Creature — Giant Warrior  
 >  4/5  
 >  When Scab-Clan Giant enters the battlefield, it fights target creature an opponent controls chosen at random.
@@ -1066,7 +1066,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/87/cd/87cd8652aeb91d9581eb16d8784d51edbaa9b9551675c9e4a95a8e9ffa468478.jpg)Showstopper  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)  
 >  Instant  
 >  Until end of turn, creatures you control gain “When this creature dies, it deals 2 damage to target creature an opponent controls.”
 
@@ -1077,7 +1077,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/ec/c5/ecc53c6dfa567ef05e40cb778c5104ba899e303d0375d4cb82875df71716aea9.jpg)Sin Collector  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Human Cleric  
 >  2/1  
 >  When Sin Collector enters the battlefield, target opponent reveals his or her hand. You choose an instant or sorcery card from it and exile that card.
@@ -1087,7 +1087,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/8a/4e/8a4e027f536993e4f8f807dc23d16ce2be1c61f18eda4c8134cc715c2dbc49a3.jpg)Teysa, Envoy of Ghosts  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![5 generic mana](/assets/mana/colorless5.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
 >  Legendary Creature — Human Advisor  
 >  4/4  
 >  Vigilance, protection from creatures  
@@ -1104,12 +1104,12 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/8c/94/8c944155a845db9f63a128baf536666a263fc134d9da0e490196dd3832a83368.jpg) Toil  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
 >  Sorcery  
 >  Target player draws two cards and loses 2 life.  
 >   
 >  Trouble  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
 >  Sorcery  
 >  Trouble deals damage to target player equal to the number of cards in that player’s hand.  
 >  Fuse *(You may cast one or both halves of this card from your hand.)*
@@ -1119,7 +1119,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/fc/e6/fce6b3db936ae344373459f5c58be9f22285fb9da0a8308a9abe01ef90e3be02.jpg)Trait Doctoring  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![Blue mana](/assets/mana/blue.svg)  
 >  Sorcery  
 >  Change the text of target permanent by replacing all instances of one color word with another or one basic land type with another until end of turn.  
 >  Cipher *(Then you may exile this spell card encoded on a creature you control. Whenever that creature deals combat damage to a player, its controller may cast a copy of the encoded card without paying its mana cost.)*
@@ -1132,19 +1132,19 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
 
 *   Trait Doctoring’s effect changes only the text printed on the permanent. It can’t change words found in abilities it’s been granted. For example, if you’ve changed “green” to “blue,” and the permanent gains protection from green (as opposed to having protection from green printed on it), tha t protection ability is unaffected. The permanent will have protection from green.  
 
-*   If the basic land type of a land is changed, the associated mana ability of that land will also change, but its name will not. For example, if you’ve changed “Plains” to “Island,” a card named Plains will have the basic land type Island and can be tapped for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), and it can no longer be tapped for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif).  
+*   If the basic land type of a land is changed, the associated mana ability of that land will also change, but its name will not. For example, if you’ve changed “Plains” to “Island,” a card named Plains will have the basic land type Island and can be tapped for ![Blue mana](/assets/mana/blue.svg), and it can no longer be tapped for ![White mana](/assets/mana/white.svg).  
 
 *   The type-changing effect can change part of a word such as “nonblack” or “swampwalk” if the part of the word is being used to refer to a color or basic land type.  
 
   
 
 > ![](https://i.ormos.uk/d0/98/d0982a2a85787c62add511e5771fd971a72f590dcc8a8cd3a490215f0176374f.jpg) Turn  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Instant  
 >  Target creature loses all abilities and becomes a 0/1 red Weird until end of turn.  
 >   
 >  Burn  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
 >  Instant  
 >  Burn deals 2 damage to target creature or player.  
 >  Fuse *(You may cast one or both halves of this card from your hand.)*
@@ -1162,7 +1162,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/9e/9b/9e9bc6a453c22ad18a41ed0c23531b9f0c75a203483d86b06b02152618b1c78b.jpg)Unflinching Courage  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)  
 >  Enchantment — Aura  
 >  Enchant creature  
 >  Enchanted creature gets +2/+2 and has trample and lifelink.
@@ -1172,7 +1172,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/9f/39/9f3914f626ca589f3cf53c7d37f48ca70e8bb071234d6f7e21d77fc7e03f3336.jpg)Varolz, the Scar-Striped  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
 >  Legendary Creature — Troll Warrior  
 >  2/2  
 >  Each creature card in your graveyard has scavenge. The scavenge cost is equal to its mana cost. *(Exile a creature card from your graveyard and pay its mana cost: Put a number of +1/+1 counters equal to that card’s power on target creature. Scavenge only as a sorcery.)*  
@@ -1184,14 +1184,14 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
 
 *   The number of counters that a card’s scavenge ability puts on a creature is based on the card’s power as it last existed in the graveyard.  
 
-*   If the creature card you scavenge has ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost, X is 0.  
+*   If the creature card you scavenge has ![X generic mana](/assets/mana/x.svg) in its mana cost, X is 0.  
 
 *   If a creature card has multiple instances of scavenge, you can activate either ability (but not both, as the card will be exiled when you activate one of them). Varolz’s ability doesn’t affect the scavenge cost of a creature’s other scavenge ability.  
 
   
 
 > ![](https://i.ormos.uk/d2/23/d2232ae2a44256c2461d8d68e8470e1d377f490071df6bfe0987d0813614a3ea.jpg)Voice of Resurgence  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)  
 >  Creature — Elemental  
 >  2/2  
 >  Whenever an opponent casts a spell during your turn or when Voice of Resurgence dies, put a green and white Elemental creature token onto the battlefield with “This creature’s power and toughness are each equal to the number of creatures you control.”
@@ -1205,17 +1205,17 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/93/4c/934ce58f72f1952e1bf640c2d65952777a4e4eaab93f7320c9b259d437e649ee.jpg)Vorel of the Hull Clade  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Legendary Creature — Human Merfolk  
 >  1/4  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): For each counter on target artifact, creature, or land, put another of those counters on that permanent.
+> ![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg), ![Tap](/assets/mana/tap.svg): For each counter on target artifact, creature, or land, put another of those counters on that permanent.
 
 *   The effect of Vorel’s ability will essentially double the counters on the target artifact, creature, or land. For example, if a creature has three +1/+1 counters and a divinity counter on it before the ability resolves, it will have six +1/+1 counters and two divinity counters on it after the ability resolves.  
 
   
 
 > ![](https://i.ormos.uk/05/38/053841eda4fc607d850522ce12caefa310b87941932fd1d98a50d99544771ce0.jpg)Warleader’s Helix  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)  
 >  Instant  
 >  Warleader’s Helix deals 4 damage to target creature or player and you gain 4 life.
 
@@ -1224,7 +1224,7 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/c8/6f/c86f7035e91c37b88305b82c0feb3f13874ddb226557803d6e445a8ac36e6752.jpg)Warped Physique  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
 >  Instant  
 >  Target creature gets +X/-X until end of turn, where X is the number of cards in your hand.
 
@@ -1235,10 +1235,10 @@ All ten guild mechanics, originally introduced in the *Return to Ravnica* and *G
   
 
 > ![](https://i.ormos.uk/62/1c/621c062baa7d5409d1aee1542d068eb37fb09b70ccdd9526eecad9a911ac26e1.jpg)Zhur-Taa Druid  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
 >  Creature — Human Druid  
 >  1/1  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to your mana pool.  
+> ![Tap](/assets/mana/tap.svg): Add ![Green mana](/assets/mana/green.svg) to your mana pool.  
 >  Whenever you tap Zhur-Taa Druid for mana, it deals 1 damage to each opponent.
 
 *   Zhur-Taa Druid’s last ability doesn’t trigger if it becomes tapped for any other reason. However, if Zhur-Taa Druid gains another mana ability that requires you tap it, its ability will trigger.  

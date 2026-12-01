@@ -241,7 +241,7 @@ Part of the experimentation of land mechanics was finding different ways to care
 >  T: Add U to your mana pool.  
 >  When CARDNAME comes into play, you may pay 3U. If you do, target player draws two cards.
 
-I put this card in as a reminder that we were messing around a lot with lands that doubled as spells. This card, by the way, was mega-broken. It turns out ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) to draw two cards is pretty awesome when it doesn't cost you a card. Also note that the land was an [Island](https://web.archive.org/web/20091026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). Lots of fun was had with this interaction. Remember the rampant creature cycle from above that got you the relevant land when the creature died – good times.
+I put this card in as a reminder that we were messing around a lot with lands that doubled as spells. This card, by the way, was mega-broken. It turns out ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg) to draw two cards is pretty awesome when it doesn't cost you a card. Also note that the land was an [Island](https://web.archive.org/web/20091026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). Lots of fun was had with this interaction. Remember the rampant creature cycle from above that got you the relevant land when the creature died – good times.
 
 > Partial Cover  
 >  Enchantment Land  

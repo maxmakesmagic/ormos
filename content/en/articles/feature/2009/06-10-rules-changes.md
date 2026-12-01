@@ -125,12 +125,12 @@ One thing to keep in mind is that, as Aaron stated, "When this creature enters t
 
 To illustrate Aaron's point, a ton of players were confused about the interaction between [Phage the Untouchable](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable) and [Elvish Piper](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper). Here are their *Tenth Edition* wordings:
 
-*[Elvish Piper](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper):* ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): You may put a creature card from your hand into play.  
+*[Elvish Piper](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper):* ![Green mana](/assets/mana/green.svg), ![Tap](/assets/mana/tap.svg): You may put a creature card from your hand into play.  
 *Phage's first ability:* When [Phage the Untouchable](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable) comes into play, if you didn't play it from your hand, you lose the game.
 
 The distinction between playing a card from your hand and putting a card into play from your hand was subtle to the point of unintelligibility. We want people other than Level 3 judges to be able to understand the game. Here's what the wordings of these cards will become:
 
-*[Elvish Piper](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper):* ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): You may put a creature card from your hand onto the battlefield.  
+*[Elvish Piper](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper):* ![Green mana](/assets/mana/green.svg), ![Tap](/assets/mana/tap.svg): You may put a creature card from your hand onto the battlefield.  
 *Phage's first ability:* When [Phage the Untouchable](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable) enters the battlefield, if you didn't cast it from your hand, you lose the game.
 
 Much better. In the new world, you'll play lands, cast spells, activate abilities, and play cards that might be lands or spells (as with [Mind's Desire](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire)).
@@ -159,15 +159,15 @@ However, the acknowledgment that this zone is, in fact, fully within the game do
 
 There's a further change that escaped our notice before the ***Magic** 2010* set was printed, but it'll be implemented on new cards starting with the *Zendikar* set. Where this issue gets *really* confusing is when a spell or ability that resolves during the end step has an "at end of turn" delayed triggered ability appended to it. [Rakdos Guildmage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)'s second ability is a perfect example. Here's what it says currently:
 
-*[Rakdos Guildmage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)'s second ability:* ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): Put a 2/1 red Goblin creature token with haste into play. Remove it from the game at end of turn.
+*[Rakdos Guildmage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)'s second ability:* ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg): Put a 2/1 red Goblin creature token with haste into play. Remove it from the game at end of turn.
 
 It boggles the mind that if you activate this ability during the end step, after "at end of turn" triggers have already triggered, that you'd get to keep the token through nearly the entire next turn. This was called the "end-of-turn loophole," and it wasn't a problem for power reasons—it was a problem because it was ridiculously unintuitive. I think that confusion is alleviated not only by using the new template, but by adding the word "next" within it, like so:
 
-*[Rakdos Guildmage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)'s second ability:* ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): Put a 2/1 red Goblin creature token with haste into play. Remove it from the game at the beginning of the next end step.
+*[Rakdos Guildmage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)'s second ability:* ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg): Put a 2/1 red Goblin creature token with haste into play. Remove it from the game at the beginning of the next end step.
 
 That makes so much more sense it makes my toes curl. But that covers just one of the changes to this ability's wording. When it's fully updated, it'll really look like this:
 
-*[Rakdos Guildmage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)'s second ability:* ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): Put a 2/1 red Goblin creature token with haste onto the battlefield. Exile it at the beginning of the next end step.
+*[Rakdos Guildmage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)'s second ability:* ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg): Put a 2/1 red Goblin creature token with haste onto the battlefield. Exile it at the beginning of the next end step.
 
 Now that's an ability!
 

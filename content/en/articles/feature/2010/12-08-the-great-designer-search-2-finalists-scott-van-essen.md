@@ -97,7 +97,7 @@ CR01
 
 KEN: A cool partner to the black intimidate creature. It feels like this cycle belongs in other designer's sets to combo with maybe retaliate and requiem with some templating changes.
 
-MG: I like this card. It lets you pre-pay the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) necessary to give your fatty haste, so you can attack with your six-drop on turn six (for example). Plus, it's usually not that hard to figure out when it's a good time to sacrifice it.
+MG: I like this card. It lets you pre-pay the ![Red mana](/assets/mana/red.svg) necessary to give your fatty haste, so you can attack with your six-drop on turn six (for example). Plus, it's usually not that hard to figure out when it's a good time to sacrifice it.
 
 ZH: This is exactly the right cost for a creature with this ability. Good job.
 
@@ -212,7 +212,7 @@ MG: Rage intrigues me. I like it enough to want to play with it more and continu
 
 I'd be very interested in trying rage as an ETB ability that includes haste. That eliminates a number of decision points, and basically turns each of these cards into a virtual vanilla split card—do you want a [Ball Lightning](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning) (without trample) or a [Gray Ogre](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Ogre)? This might be a terrible idea (how many [Ball Lightning](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning)s can an environment handle?), but it's something that might be worth testing.
 
-ZH: This is a better rage card than the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) 1/1, but rage still doesn't feel like a mechanic to me as much as it feels like an ability that would be cool on a single card. What is my reward?
+ZH: This is a better rage card than the ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg) 1/1, but rage still doesn't feel like a mechanic to me as much as it feels like an ability that would be cool on a single card. What is my reward?
 
 MR: I made my notes above about my thoughts on rage. I'm happy to see a vanilla creature with the new ability.
 
@@ -256,13 +256,13 @@ CR10
  Target creature gets +X/+0 and gains First Strike until end of turn  
 *Watermark: Native*
 
-KEN: Here's the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) spell you can sink all your mana into for Igniter of Lost Souls. But first strike as a sorcery? I don't get it. This would make a nice combat trick at instant.
+KEN: Here's the ![X generic mana](/assets/mana/x.svg) spell you can sink all your mana into for Igniter of Lost Souls. But first strike as a sorcery? I don't get it. This would make a nice combat trick at instant.
 
-MG: It's a sorcery, so it's not a combat trick. Rather, it's ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) damage to the opponent's head on a battlefield with no blockers, or it's a sort of [Edict](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edict) (as your opponent will often choose to chump whatever creature you pump). It feels like an entirely reasonable spell conceptually, and I believe it's a bad card that some players will mistake for a good card, which is always an interesting spot to be.
+MG: It's a sorcery, so it's not a combat trick. Rather, it's ![X generic mana](/assets/mana/x.svg) damage to the opponent's head on a battlefield with no blockers, or it's a sort of [Edict](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edict) (as your opponent will often choose to chump whatever creature you pump). It feels like an entirely reasonable spell conceptually, and I believe it's a bad card that some players will mistake for a good card, which is always an interesting spot to be.
 
 ZH: This, on the other hand, is awesome. It has a lot of positive invisible text ("provoke" comes to mind) and can serve a variety of different roles. Good job.
 
-MR: I am obliged to say that I don't like ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) spells at common. I am glad that you made this a sorcery, as an instant would have been used more defensively which isn't what red is about. (Design has to be very careful to make sure that we don't design cards that when played optimally fight against that color's philosophy.) If you want to follow my advice *and* Ken's advice, you could change this card to an instant with "target attacking creature."
+MR: I am obliged to say that I don't like ![X generic mana](/assets/mana/x.svg) spells at common. I am glad that you made this a sorcery, as an instant would have been used more defensively which isn't what red is about. (Design has to be very careful to make sure that we don't design cards that when played optimally fight against that color's philosophy.) If you want to follow my advice *and* Ken's advice, you could change this card to an instant with "target attacking creature."
 
 CR11  
  Blood Shock  
@@ -273,7 +273,7 @@ CR11
 *Paincast* - If you were dealt damage this turn, CARDNAME deals 4 damage to that target instead  
 *Watermark: Prisoner*
 
-KEN: We have a running joke of doing ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) 2/4 damage instants ([Burst Lightning](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning), [Galvanic Blast](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast)). So I suggest ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) instead of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)! The paincast rider will come up in games, but it's not the most fun thing ever to trigger yourself. Hopefully this designer didn't put [Karplusan Forest](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karplusan+Forest) in this set.
+KEN: We have a running joke of doing ![Red mana](/assets/mana/red.svg) 2/4 damage instants ([Burst Lightning](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning), [Galvanic Blast](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast)). So I suggest ![Red mana](/assets/mana/red.svg) instead of ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)! The paincast rider will come up in games, but it's not the most fun thing ever to trigger yourself. Hopefully this designer didn't put [Karplusan Forest](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karplusan+Forest) in this set.
 
 MG: Like rage, paincast intrigues me. I definitely want to see and experience more of it. It has a great conceptual feel for this world. The downside is that either you have to ping yourself to use it (which violates the flavor, at least in my mind), or your opponent wields too much control over when the bonus turns on. Bloodthirst, a very successful mechanic, works the opposite way—it encourages you to be aggressive, then rewards you for doing so. This mechanic punishes you for being aggressive (sneaking in one or two points of damage might enable your opponent's paincast cards ... are you sure you want to attack?), which is generally not a message we want to convey. Still, I'm curious if paincast would change your play style, as you try to lure your opponent into attacking you. I'm certainly not sold, but I am intrigued.
 
@@ -292,7 +292,7 @@ KEN: I actually think this is what I had in the [Bull Rush](https://web.archive.
 
 MG: That's cool. It's sideways removal or it's upside on your own creature.
 
-ZH: I'd probably cost this at ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) so it's actually feasible to use on your own creature, but I like this combination of abilities and flavor.
+ZH: I'd probably cost this at ![Red mana](/assets/mana/red.svg) so it's actually feasible to use on your own creature, but I like this combination of abilities and flavor.
 
 MR: I like the flavor.
 
@@ -321,7 +321,7 @@ CR14
  Draw a card.  
 *Watermark: Native*
 
-KEN: Damage spells that deal 2 are better off being instants for combat. There are swaths of players that aren't interested in an effect like this. While I see the combo with the paincast cards below, I'd leave that more in the realm of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) instant, deal 1 damage (or a [Rain of Embers](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rain+of+Embers) effect). This seems new for newness's sake, not a well-crafted tool.
+KEN: Damage spells that deal 2 are better off being instants for combat. There are swaths of players that aren't interested in an effect like this. While I see the combo with the paincast cards below, I'd leave that more in the realm of ![Red mana](/assets/mana/red.svg) instant, deal 1 damage (or a [Rain of Embers](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rain+of+Embers) effect). This seems new for newness's sake, not a well-crafted tool.
 
 MG: Interesting [Flame Rift](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Rift) variant. It turns on your paincast, though you've already spent three mana this turn so I don't know what you've got left. Again, I could totally see this flavored as a rioting prisoner card.
 

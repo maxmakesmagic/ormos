@@ -75,7 +75,7 @@ render_recovery: []
 
 ![45411](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=45411)
 
-**[Moss Monster](https://web.archive.org/web/20111003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=45411)** – *Eighth Edition* common. *Eighth Edition* marked the tenth anniversary of **Magic: The Gathering** and it included at least one previously unreprinted card from each previous set. For *Legends*, that selection was difficult, because all the really sensible cards had already been reprinted. And that's why a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) 3/6 got the call!
+**[Moss Monster](https://web.archive.org/web/20111003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=45411)** – *Eighth Edition* common. *Eighth Edition* marked the tenth anniversary of **Magic: The Gathering** and it included at least one previously unreprinted card from each previous set. For *Legends*, that selection was difficult, because all the really sensible cards had already been reprinted. And that's why a ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) 3/6 got the call!
 
 ![Frankenstein's Monster](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frankenstein%27s+Monster)
 

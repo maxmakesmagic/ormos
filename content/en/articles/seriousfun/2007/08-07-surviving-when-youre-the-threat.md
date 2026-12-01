@@ -158,7 +158,7 @@ Find a strategy that doesn't have to strangle the table to win. Lay back, let th
 
 Of course, this depends on everyone Not Attacking You. They might still decide, without even checking, that you are The Threat regardless of your cards. But there's a better-than-even chance that they're killing you because it actually is the best strategy; maybe if you toned down your act, you might not force the knife to your own throat. 
 
-(Fun point for multiplayer: Numot the Devastator says "two target lands," meaning that you can attack Phil and then pay the ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) to blow up Larry's lands. Or, in the case of Josh—who *did* have a turn-three Numot when I kept a land-light hand—you can attack Jack and blow up Ferrett's lands. *Good game, fella*!) 
+(Fun point for multiplayer: Numot the Devastator says "two target lands," meaning that you can attack Phil and then pay the ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg) to blow up Larry's lands. Or, in the case of Josh—who *did* have a turn-three Numot when I kept a land-light hand—you can attack Jack and blow up Ferrett's lands. *Good game, fella*!) 
 
 ### Have More Synergy
 

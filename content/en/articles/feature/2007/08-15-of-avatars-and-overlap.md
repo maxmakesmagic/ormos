@@ -211,7 +211,7 @@ As I said before I ventured into the Standard with Vanguard metagame, *Tenth Edi
 **Participation avatar – Arcanis the Omnipotent**  
  Starting hand size = 8  
  Starting life total = 17  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif), Return a creature you control with converted mana cost X to its owner's hand: Draw a number of cards chosen at random between 0 and X. X can't be 0.
+![X generic mana](/assets/mana/x.svg), Return a creature you control with converted mana cost X to its owner's hand: Draw a number of cards chosen at random between 0 and X. X can't be 0.
 
 My first idea was to make a deck that runs cheap creatures with come-in-play abilities, such as [Coiling Oracle](https://web.archive.org/web/20070815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle), as Arcanis can reuse them. However, in this deck the Arcanis avatar felt clearly inferior to the Oni of Wild Places avatar, and what I made just looked like a bad Oni deck. That is why I don't expect that the Arcanis avatar will become viable for competitive play. But I wanted to look for something else that specifically catered to the ability Arcanis offers, and I found an unlikely but cool infinite combo.
 
@@ -266,7 +266,7 @@ The goal of this deck is to get the following pieces in play. One [Magus of the 
 **Prize avatar – Squee Goblin Nabob**  
  Starting hand size = 10  
  Starting life total = 16  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): Prevent the next 1 damage that would be dealt to target creature you control this turn. 
+![1 generic mana](/assets/mana/colorless1.svg): Prevent the next 1 damage that would be dealt to target creature you control this turn. 
 
 The ability is close to completely useless. Damage prevention has never been a relevant ability for Constructed play. However, the +3 hand size is amazing. Starting with ten cards instead of seven is a big difference, and it works particularly well for a powerful but inconsistent combo deck.
 

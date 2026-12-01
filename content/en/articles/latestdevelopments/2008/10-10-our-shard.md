@@ -130,7 +130,7 @@ As outlined in a recent [Ask Wizards Rules Corner](https://web.archive.org/web/2
 
 In the Beginning
 
-For me, these articles are a look backwards in time. For example, [Angel's Herald](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel%27s+Herald) was created almost exactly 365 days ago. At the time it was known as " ." Then two weeks later it was given its first actual name, Herald of Triple Angel. The Herald was a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) 1/3 with the following text.
+For me, these articles are a look backwards in time. For example, [Angel's Herald](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel%27s+Herald) was created almost exactly 365 days ago. At the time it was known as " ." Then two weeks later it was given its first actual name, Herald of Triple Angel. The Herald was a ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg) 1/3 with the following text.
 
 > Sacrifice CARDNAME, a green creature, and a blue creature: Get a \[Super Angel\] from anywhere and put it into play.
 
@@ -180,7 +180,7 @@ Being in the time-delayed world of **Magic** Ramp;D, it becomes difficult to rec
 
 [Empyrial Archangel](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empyrial+Archangel) is a card I have a distinct memory of working on. The old wording above just doesn't feel right. Our mythic rare cycle of giant creatures are all supposed to be super-exciting Timmy cards. They are supposed to be immediately recognizable as kick-ass **Magic** cards.
 
-The words "If a spell or ability targets CARDNAME, counter that spell or ability unless its controller pays ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)" don't scream out, "awesome." Instead they were giving everybody problems. As a developer, in a crisis such as this one, I go to my old standby technique: figure out what the heart of the card is, and go from there.
+The words "If a spell or ability targets CARDNAME, counter that spell or ability unless its controller pays ![4 generic mana](/assets/mana/colorless4.svg)" don't scream out, "awesome." Instead they were giving everybody problems. As a developer, in a crisis such as this one, I go to my old standby technique: figure out what the heart of the card is, and go from there.
 
 This was an Angel that was supposed to protect its controller from harm and be tough to deal with itself. So in that spirit, I suggested removing "If a spell or ability targets CARDNAME, counter that spell or ability unless its controller pays 4" and adding shroud. Shroud is just a cooler way to say that giant block of text, and it does practically the same thing. That is exactly what we did, and made the Angel a 5/8 for good measure.
 

@@ -189,7 +189,7 @@ Josh has a black-white [Astral Slide](https://web.archive.org/web/20070626000000
 
 ### [Aura of Silence](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aura+of+Silence)
 
-What turns this from an old *Weatherlight* curiosity into a backbreaking enchantment is a slight change in the Oracle wording. Time was, this read, "Artifact and enchantment spells cost target opponent an additional ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) to play." Now it says, "Artifact and enchantment spells *your opponents play* cost ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) more to play."
+What turns this from an old *Weatherlight* curiosity into a backbreaking enchantment is a slight change in the Oracle wording. Time was, this read, "Artifact and enchantment spells cost target opponent an additional ![2 generic mana](/assets/mana/colorless2.svg) to play." Now it says, "Artifact and enchantment spells *your opponents play* cost ![2 generic mana](/assets/mana/colorless2.svg) more to play."
 
 So now you have a card that acts like a mini-[Squeeze](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squeeze) on enchantments and artifacts on *all* of your opponents, slowing them down… and if someone *does* manage to muscle his way past your Aura, well, you pop it and kill his. That's really flexible, and well worth the price. 
 
@@ -506,7 +506,7 @@ I like [Privileged Position](https://web.archive.org/web/20070626000000/http://g
 
 For a slim investment, you too can have people looking other ways to attack you! This puts people in an ugly situation: either stunt their development to attack you with what they have, or leave you alone while you build up power. Neither is good, which is why these cards are good.
 
-They will not, however, stave off all attacks. Bad players rely exclusively on a [Propaganda](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Propaganda) or two for protection-but *someone* is eventually going to play a big ugly dragon and pay the ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) to smash face. Have a wall or two, or some bounce, or some creature kill. Don't count on this for everything.
+They will not, however, stave off all attacks. Bad players rely exclusively on a [Propaganda](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Propaganda) or two for protection-but *someone* is eventually going to play a big ugly dragon and pay the ![2 generic mana](/assets/mana/colorless2.svg) to smash face. Have a wall or two, or some bounce, or some creature kill. Don't count on this for everything.
 
 In other news, I couldn't remember the name of the *Kamigawa* version of [Propaganda](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Propaganda), so I Googled "White Propaganda" to find the name. Boy, was *I* surprised. 
 

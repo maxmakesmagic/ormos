@@ -180,7 +180,7 @@ render_recovery: []
 
 **What card or cards earned your team the most wins on Saturday and why?**  
  Nassif: [Soratami Mirror-Guard](https://web.archive.org/web/20050312000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Mirror-Guard)  
- Tsang: The Mirror-guard 3/1 flyer for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+ Tsang: The Mirror-guard 3/1 flyer for ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
  Rood: [Soratami Mirror-Guard](https://web.archive.org/web/20050312000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Mirror-Guard)
 
 **Tell us one interesting or surprising thing from Friday or Saturday.**  

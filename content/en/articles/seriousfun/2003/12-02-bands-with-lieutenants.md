@@ -86,7 +86,7 @@ Here they are, in no particular order:
 **[Ayesha Tanaka](https://web.archive.org/web/20031202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ayesha+Tanaka)**  
  I have mentioned this card in one recent column: I sent my readers a coded signal shortly before *Mirrodin* previews began that artifacts would be good again, by recommending use of this card. (Okay, I didn't exactly recommend it. But I mentioned it, which is really more than it deserves.)
 
-Just in case you're not swinging with this beatstick (and what 2/2 for four colored mana wouldn't be in a beatdown deck?), you can hold it back and annoy those players who happen to have artifacts with activated abilities...assuming they can't pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif). *("Daaamn yoooouuuuu, Fellllwaaar Stoooonnne!!!")*
+Just in case you're not swinging with this beatstick (and what 2/2 for four colored mana wouldn't be in a beatdown deck?), you can hold it back and annoy those players who happen to have artifacts with activated abilities...assuming they can't pay ![White mana](/assets/mana/white.svg). *("Daaamn yoooouuuuu, Fellllwaaar Stoooonnne!!!")*
 
 **[Nature's Blessing](https://web.archive.org/web/20031202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Blessing)**  
  Here's an engine that lets you ignore banding altogether, which really is the best sort of banding card. It enables madness cards from *Torment*, and it also has the nice side effect of being permanent. It's really not such a bad card, come to think of it. Hey, banding is good!

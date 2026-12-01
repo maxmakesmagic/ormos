@@ -291,7 +291,7 @@ Based on the widespread agreement that Morphling is probably the most overpowere
 >  Yes.*  
 >  \[Andre Garcia\]
 > 
-> *Only lacks: ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Morphling makes your bed.*  
+> *Only lacks: ![Blue mana](/assets/mana/blue.svg): Morphling makes your bed.*  
 >  \[Ramon\]
 > 
 > *"SWEET! What's my ability say?" "DUDE! What's my ability say?" "SWEEEET!!! What's my ability say!?!?"*  

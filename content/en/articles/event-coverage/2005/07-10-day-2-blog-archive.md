@@ -133,7 +133,7 @@ Paul Sottosantiが[昨日の英語版記事で行っていた特集](/en/article
 
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/feat5_1.jpg)
 
-**石田 格**：それまでとれているカードによりますし、黒といっても何色と組んでいるかによりますね。たとえば青黒ならばノータイムで《崩老卑の囁き》ですし、墓地がまったく肥えない白黒ならば《大牙の衆の忍び》ということもあるかもしれません。緑黒の場合はともかく![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)とか![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)といったダブルシンボルが増えて事故りがちですから、相手をハメ殺すためにマナの拘束が優しい《大牙の衆の忍び》かもしれません。赤黒なんかだとそれこそクリーチャーの内容によりますし、まさにケースバイケースですね。
+**石田 格**：それまでとれているカードによりますし、黒といっても何色と組んでいるかによりますね。たとえば青黒ならばノータイムで《崩老卑の囁き》ですし、墓地がまったく肥えない白黒ならば《大牙の衆の忍び》ということもあるかもしれません。緑黒の場合はともかく![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)とか![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)といったダブルシンボルが増えて事故りがちですから、相手をハメ殺すためにマナの拘束が優しい《大牙の衆の忍び》かもしれません。赤黒なんかだとそれこそクリーチャーの内容によりますし、まさにケースバイケースですね。
 
 **小室 修**：《崩老卑の囁き》ですね。たしかに手札を捨てさせるカード、《夜陰の本殿/[Honden of Night's Reach](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Night%27s+Reach)》とか《目覚めの悪夢/[Waking Nightmare](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waking+Nightmare)》のようなカードの評価は救済の手札関連カードのからみで上昇していると思います。でも、救済の黒にはアテになる除去が《影麻呂の手中/[Kagemaro's Clutch](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kagemaro%27s+Clutch)》くらいしかないですから、救済にも手札破壊はあるわけですし、ここは《崩老卑の囁き》でしょう。
 
@@ -209,7 +209,7 @@ Hoaenが《ゆらめく玻璃凧/[Shimmering Glasskite](https://web.archive.org/
 
 流れは間違いなく大礒のものだ。
 
-先手Hoaenは先手マリガンから2ターン目の![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)で土地が止まってしまい、さらに大礒の《困窮/[Distress](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress)》によって期待のブロッカー候補であった3マナ1/4の《川の水神/[River Kaijin](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Kaijin)》を捨てさせられてしまったのだった。
+先手Hoaenは先手マリガンから2ターン目の![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)で土地が止まってしまい、さらに大礒の《困窮/[Distress](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress)》によって期待のブロッカー候補であった3マナ1/4の《川の水神/[River Kaijin](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Kaijin)》を捨てさせられてしまったのだった。
 
 他方、大礒は開幕ターンに《ゴブリンの群勢/[Goblin Cohort](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Cohort)》、2ターン目に《凍らし/[Frostling](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostling)》、3ターン目に《困窮/[Distress](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress)》で手札破壊というスタートである。
 

@@ -71,7 +71,7 @@ Here's the original sketch from artist Justin Sweet:
 
 ![](https://i.ormos.uk/09/cd/09cde855bed17eac2693b727a4d6ce03abc98c3a0b20093bac5428b00d3b981e.jpg)  
 
-Looks great, right? But it needed a small visual cue to represent the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) activation cost. Just a little visual representation of the five colors.
+Looks great, right? But it needed a small visual cue to represent the ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg) activation cost. Just a little visual representation of the five colors.
 
 ![](https://i.ormos.uk/ac/86/ac86a6406560e3b2dedef318d54dbe90b205d5ce29bd7497c8ce6e4a0ae5814c.jpg)  
 

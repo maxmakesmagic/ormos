@@ -64,6 +64,6 @@ Modern rules state that a creature that is removed from the game has no memory o
 The Oracle wording reads:
 
 > You may choose not to untap Tawnos's Coffin during your untap step.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), : Target creature phases out. It can't phase in as long as Tawnos's Coffin remains tapped. When Tawnos's Coffin leaves play or becomes untapped, the creature phases in tapped.
+> ![3 generic mana](/assets/mana/colorless3.svg), : Target creature phases out. It can't phase in as long as Tawnos's Coffin remains tapped. When Tawnos's Coffin leaves play or becomes untapped, the creature phases in tapped.
 
 Phasing moves a creature to another zone (called the "phase zone") which behaves differently than the "removed-from-play" zone. Phased creatures remember all their characteristics and come back into play as if they never left.

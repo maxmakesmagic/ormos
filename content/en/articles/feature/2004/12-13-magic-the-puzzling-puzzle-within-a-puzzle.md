@@ -332,7 +332,7 @@ Think you've got it? Click here to reveal the solution!
 
 > A) 2/1
 > 
-> B) ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)
+> B) ![Red mana](/assets/mana/red.svg)
 > 
 > C) *Tempest*
 
@@ -348,9 +348,9 @@ Think you've got it? Click here to reveal the solution!
 
 6) **[Underworld Dreams](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Dreams)** 
 
-> This is the only card from *Legends* or *Chronicles* with ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) in its cost that is still Extended legal.
+> This is the only card from *Legends* or *Chronicles* with ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) in its cost that is still Extended legal.
 > 
-> A) [Commander Greven il-Vec](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commander+Greven+il-Vec) or [Cateran Overlord](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cateran+Overlord) (both ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)). The creatures in the list exactly die to the next creature without surviving (ie: the 5/3 kills the 2/5 in combat without a point of damage to spare, the 3/6 kills the 5/3, etc.) There are several 4/7 creatures to come next in the series, and two 7/5 creatures. There are currently no 5/8 creatures, however, so either of the two 7/5's would be the end of the series. 
+> A) [Commander Greven il-Vec](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commander+Greven+il-Vec) or [Cateran Overlord](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cateran+Overlord) (both ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)). The creatures in the list exactly die to the next creature without surviving (ie: the 5/3 kills the 2/5 in combat without a point of damage to spare, the 3/6 kills the 5/3, etc.) There are several 4/7 creatures to come next in the series, and two 7/5 creatures. There are currently no 5/8 creatures, however, so either of the two 7/5's would be the end of the series. 
 > 
 > B) [Chromium](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromium) (*Legends* or *Chronicles*). [Chromium](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromium) is the next element in the periodic table, descending. Yes, [Mangara's Blessing](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mangara%27s+Blessing) was intentionally misspelled.
 
@@ -362,9 +362,9 @@ Think you've got it? Click here to reveal the solution!
 
 8) **[Psychatog](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)**
 
-> This is the only Extended-legal ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) card that meets the power/toughness criteria.
+> This is the only Extended-legal ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg) card that meets the power/toughness criteria.
 > 
-> A) [Haunting Apparition](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Apparition) (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif))
+> A) [Haunting Apparition](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Apparition) (![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg))
 > 
 > B) [Atog](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog) (1/2). The rest are functional reprints. This is an actual reprint.
 
@@ -372,7 +372,7 @@ Think you've got it? Click here to reveal the solution!
 
 > This is the only card with imprint that has a converted mana cost of 2. 
 > 
-> A) [Arcbound Ravager](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)). Notice that CARD 9 in the main puzzle is imprinted with [Mana Leak](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). The other choices for this puzzle have a converted mana cost of 1, 8, and 9. There are no cards with imprint that have these CMC's.
+> A) [Arcbound Ravager](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) (![2 generic mana](/assets/mana/colorless2.svg)). Notice that CARD 9 in the main puzzle is imprinted with [Mana Leak](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). The other choices for this puzzle have a converted mana cost of 1, 8, and 9. There are no cards with imprint that have these CMC's.
 
 10) **Swamp**
 
@@ -398,11 +398,11 @@ Think you've got it? Click here to reveal the solution!
 
 > A) [Dissipate](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate) (Richard Kane Ferguson). The parallel is that the second spell does the same as the first spell, but also removes the target from the game. The analogy is still not perfect. For example, the card could be [Mana Drain](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Drain), since [Disintegrate](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate) is a souped-up version of [Blaze](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze), as [Mana Drain](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Drain) is of [Counterspell](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). Taking clue B into account, though, it's clearly [Dissipate](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate).
 > 
-> B) [Counterspell](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif))
+> B) [Counterspell](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) (![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg))
 
 15) **[Chill](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chill)**
 
-> A) [Ertai's Meddling](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ertai%27s+Meddling) (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)).
+> A) [Ertai's Meddling](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ertai%27s+Meddling) (![Blue mana](/assets/mana/blue.svg)).
 > 
 > B) [Circle of Protection: Shadow](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Shadow) (*Tempest*, Enchantment, CMC of 2). The rest are misprinted cards.
 
@@ -470,9 +470,9 @@ Other: Removed From Game / Sideboard:
 
 *   Play [Chrome Mox](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), imprinting [Fire/Ice](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire%2FIce).
 
-*   Tap your lands and the Mox for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif).
+*   Tap your lands and the Mox for ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg).
 
-*   Cast [Cunning Wish](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) (with ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)) and fetch [Fire/Ice](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire%2FIce) (that you imprinted on the Mox.)
+*   Cast [Cunning Wish](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) (with ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)) and fetch [Fire/Ice](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire%2FIce) (that you imprinted on the Mox.)
 
 *   Cast [Fire/Ice](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire%2FIce) targeting [Grim Lavamancer](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) and [Mogg Fanatic](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic).
 

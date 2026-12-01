@@ -93,7 +93,7 @@ Click here.
 
 ![](https://i.ormos.uk/ef/7e/ef7eefe45d8b0a24052a1114213186e5a85c841298d61a22afd61b4458d344c2.jpg)
 
-That's a pretty spicy package right there. A 5/5 Elf Warrior for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)? Given that you'll naturally be playing with Elves (and their mana-generating abilities), this could be out by turn three without too much trouble. Even if it was vanilla, you'd still have a pretty darned big creature out early, ready to beat down at will.
+That's a pretty spicy package right there. A 5/5 Elf Warrior for ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)? Given that you'll naturally be playing with Elves (and their mana-generating abilities), this could be out by turn three without too much trouble. Even if it was vanilla, you'd still have a pretty darned big creature out early, ready to beat down at will.
 
 Obviously, based on the artful way we've blacked out the card here, Wren's Run Packmaster *isn't* a vanilla 5/5. But bear with me for a moment as I unveil this little casual champion to you, bit by bit. 
 
@@ -124,7 +124,7 @@ Wren's Run Packmaster, in effect, offers you three choices:
 *   You can bank against a [Wrath of God](https://web.archive.org/web/20070925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) by Championing some large threat like an [Elvish Aberration](https://web.archive.org/web/20070925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Aberration)—or, better yet, an [Elvish Soultiller](https://web.archive.org/web/20070925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Soultiller).
 *   You can try to beat the system both ways by abusing it with comes-into-play stuff.
 
-That's a pretty nice set of options for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)... and that would be pretty neat, even if that was all there was to it. But there *is* more!
+That's a pretty nice set of options for ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)... and that would be pretty neat, even if that was all there was to it. But there *is* more!
 
 Click here.
 

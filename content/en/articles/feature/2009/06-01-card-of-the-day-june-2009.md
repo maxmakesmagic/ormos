@@ -63,7 +63,7 @@ render_recovery: []
 ---
 ![Hurloon Minotaur](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hurloon+Minotaur)
 
-**[Hurloon Minotaur](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurloon+Minotaur)** – *Limited Edition Alpha* common. There was a time when [Hurloon Minotaur](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurloon+Minotaur) was the official face of **Magic: The Gathering**, appearing on shirts, jackets, and even welcoming people to game stores as a giant statue. Unfortunately, a vanilla 2/3 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) wasn't good enough to live up to the image.
+**[Hurloon Minotaur](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurloon+Minotaur)** – *Limited Edition Alpha* common. There was a time when [Hurloon Minotaur](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurloon+Minotaur) was the official face of **Magic: The Gathering**, appearing on shirts, jackets, and even welcoming people to game stores as a giant statue. Unfortunately, a vanilla 2/3 for ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) wasn't good enough to live up to the image.
 
 ![Vedalken Heretic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Heretic)
 
@@ -103,7 +103,7 @@ render_recovery: []
 
 ![Krosan Cloudscraper](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Cloudscraper)
 
-**[Krosan Cloudscraper](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Cloudscraper)** – *Legions* rare. In the art for [Krosan Cloudscraper](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Cloudscraper), it's ripping up chunks of the Krosan forest that surrounds it. That's represented in its mechanics by the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) upkeep cost!
+**[Krosan Cloudscraper](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Cloudscraper)** – *Legions* rare. In the art for [Krosan Cloudscraper](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Cloudscraper), it's ripping up chunks of the Krosan forest that surrounds it. That's represented in its mechanics by the ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) upkeep cost!
 
 ![Celestial Ancient](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Celestial+Ancient)
 

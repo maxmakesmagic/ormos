@@ -75,7 +75,7 @@ render_recovery: []
 
 ![26621](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=26621)
 
-**[Fireball](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=26621)** – *Beatdown Box Set* common. [Fireball](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) has had a lot of different wordings as the rules team tried to take the [original version](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=197) and make it work. For the *Beatdown Box*, it was even printed with a new mana cost: ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)Y![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)!
+**[Fireball](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=26621)** – *Beatdown Box Set* common. [Fireball](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) has had a lot of different wordings as the rules team tried to take the [original version](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=197) and make it work. For the *Beatdown Box*, it was even printed with a new mana cost: ![X generic mana](/assets/mana/x.svg)Y![Red mana](/assets/mana/red.svg)!
 
 ![Cathedral Membrane](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cathedral+Membrane)
 

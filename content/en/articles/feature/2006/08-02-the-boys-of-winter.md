@@ -109,7 +109,7 @@ Ironfoot's flavor text is not quite as good as the art or name, but that does no
 
 It may not be a poetic masterpiece, but it does wrap in a bit of the *Coldsnap* storyline with the Ironfoot being a high-maintenance crank. It might be slowing down, but it's still rounding third.
 
-Why did we give the Ironfoot a bum rap, right from the start? Because its mechanic told us to. It does not untap on its own, and you have to make an icy effort to get it to do so. That sounds like old Number Seven if you ask me. (Wow, did I date myself with that Grizzly Adams reference or what?) Given that ornery mechanic, the art, name, and flavor text support it as well as any other card I can think of. ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif) later, Ironfoot crosses home plate and the crowd goes wild.
+Why did we give the Ironfoot a bum rap, right from the start? Because its mechanic told us to. It does not untap on its own, and you have to make an icy effort to get it to do so. That sounds like old Number Seven if you ask me. (Wow, did I date myself with that Grizzly Adams reference or what?) Given that ornery mechanic, the art, name, and flavor text support it as well as any other card I can think of. ![4 generic mana](/assets/mana/colorless4.svg) later, Ironfoot crosses home plate and the crowd goes wild.
 
 ### [Boreal Druid](https://web.archive.org/web/20060802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Druid)
 

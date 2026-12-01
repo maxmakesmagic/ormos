@@ -97,7 +97,7 @@ The boundlessly cheerful editor for DailyMTG.com, and fellow Commander fanatic, 
 > 
 > And I have also some green, white, and blue spells, like big creatures, enchantments, and counterspells.
 > 
-> I think that Derevi, Empyrial Tactician is a great commander because she can always go back to the battlefield, paying ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) using her activated ability (3 if you untap a land after that). In spite of your enemy is always killing her, she can always return to the battlefield and she's cheap. She also has flying.
+> I think that Derevi, Empyrial Tactician is a great commander because she can always go back to the battlefield, paying ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Green mana](/assets/mana/green.svg) using her activated ability (3 if you untap a land after that). In spite of your enemy is always killing her, she can always return to the battlefield and she's cheap. She also has flying.
 > 
 > My opponent plays a [Jhoira of the Ghitu](https://web.archive.org/web/20140220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jhoira+of+the+Ghitu) deck and he is always beating me.
 > 

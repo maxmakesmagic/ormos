@@ -60,15 +60,15 @@ render_recovery: []
 
 ダメージレースで先行したFriesは5ターン目に《樹を跳ねるロリアン/[Treespring Lorian](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treespring+Lorian)》を6マナで召喚。真木はこれを迎撃すべく、《疑惑の冠/[Crown of Suspicion](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Suspicion)》を纏わせた《切り刻まれた軍勢/[Severed Legion](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Severed+Legion)》を展開してターンを返したのだった。
 
-6ターン目。Friesは裏向きの《変異/Morph》クリーチャー2体と《ロリアン》とで突撃。真木は《変異/Morph》の片方を《ノスリ》で、《ロリアン》を4/1となった《軍勢》でブロック宣言。ここでFriesは満面の笑みを浮かべながら![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)を支払ってブロックされた方の《変異/Morph》クリーチャーを《ロリアン》へと変身させたのだった。
+6ターン目。Friesは裏向きの《変異/Morph》クリーチャー2体と《ロリアン》とで突撃。真木は《変異/Morph》の片方を《ノスリ》で、《ロリアン》を4/1となった《軍勢》でブロック宣言。ここでFriesは満面の笑みを浮かべながら![5 generic mana](/assets/mana/colorless5.svg)![Green mana](/assets/mana/green.svg)を支払ってブロックされた方の《変異/Morph》クリーチャーを《ロリアン》へと変身させたのだった。
 
-ここで押し切られてしまうことだけはなんとしても避けたい真木（ライフ11）。![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)という偏ったマナベースではあるものの、ここで《魂無き者》を展開してターンを返した。ちなみに、《アンデッドの剣闘士》をFriesがサイクリングしてあったため、現在3/3である。
+ここで押し切られてしまうことだけはなんとしても避けたい真木（ライフ11）。![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)という偏ったマナベースではあるものの、ここで《魂無き者》を展開してターンを返した。ちなみに、《アンデッドの剣闘士》をFriesがサイクリングしてあったため、現在3/3である。
 
 続く7ターン目も、Friesは《変異/Morph》と《ロリアン》とでアタック宣言。真木は当然《変異/Morph》を《魂無き者》でブロックしたわけなのだが、ここで《変異/Morph》が《うねるバジリスク/[Serpentine Basilisk](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpentine+Basilisk)》に変身。両者は相打ちとなり、真木の残りライフがわずか6点に。そして、《切り刻まれた軍勢》を展開してターンを真木へ渡した。
 
 瀕死の真木。しかし、ギリギリのタイミングで《ただれたゴブリン/[Festering Goblin](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin)》と2体目の《魂無き者》をここで召喚。Friesの召喚してくれた《軍勢》をあわせると、この《魂無き者》は6/6という素晴らしいサイズだ。このお陰もあって、続く第8ターンをFriesはドロー・ゴーで終えている。
 
-状況は膠着したかのように思われたのだが...真木のマナベースが![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)という異常な偏りっぷりのままである。ここで苦笑を浮かべつつ《樹皮革のやっかいもの》をサイクリングするも、緑マナは引けず。結局、ハンドの《堕ちたる僧侶/[Fallen Cleric](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Cleric)》を裏向きに召喚してターンエンド。
+状況は膠着したかのように思われたのだが...真木のマナベースが![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)という異常な偏りっぷりのままである。ここで苦笑を浮かべつつ《樹皮革のやっかいもの》をサイクリングするも、緑マナは引けず。結局、ハンドの《堕ちたる僧侶/[Fallen Cleric](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Cleric)》を裏向きに召喚してターンエンド。
 
 そして、マナベースのかみ合わないままだった真木を尻目に、Friesは待望の7マナ目を引き当てることに成功する。そして、第9・第10ターンに連続して《クローサの地鳴り獣/[Krosan Groundshaker](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Groundshaker)》を展開してきたのだった。
 
@@ -78,7 +78,7 @@ render_recovery: []
 
 **Game 2**
 
-今度こそは色マナトラブルを回避したい真木。今回は順調に![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)とマナベースを構築していった。
+今度こそは色マナトラブルを回避したい真木。今回は順調に![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)とマナベースを構築していった。
 
 しかし、ダメージレースの主導権を握ったのは一戦目の勢いそのままのFries。《エルフの戦士/[Elvish Warrior](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior)》、《変異/Morph》、《変異/Morph》とクリーチャーを連打して最高の立ち上がりを迎えたのだった。ちょっとせこいかも。
 

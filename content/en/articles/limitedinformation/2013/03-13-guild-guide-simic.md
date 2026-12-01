@@ -141,9 +141,9 @@ Here is a breakdown of the important non-rare evolve creatures you'll see flappi
 
   
 
-Besides the one-drops, these two seafood-sampler-sounding guys are the cores of the Simic deck. [Shambleshark](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambleshark) is the premier two-drop in the deck and is an important piece of the puzzle. The good news is that he isn't particularly good in other decks and costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), so you can get him late. I don't risk it, though; I just take them whenever I see them. 
+Besides the one-drops, these two seafood-sampler-sounding guys are the cores of the Simic deck. [Shambleshark](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambleshark) is the premier two-drop in the deck and is an important piece of the puzzle. The good news is that he isn't particularly good in other decks and costs ![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg), so you can get him late. I don't risk it, though; I just take them whenever I see them. 
 
-Other decks, though, do take [Crocanura](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crocanura). Even as a 1/3 with reach for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), he is fine. A [Giant Spider](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Spider) for that cost is quite nice, and he doesn't stop growing there. Yes, [the frogadile](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=the+frogadile) does a great job of halting would-be opponents who want to race, all while beating down nicely when the time is right. 
+Other decks, though, do take [Crocanura](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crocanura). Even as a 1/3 with reach for ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg), he is fine. A [Giant Spider](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Spider) for that cost is quite nice, and he doesn't stop growing there. Yes, [the frogadile](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=the+frogadile) does a great job of halting would-be opponents who want to race, all while beating down nicely when the time is right. 
 
 Uncommon Evolvers
 
@@ -274,7 +274,7 @@ A card I will run is [Ooze Flux](https://web.archive.org/web/20130313000000/http
 
 The trick is to have two early evolve creatures with a few counters on them. You can pay the cost for [Ooze Flux](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ooze+Flux), remove two counters, make a 2/2, and then evolve them back again so you can repeat the process. 
 
-The game doesn't go too long when you can make 2/2s for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) as many times as you can pay for it. Super fun card, and powerful too. 
+The game doesn't go too long when you can make 2/2s for ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg) as many times as you can pay for it. Super fun card, and powerful too. 
 
 I hope you get a chance to draft this awesome deck in *Gatecrash*. With any luck, you will evolve your creatures as much as your Limited skill set. 
 

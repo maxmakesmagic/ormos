@@ -99,7 +99,7 @@ So I’m sitting here nursing two mysteriously broken kneecaps, thinking that th
 
 You know, the smaller they are, the cuter they are. I’d rather pet a yapping Chihuahua then get mauled by Frank “Pit Bull” Torkelson. Wait, did I say Frank? I meant a regular Pit Bull. Not the kind of greasy bruiser who’d take a large wooden stick to your legs for a dime. Never met a guy like that at all.
 
-As I was saying, the smaller the Goblin, the better the Goblin. Why pay five, four, three, even two mana when the best of the best cost a single ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)? This week’s column explores the littlest guys that could, the Goblins that cost just one ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) to play.
+As I was saying, the smaller the Goblin, the better the Goblin. Why pay five, four, three, even two mana when the best of the best cost a single ![Red mana](/assets/mana/red.svg)? This week’s column explores the littlest guys that could, the Goblins that cost just one ![Red mana](/assets/mana/red.svg) to play.
 
 ![Goblin Balloon Brigade](https://i.ormos.uk/07/40/0740f3b9d019be94aad7cdd9b43dbe681d3cb1aee40d2a1116934a5752793a90.jpg)
 
@@ -152,13 +152,13 @@ Once in a while you might just get a Goblin angry. Thus you end up with [Raging 
 
 Goblins just love to guard their valuables. Those damned Elves, Humans, Dwarves, Kobolds, Ogres, and Squirrels (Editor’s note: Squirrels?) are constantly trying to steal those precious, precious rocks that goblins are so fond of hording. Sometimes these rocks are as big as a mountain. In fact, sometimes those rocks ARE a mountain! That’s why they have [Goblin Patrol](https://web.archive.org/web/20021009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Patrol)s and [Mogg Sentry](https://web.archive.org/web/20021009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mogg%2BSentry) to keep an eye out for roving bands of Merfolk intent on uprooting their precious, precious 50,000 ton treasure.
 
-The only Goblin with an ounce of sense is [Festering Goblin](https://web.archive.org/web/20021009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin). Sure, he costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) instead of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) to play, but at least he knows he’s better off dead.
+The only Goblin with an ounce of sense is [Festering Goblin](https://web.archive.org/web/20021009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin). Sure, he costs ![Black mana](/assets/mana/black.svg) instead of ![Red mana](/assets/mana/red.svg) to play, but at least he knows he’s better off dead.
 
 Next Week: An intricate look at the various rules and regulations…
 
 *(sound of a bat whacking against a leg)*
 
-Next week: ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) cost Goblins, and why we love them.
+Next week: ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg) cost Goblins, and why we love them.
 
 Ouch.
 

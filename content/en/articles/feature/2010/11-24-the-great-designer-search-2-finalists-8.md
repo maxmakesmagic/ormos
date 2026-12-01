@@ -140,7 +140,7 @@ MR: The one weird thing about gold that I didn't mention above is that it bleeds
 
 KEN: So strong. Wondering if this needs the swampwalk ability. Black mirrors will fight over this creature.
 
-MR: This was obviously either ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif). I think you got it right doing only two mercenaries.
+MR: This was obviously either ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg) or ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg). I think you got it right doing only two mercenaries.
 
 **CB07 - Giant Cockroach**  
  3B  
@@ -256,7 +256,7 @@ MR: I think I would have liked this spell with just the creature kill. We've bee
 
 KEN: Great!
 
-MR: I already made this note on the last applicant who used it. Not a huge fan as I don't like ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) spells at common, but it does serve your set well. I would have put it at uncommon but there are R&D members who would have fought for common.
+MR: I already made this note on the last applicant who used it. Not a huge fan as I don't like ![X generic mana](/assets/mana/x.svg) spells at common, but it does serve your set well. I would have put it at uncommon but there are R&D members who would have fought for common.
 
 **CB18 – Hoard**  
  XB  
@@ -265,7 +265,7 @@ MR: I already made this note on the last applicant who used it. Not a huge fan a
 
 KEN: [Iceberg](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iceberg)! Hoarding resources that can't be disrupted like this is probably too dangerous, though.
 
-MR: If you were going to have one ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) spell at common, I'd choose this over CB17. This definitely feels like something you want in at least uncommon.
+MR: If you were going to have one ![X generic mana](/assets/mana/x.svg) spell at common, I'd choose this over CB17. This definitely feels like something you want in at least uncommon.
 
 **Comments:**  
  I was very happy with how clear the feedback was on my previous submission, including an explicit assignment for this week. If I had wanted to submit the best selection of Utopian commons I could, I would have gone with red. However, I needed to show that I could innovate and hit more than one note of my theme. I chose to focus tightly on a "commerce" theme for black, using mercenaries, gold, and payments to bring this across mechanically.

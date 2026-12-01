@@ -119,7 +119,7 @@ I always found this card to be very annoying as it promotes players sitting arou
 
 ![Cleanse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cleanse)
 
-During *Torment* development, [Major Teroh](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Major+Teroh) had a rather weak special ability. (“![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), Sacrifice CARDNAME: Remove target black permanent from the game.”) I felt the card needed a better special ability so I started thinking about flavorful white hose blacks effects. Inspired by [Cleanse](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleanse), I suggested his new ability.
+During *Torment* development, [Major Teroh](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Major+Teroh) had a rather weak special ability. (“![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg), Sacrifice CARDNAME: Remove target black permanent from the game.”) I felt the card needed a better special ability so I started thinking about flavorful white hose blacks effects. Inspired by [Cleanse](https://web.archive.org/web/20020304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleanse), I suggested his new ability.
 
 **Cocoon**
 

@@ -139,17 +139,17 @@ The gods of Theros grant their favors to those whose *devotion* is great enough.
 
 Your devotion to a color is the number of mana symbols of that color in the mana costs of permanents you control. There are cards that count devotion to each of the five colors, and they have many different effects based on that devotion. Some examples:
 
-*   A permanent that costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) adds one to your devotion to black.
-*   A permanent that costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) adds three to your devotion to red.
-*   A permanent that costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) adds one to your devotion to green and one to your devotion to white.
+*   A permanent that costs ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg) adds one to your devotion to black.
+*   A permanent that costs ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) adds three to your devotion to red.
+*   A permanent that costs ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg) adds one to your devotion to green and one to your devotion to white.
 
 Devotion counts only mana symbols in your permanents' mana costs—the cost in the upper right corner of the card. Mana symbols in text boxes, such as activation costs or the big mana symbols on basic lands, do *not* count toward your devotion. Only colored mana symbols count; it doesn't matter how much a permanent costs to cast, just how much colored mana. A permanent that looks at your devotion to a color counts the mana symbols in its own cost.
 
-It doesn't come up in *Theros*, but hybrid mana symbols and other unusual colored mana symbols also count toward your devotion to each of their colors. For example, a permanent that costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red-green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red-green.gif) adds two to your devotion to red and two to your devotion to green.
+It doesn't come up in *Theros*, but hybrid mana symbols and other unusual colored mana symbols also count toward your devotion to each of their colors. For example, a permanent that costs ![Red or green mana](/assets/mana/red-green.svg)![Red or green mana](/assets/mana/red-green.svg) adds two to your devotion to red and two to your devotion to green.
 
 ![Karametra's Acolyte](https://i.ormos.uk/72/75/727500a3bab6a8a29d7fbc7d98bb84c22663a0e7abb1861e5f0990622cd0b0ed.jpg)  
 
-Karametra's Acolyte, for example, always adds at least ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to your mana pool, because it has ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) in its mana cost. The ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) symbols in its text box don't count.
+Karametra's Acolyte, for example, always adds at least ![Green mana](/assets/mana/green.svg) to your mana pool, because it has ![Green mana](/assets/mana/green.svg) in its mana cost. The ![Green mana](/assets/mana/green.svg) symbols in its text box don't count.
 
 Five gods appear on cards in *Theros* as legendary enchantment creatures with the creature type God. But they don't manifest as creatures on the battlefield until your devotion to their color is high enough.
 

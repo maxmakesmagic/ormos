@@ -65,10 +65,10 @@ These were the instructions given to the artist:
 Interestingly, at the time, [Shifting Sliver](https://web.archive.org/web/20030819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shifting+Sliver) did not give an evasion ability to other Slivers. Instead it was:
 
 > Shifting Sliver  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature - Sliver  
->  All Sliver cards in players' hands have cycling ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif).  
->  Cycling ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)*(![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), Discard this card from your hand: Draw a card.)*  
+>  All Sliver cards in players' hands have cycling ![2 generic mana](/assets/mana/colorless2.svg).  
+>  Cycling ![2 generic mana](/assets/mana/colorless2.svg)*(![2 generic mana](/assets/mana/colorless2.svg), Discard this card from your hand: Draw a card.)*  
 >  2/2
 
 ### 2\. Sketches

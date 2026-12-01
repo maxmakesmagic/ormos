@@ -89,7 +89,7 @@ On Monday, Mark Rosewater explained the design of the “cog” and “gear” c
 
 ### The Cog Helpers
 
-The *Fifth Dawn* design file contained many, many sub themes--quite a few more than what are in the set now. All that extra stuff going on buried the “cog” (read as: “artifact that costs 1 mana or less”) theme, and almost doomed it. The fact that “Cog Bear” (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif); 2/2; When CARDNAME comes into play, return a cog from your graveyard to your hand) and “Cog Collector” (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif); 1/1; ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), : Return a cog from your graveyard to your hand) were so similar did little to convince the development team that the theme was robust enough to support more than a card or two, if it should exist at all.
+The *Fifth Dawn* design file contained many, many sub themes--quite a few more than what are in the set now. All that extra stuff going on buried the “cog” (read as: “artifact that costs 1 mana or less”) theme, and almost doomed it. The fact that “Cog Bear” (![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg); 2/2; When CARDNAME comes into play, return a cog from your graveyard to your hand) and “Cog Collector” (![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg); 1/1; ![White mana](/assets/mana/white.svg), : Return a cog from your graveyard to your hand) were so similar did little to convince the development team that the theme was robust enough to support more than a card or two, if it should exist at all.
 
 Mark leapt to the defense of the cog helpers, and pleaded that development give them another look. His argument--that they would play very well in limited and would enable some fun (if not competitive) decks--was sound, and the team sat down to see if the theme could be salvaged.
 
@@ -102,10 +102,10 @@ In an attempt to distance it from Cog Bear and create more combo potential, deve
 ![Auriok Salvagers](https://i.ormos.uk/51/7e/517e6524f5b2c407f92852e018a28dfbc2da3bdc52f7e080c4531c158af0826b.jpg)
 
 Cog Collector  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Creature - Human Archaeologist  
  2/4  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): Return target cog card from your graveyard to your hand.
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg): Return target cog card from your graveyard to your hand.
 
 That change made the Collector a lot harder to kill and opened the door for him to be used more than once per turn. Eventually a mana was shaved off his activation cost so that he'd be more useful earlier in the game, and he was printed as [Auriok Salvagers](https://web.archive.org/web/20041224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Salvagers).
 
@@ -132,24 +132,24 @@ As I struggled to explain how it worked, Brian just shook his head. It was way m
 Mark came up with this:
 
 **Throwing Gear**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
  Artifact  
  T, Sacrifice an artifact: CARDNAME deals 1 damage to target creature or player. Whenever an artifact comes into play, you may untap CARDNAME.
 
 **Phyrexian Gear**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact  
 , Sacrifice a creature: Target player draws a card.  
  Whenever a creature comes into play, you may untap CARDNAME. 
 
 **Cog Gear**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
  Artifact  
 : Put a non-creature artifact card with a mana cost of 1 or less from your graveyard into play.  
  Whenever a creature goes to a graveyard from play, you may untap CARDNAME. 
 
 **Breeding Gear**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless7.gif)  
+![7 generic mana](/assets/mana/colorless7.svg)  
  Artifact  
 : Put a 2/2 green NAME token into play.  
  Whenever an artifact is put into the graveyard from play, you may untap CARDNAME.
@@ -157,25 +157,25 @@ Mark came up with this:
 I talked with Brian about what triggers and effects development liked and didn't like, and what effects the block was already heavy on, and we changed these around a bit. We didn't want card drawing to be part of the infinite engine, so we worked milling your opponent into the mix. That way the combo could beat stuff like [Worship](https://web.archive.org/web/20041224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship) or [Leonin Elder](https://web.archive.org/web/20041224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Elder). We also switched around what was sacrificed for what effect, giving us the following four cards:
 
 **Milling Gear**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
  Artifact  
 , Sacrifice an artifact: Target player puts the top X cards of his or her library into his or her graveyard, where X is the converted mana cost of the artifact sacrificed.  
  Whenever an artifact comes into play, untap CARDNAME.
 
 **Flinging Gear**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact  
 , Sacrifice a creature: CARDNAME deals 1 damage to target creature or player.  
  Whenever a creature comes into play, you may untap CARDNAME. 
 
 **Reinforcing Gear**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
  Artifact  
 : Put a non-creature artifact card with a mana cost of 1 or less from your graveyard into play.  
  Whenever a creature goes to a graveyard from play, you may untap CARDNAME. 
 
 **Breeding Gear**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless7.gif)  
+![7 generic mana](/assets/mana/colorless7.svg)  
  Artifact  
 : Put a 2/2 green NAME token into play.  
  Whenever an artifact is put into the graveyard from play, you may untap CARDNAME.
@@ -238,7 +238,7 @@ Some final remarks on cogs and gears:
 *   The goal behind the gears all along was to make a group of cards that combined to win the game, but were all useful and interesting on their own. I believe we accomplished that. The best way to use any one of the Stations is not by building the "Great Machine," but by finding other unique ways to abuse its reusability.
 *   ![Steelshaper's Gift](https://i.ormos.uk/12/16/1216e95ff23d27b0384e53030f052009b320a455e38a0f0bf851d4e24027d3aa.jpg)
 
-    [Steelshaper's Gift](https://web.archive.org/web/20041224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steelshaper%27s+Gift) at one point in design read: "Search your library for an equipment or gear card" and it had scry 2. (It cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) then.) The scry and gear-tutoring were deemed unnecessary and were cut, thus eliminating the need for the gears to have a subtype.
+    [Steelshaper's Gift](https://web.archive.org/web/20041224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steelshaper%27s+Gift) at one point in design read: "Search your library for an equipment or gear card" and it had scry 2. (It cost ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg) then.) The scry and gear-tutoring were deemed unnecessary and were cut, thus eliminating the need for the gears to have a subtype.
 *   [Summoning Station](https://web.archive.org/web/20041224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoning+Station) does not make artifact creatures – the tokens are colorless 2/2 Pinchers, but are not artifacts. [Sliver Queen](https://web.archive.org/web/20041224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen) and [Brood Sliver](https://web.archive.org/web/20041224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brood+Sliver) are other examples of cards that make colorless tokens.
 *   If more than one creature comes into play at one time (via [Beacon of Creation](https://web.archive.org/web/20041224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Creation), for example), [Blasting Station](https://web.archive.org/web/20041224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasting+Station) triggers that many times. You can respond in between the resolution of each trigger by activating the Station.
 *   [Trinket Mage](https://web.archive.org/web/20041224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) can be used as a blue “mana fixer" by searching up artifact lands from your deck.

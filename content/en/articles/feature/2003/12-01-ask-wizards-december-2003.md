@@ -64,10 +64,10 @@ A: From **Ron Foster**, Japan Organized Play Manager:
  "The Shichifukujin Dragon card is indeed real. It was created as a special commemorative card for the opening of the DCI Japan Tournament Center several years ago, in 1996. The card was based on a Japanese legendary lucky dragon, and Christopher Rush was commissioned to do the art. The card text reads:
 
 Shichifukujin Dragon  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![6 generic mana](/assets/mana/colorless6.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Summon Dragon (0/0)  
  When Shichifukujin Dragon comes into play, put seven +1/+1 counters on it.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), Sacrifice two +1/+1 counters: Put three +1/+1 counters on Shichifukujin Dragon at end of turn. Play this ability as a sorcery.
+![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg), Sacrifice two +1/+1 counters: Put three +1/+1 counters on Shichifukujin Dragon at end of turn. Play this ability as a sorcery.
 
 "(At the time the card was created, the rules were different--with the rules as they are now, as the card is written it would immediately die upon coming into play!)
 

@@ -139,7 +139,7 @@ Many older cards will be updated in the Oracle card reference to use this new te
 ![244828](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=244828)
 
 [Archon of Justice](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archon+of+Justice)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Archon  
  4/4  
  Flying  
@@ -156,9 +156,9 @@ The ***Magic** 2012* core set has three artifacts with "of Empires" in their nam
 ![Scepter of Empires](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scepter+of+Empires)
 
 [Scepter of Empires](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scepter+of+Empires)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Scepter of Empires deals 1 damage to target player. It deals 3 damage to that player instead if you control artifacts named Crown of Empires and Throne of Empires.
+![Tap](/assets/mana/tap.svg): Scepter of Empires deals 1 damage to target player. It deals 3 damage to that player instead if you control artifacts named Crown of Empires and Throne of Empires.
 
 *   Whether or not you control the correct artifacts is determined when the ability resolves.
 
@@ -175,7 +175,7 @@ The ***Magic** 2012* core set has a cycle of lands that produce two colors of ma
 [Dragonskull Summit](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonskull+Summit)  
  Land  
  Dragonskull Summit enters the battlefield tapped unless you control a Swamp or a Mountain.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) to your mana pool.
+![Tap](/assets/mana/tap.svg): Add ![Black mana](/assets/mana/black.svg) or ![Red mana](/assets/mana/red.svg) to your mana pool.
 
 *   These lands check for lands you control with either of the two listed land types, not either of the two listed names. The lands they check for don't have to be basic lands. For example, if you control [Stomping Ground](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground) (a nonbasic land with the land types Mountain and Forest), Dragonskull Summit will enter the battlefield untapped.
 
@@ -188,7 +188,7 @@ The ***Magic** 2012* core set has a cycle of artifacts that let you gain life wh
 ![221521](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=221521)
 
 [Kraken's Eye](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kraken%27s+Eye)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact  
  Whenever a player casts a blue spell, you may gain 1 life.
 
@@ -203,7 +203,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Jace, Memory Adept](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Memory+Adept)
 
 [Jace, Memory Adept](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Memory+Adept)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Planeswalker -- Jace  
  4  
  \[+1\]: Draw a card. Target player puts the top card of his or her library into his or her graveyard.  
@@ -235,9 +235,9 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![226589](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=226589)
 
 [Act of Treason](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
- Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn. (It can attack and ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) this turn.)
+ Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn. (It can attack and ![Tap](/assets/mana/tap.svg) this turn.)
 
 *   You may target any creature with Act of Treason, including one that is untapped or one that you already control.
 
@@ -246,7 +246,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Adaptive Automaton](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adaptive+Automaton)
 
 [Adaptive Automaton](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adaptive+Automaton)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact Creature -- Construct  
  2/2  
  As Adaptive Automaton enters the battlefield, choose a creature type.  
@@ -262,7 +262,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Aegis Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aegis+Angel)
 
 [Aegis Angel](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aegis+Angel)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Angel  
  5/5  
  Flying  
@@ -277,7 +277,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![227222](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=227222)
 
 [AEther Adept](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=AEther+Adept)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Human Wizard  
  2/2  
  When AEther Adept enters the battlefield, return target creature to its owner's hand.
@@ -287,20 +287,20 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Alabaster Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alabaster+Mage)
 
 [Alabaster Mage](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alabaster+Mage)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Human Wizard  
  2/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): Target creature you control gains lifelink until end of turn. (Damage dealt by the creature also causes its controller to gain that much life.)
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg): Target creature you control gains lifelink until end of turn. (Damage dealt by the creature also causes its controller to gain that much life.)
 
 *   Multiple instances of lifelink on the same creature provide no additional benefit. The creature's controller gains life equal the damage dealt and no more.
 
 ![245188](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=245188)
 
 [Alluring Siren](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alluring+Siren)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Siren  
  1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target creature an opponent controls attacks you this turn if able.
+![Tap](/assets/mana/tap.svg): Target creature an opponent controls attacks you this turn if able.
 
 *   If there are multiple combat phases in a turn, the creature must attack only in the first one in which it's able to.
 
@@ -313,7 +313,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Angelic Destiny](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angelic+Destiny)
 
 [Angelic Destiny](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Destiny)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Enchantment -- Aura  
  Enchant creature  
  Enchanted creature gets +4/+4, has flying and first strike, and is an Angel in addition to its other types.  
@@ -326,7 +326,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Arachnus Spinner](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arachnus+Spinner)
 
 [Arachnus Spinner](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arachnus+Spinner)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Spider  
  5/7  
  Reach (This creature can block creatures with flying.)  
@@ -343,7 +343,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Arachnus Web](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arachnus+Web)
 
 [Arachnus Web](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arachnus+Web)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)  
  Enchantment -- Aura  
  Enchant creature  
  Enchanted creature can't attack or block, and its activated abilities can't be activated.  
@@ -360,10 +360,10 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Arbalest Elite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arbalest+Elite)
 
 [Arbalest Elite](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbalest+Elite)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Human Archer  
  2/3  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Arbalest Elite deals 3 damage to target attacking or blocking creature. Arbalest Elite doesn't untap during your next untap step.
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg), ![Tap](/assets/mana/tap.svg): Arbalest Elite deals 3 damage to target attacking or blocking creature. Arbalest Elite doesn't untap during your next untap step.
 
 *   If the creature is an illegal target when Arbalest Elite's ability tries to resolve, the ability will be countered and none of its effects will happen. Arbalest Elite will untap during its controller's next untap step.
 
@@ -372,7 +372,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![241990](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=241990)
 
 [Autumn's Veil](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Autumn%27s+Veil)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![Green mana](/assets/mana/green.svg)  
  Instant  
  Spells you control can't be countered by blue or black spells this turn, and creatures you control can't be the targets of blue or black spells this turn.
 
@@ -393,7 +393,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![244252](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=244252)
 
 [Blood Seeker](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Seeker)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Vampire Shaman  
  1/1  
  Whenever a creature enters the battlefield under an opponent's control, you may have that player lose 1 life.
@@ -403,7 +403,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Bloodlord of Vaasgoth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodlord+of+Vaasgoth)
 
 [Bloodlord of Vaasgoth](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodlord+of+Vaasgoth)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Vampire Warrior  
  3/3  
  Bloodthirst 3 (If an opponent was dealt damage this turn, this creature enters the battlefield with three +1/+1 counters on it.)  
@@ -419,7 +419,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![244246](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=244246)
 
 [Brink of Disaster](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brink+of+Disaster)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment -- Aura  
  Enchant creature or land  
  When enchanted permanent becomes tapped, destroy it.
@@ -435,7 +435,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![236460](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=236460)
 
 [Call to the Grave](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+the+Grave)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment  
  At the beginning of each player's upkeep, that player sacrifices a non-Zombie creature.  
  At the beginning of the end step, if no creatures are on the battlefield, sacrifice Call to the Grave.
@@ -449,11 +449,11 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![234070](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=234070)
 
 [Cemetery Reaper](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cemetery+Reaper)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Zombie  
  2/2  
  Other Zombie creatures you control get +1/+1.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Exile target creature card from a graveyard. Put a 2/2 black Zombie creature token onto the battlefield.
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg), ![Tap](/assets/mana/tap.svg): Exile target creature card from a graveyard. Put a 2/2 black Zombie creature token onto the battlefield.
 
 *   Cemetery Reaper grants +1/+1 to all other Zombie creatures you control, not just the ones its ability puts onto the battlefield.
 
@@ -462,7 +462,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Chandra, the Firebrand](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chandra%2C+the+Firebrand)
 
 [Chandra, the Firebrand](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+the+Firebrand)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Planeswalker -- Chandra  
  3  
  \[+1\]: Chandra, the Firebrand deals 1 damage to target creature or player.  
@@ -486,7 +486,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![226585](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=226585)
 
 [Chandra's Outrage](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Chandra's Outrage deals 4 damage to target creature and 2 damage to that creature's controller.
 
@@ -497,7 +497,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![226591](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=226591)
 
 [Combust](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Combust)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Combust can't be countered by spells or abilities.  
  Combust deals 5 damage to target white or blue creature. The damage can't be prevented.
@@ -517,7 +517,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![244249](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=244249)
 
 [Consume Spirit](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![X generic mana](/assets/mana/x.svg)![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Spend only black mana on X.  
  Consume Spirit deals X damage to target creature or player and you gain X life.
@@ -529,9 +529,9 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Crown of Empires](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crown+of+Empires)
 
 [Crown of Empires](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Empires)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Tap target creature. Gain control of that creature instead if you control artifacts named Scepter of Empires and Throne of Empires.
+![3 generic mana](/assets/mana/colorless3.svg), ![Tap](/assets/mana/tap.svg): Tap target creature. Gain control of that creature instead if you control artifacts named Scepter of Empires and Throne of Empires.
 
 *   If you control artifacts named [Scepter of Empires](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scepter+of+Empires) and [Throne of Empires](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throne+of+Empires), the targeted creature won't be tapped. You'll just gain control of it.
 
@@ -540,7 +540,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Crumbling Colossus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crumbling+Colossus)
 
 [Crumbling Colossus](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling+Colossus)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
  Artifact Creature -- Golem  
  7/4  
  Trample (If this creature would assign enough damage to its blockers to destroy them, you may have it assign the rest of its damage to defending player or planeswalker.)  
@@ -551,10 +551,10 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![221895](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=221895)
 
 [Cudgel Troll](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cudgel+Troll)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Troll  
  4/3  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif): Regenerate Cudgel Troll. (The next time this creature would be destroyed this turn, it isn't. Instead tap it, remove all damage from it, and remove it from combat.)
+![Green mana](/assets/mana/green.svg): Regenerate Cudgel Troll. (The next time this creature would be destroyed this turn, it isn't. Instead tap it, remove all damage from it, and remove it from combat.)
 
 *   Activating Cudgel Troll's ability causes a "regeneration shield" to be created for it. The next time Cudgel Troll would be destroyed that turn, the regeneration shield is used up instead. This works only if Cudgel Troll is dealt lethal damage, dealt damage from a source with deathtouch, or affected by a spell or ability that says to "destroy" it. Other effects that cause Cudgel Troll to be put into the graveyard (such as reducing its toughness to 0 or sacrificing it) don't destroy it, so regeneration won't save it. If it hasn't been used, the regeneration shield goes away as the turn ends.
 
@@ -565,7 +565,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Dark Favor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Favor)
 
 [Dark Favor](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Favor)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment -- Aura  
  Enchant creature  
  When Dark Favor enters the battlefield, you lose 1 life.  
@@ -576,7 +576,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Divine Favor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Divine+Favor)
 
 [Divine Favor](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Favor)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
  Enchantment -- Aura  
  Enchant creature  
  When Divine Favor enters the battlefield, you gain 3 life.  
@@ -587,12 +587,12 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![227305](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=227305)
 
 [Djinn of Wishes](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Djinn+of+Wishes)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Djinn  
  4/4  
  Flying  
  Djinn of Wishes enters the battlefield with three wish counters on it.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), Remove a wish counter from Djinn of Wishes: Reveal the top card of your library. You may play that card without paying its mana cost. If you don't, exile it.
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg), Remove a wish counter from Djinn of Wishes: Reveal the top card of your library. You may play that card without paying its mana cost. If you don't, exile it.
 
 *   You play the revealed card as part of the resolution of Djinn of Wishes's ability. Timing restrictions based on the card's type (such as creature or sorcery) are ignored. Other play restrictions are not (such as "Cast \[this card\] only during combat").
 
@@ -605,7 +605,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Doubling Chant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doubling+Chant)
 
 [Doubling Chant](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Chant)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  For each creature you control, you may search your library for a creature card with the same name as that creature. Put those cards onto the battlefield, then shuffle your library.
 
@@ -618,9 +618,9 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Druidic Satchel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Druidic+Satchel)
 
 [Druidic Satchel](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Druidic+Satchel)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Reveal the top card of your library. If it's a creature card, put a 1/1 green Saproling creature token onto the battlefield. If it's a land card, put that card onto the battlefield under your control. If it's a noncreature, nonland card, you gain 2 life.
+![2 generic mana](/assets/mana/colorless2.svg), ![Tap](/assets/mana/tap.svg): Reveal the top card of your library. If it's a creature card, put a 1/1 green Saproling creature token onto the battlefield. If it's a land card, put that card onto the battlefield under your control. If it's a noncreature, nonland card, you gain 2 life.
 
 *   If the revealed card is both a creature and a land (such as Dryad Arbor), you'll put a Saproling creature token and that card onto the battlefield.
 
@@ -629,7 +629,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Dungrove Elder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dungrove+Elder)
 
 [Dungrove Elder](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dungrove+Elder)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Treefolk  
  \*/\*  
  Hexproof (This creature can't be the target of spells or abilities your opponents control.)  
@@ -644,9 +644,9 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![221525](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=221525)
 
 [Elixir of Immortality](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elixir+of+Immortality)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
  Artifact  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): You gain 5 life. Shuffle Elixir of Immortality and your graveyard into their owner's library.
+![2 generic mana](/assets/mana/colorless2.svg), ![Tap](/assets/mana/tap.svg): You gain 5 life. Shuffle Elixir of Immortality and your graveyard into their owner's library.
 
 *   Paying the activation cost of Elixir of Immortality's ability doesn't cause it to leave the battlefield. If you have a way to untap it, you can activate the ability multiple times in response to itself.
 
@@ -657,11 +657,11 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![237007](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=237007)
 
 [Elvish Archdruid](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Archdruid)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Elf Druid  
  2/2  
  Other Elf creatures you control get +1/+1.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to your mana pool for each Elf you control.
+![Tap](/assets/mana/tap.svg): Add ![Green mana](/assets/mana/green.svg) to your mana pool for each Elf you control.
 
 *   Elvish Archdruid's first ability affects only other Elves you control. However, Elvish Archdruid's second ability counts all Elves you control -- including itself.
 
@@ -670,12 +670,12 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![221550](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=221550)
 
 [Fireball](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![X generic mana](/assets/mana/x.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Fireball deals X damage divided evenly, rounded down, among any number of target creatures and/or players.  
- Fireball costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) more to cast for each target beyond the first.
+ Fireball costs ![1 generic mana](/assets/mana/colorless1.svg) more to cast for each target beyond the first.
 
-*   If, for example, X is 5 and you choose three target creatures, Fireball has a total cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless7.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) (even though its mana cost is just ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)). If those creatures are all still legal targets as Fireball resolves, it deals 1 damage to each of them.
+*   If, for example, X is 5 and you choose three target creatures, Fireball has a total cost of ![7 generic mana](/assets/mana/colorless7.svg)![Red mana](/assets/mana/red.svg) (even though its mana cost is just ![5 generic mana](/assets/mana/colorless5.svg)![Red mana](/assets/mana/red.svg)). If those creatures are all still legal targets as Fireball resolves, it deals 1 damage to each of them.
 
 *   Fireball's damage is divided as Fireball resolves, not as it's cast, because there are no choices involved. The division involves only targets that are still legal at that time.
 
@@ -684,18 +684,18 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![244720](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=244720)
 
 [Flameblast Dragon](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flameblast+Dragon)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Dragon  
  5/5  
  Flying  
- Whenever Flameblast Dragon attacks, you may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif). If you do, Flameblast Dragon deals X damage to target creature or player.
+ Whenever Flameblast Dragon attacks, you may pay ![X generic mana](/assets/mana/x.svg)![Red mana](/assets/mana/red.svg). If you do, Flameblast Dragon deals X damage to target creature or player.
 
-*   You choose the target when the ability triggers. When the ability resolves, you choose a value for X and decide whether to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif). If you do decide to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), it's too late for any player to respond since the ability is already in the midst of resolving.
+*   You choose the target when the ability triggers. When the ability resolves, you choose a value for X and decide whether to pay ![X generic mana](/assets/mana/x.svg)![Red mana](/assets/mana/red.svg). If you do decide to pay ![X generic mana](/assets/mana/x.svg)![Red mana](/assets/mana/red.svg), it's too late for any player to respond since the ability is already in the midst of resolving.
 
 ![241858](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=241858)
 
 [Fling](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  As an additional cost to cast Fling, sacrifice a creature.  
  Fling deals damage equal to the sacrificed creature's power to target creature or player.
@@ -709,7 +709,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Frost Breath](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frost+Breath)
 
 [Frost Breath](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Breath)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Tap up to two target creatures. Those creatures don't untap during their controller's next untap step.
 
@@ -718,10 +718,10 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![235191](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=235191)
 
 [Frost Titan](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Giant  
  6/6  
- Whenever Frost Titan becomes the target of a spell or ability an opponent controls, counter that spell or ability unless its controller pays ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif).  
+ Whenever Frost Titan becomes the target of a spell or ability an opponent controls, counter that spell or ability unless its controller pays ![2 generic mana](/assets/mana/colorless2.svg).  
  Whenever Frost Titan enters the battlefield or attacks, tap target permanent. It doesn't untap during its controller's next untap step.
 
 *   Frost Titan's first ability affects each spell (including Aura spells), activated ability, and triggered ability that's controlled by an opponent and that Frost Titan becomes a target of.
@@ -735,7 +735,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Garruk, Primal Hunter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk%2C+Primal+Hunter)
 
 [Garruk, Primal Hunter](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Primal+Hunter)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Planeswalker -- Garruk  
  3  
  \[+1\]: Put a 3/3 green Beast creature token onto the battlefield.  
@@ -751,7 +751,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Garruk's Horde](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk%27s+Horde)
 
 [Garruk's Horde](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Horde)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Beast  
  7/7  
  Trample  
@@ -771,7 +771,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![238329](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=238329)
 
 [Gideon Jura](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Planeswalker -- Gideon  
  6  
  \[+2\]: During target opponent's next turn, creatures that player controls attack Gideon Jura if able.  
@@ -788,7 +788,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 
 *   If Gideon Jura becomes a creature due to his third ability, that doesn't count as having a creature enter the battlefield. Gideon Jura was already on the battlefield; he only changed his types. Abilities that trigger whenever a creature enters the battlefield won't trigger.
 
-*   If Gideon Jura becomes a creature, he can't attack or use any of his ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) abilities (if he gains any) unless he began your most recent turn on the battlefield under your control. This rule cares about when Gideon Jura came under your control, not when he became a creature.
+*   If Gideon Jura becomes a creature, he can't attack or use any of his ![Tap](/assets/mana/tap.svg) abilities (if he gains any) unless he began your most recent turn on the battlefield under your control. This rule cares about when Gideon Jura came under your control, not when he became a creature.
 
 *   Gideon Jura's third ability causes him to become a creature with the creature types Human Soldier. He remains a planeswalker with the planeswalker type Gideon. (He also retains any other card types or subtypes he may have had.) Each subtype is correlated to the proper card type: Gideon is just a planeswalker type (not a creature type), and Human and Soldier are just creature types (not planeswalker types).
 
@@ -803,7 +803,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Gideon's Avenger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gideon%27s+Avenger)
 
 [Gideon's Avenger](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Avenger)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Human Soldier  
  2/2  
  Whenever a creature an opponent controls becomes tapped, put a +1/+1 counter on Gideon's Avenger.
@@ -813,10 +813,10 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Goblin Bangchuckers](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Bangchuckers)
 
 [Goblin Bangchuckers](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bangchuckers)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Goblin Warrior  
  2/2  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Flip a coin. If you win the flip, Goblin Bangchuckers deals 2 damage to target creature or player. If you lose the flip, Goblin Bangchuckers deals 2 damage to itself.
+![Tap](/assets/mana/tap.svg): Flip a coin. If you win the flip, Goblin Bangchuckers deals 2 damage to target creature or player. If you lose the flip, Goblin Bangchuckers deals 2 damage to itself.
 
 *   You choose the target creature or player when you activate the ability. You don't flip the coin until the ability resolves. Players may respond to the ability, but they won't know the results of the coin flip.
 
@@ -825,7 +825,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![220435](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=220435)
 
 [Goblin Grenade](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Grenade)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![Red mana](/assets/mana/red.svg)  
  Sorcery  
  As an additional cost to cast Goblin Grenade, sacrifice a Goblin.  
  Goblin Grenade deals 5 damage to target creature or player.
@@ -839,10 +839,10 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![245185](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=245185)
 
 [Goblin Tunneler](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Tunneler)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Goblin Rogue  
  1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target creature with power 2 or less is unblockable this turn.
+![Tap](/assets/mana/tap.svg): Target creature with power 2 or less is unblockable this turn.
 
 *   The power of the targeted creature is checked both as you target it and as the ability resolves. After the ability resolves, the creature will remain unblockable even if its power becomes greater than 2.
 
@@ -851,7 +851,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Grand Abolisher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grand+Abolisher)
 
 [Grand Abolisher](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Abolisher)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Human Cleric  
  2/2  
  During your turn, your opponents can't cast spells or activate abilities of artifacts, creatures, or enchantments.
@@ -863,17 +863,17 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![234428](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=234428)
 
 [Grim Lavamancer](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![Red mana](/assets/mana/red.svg)  
  Creature -- Human Wizard  
  1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Exile two cards from your graveyard: Grim Lavamancer deals 2 damage to target creature or player.
+![Red mana](/assets/mana/red.svg), ![Tap](/assets/mana/tap.svg), Exile two cards from your graveyard: Grim Lavamancer deals 2 damage to target creature or player.
 
 *   The two cards are exiled as the cost of Grim Lavamancer's ability is paid. Players can't respond to the paying of costs by trying to move those cards to another zone.
 
 ![Guardians' Pledge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Guardians%27+Pledge)
 
 [Guardians' Pledge](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardians%27+Pledge)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Instant  
  White creatures you control get +2/+2 until end of turn.
 
@@ -884,7 +884,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![230756](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=230756)
 
 [Harbor Serpent](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harbor+Serpent)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Serpent  
  5/5  
  Islandwalk (This creature is unblockable as long as defending player controls an Island.)  
@@ -897,7 +897,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Hideous Visage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hideous+Visage)
 
 [Hideous Visage](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Visage)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Creatures you control gain intimidate until end of turn. (Each of those creatures can't be blocked except by artifact creatures and/or creatures that share a color with it.)
 
@@ -908,7 +908,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![245283](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=245283)
 
 [Ice Cage](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice+Cage)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment -- Aura  
  Enchant creature  
  Enchanted creature can't attack or block, and its activated abilities can't be activated.  
@@ -919,7 +919,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![234075](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=234075)
 
 [Incinerate](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Incinerate deals 3 damage to target creature or player. A creature dealt damage this way can't be regenerated this turn.
 
@@ -928,10 +928,10 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![235192](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=235192)
 
 [Inferno Titan](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Giant  
  6/6  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): Inferno Titan gets +1/+0 until end of turn.  
+![Red mana](/assets/mana/red.svg): Inferno Titan gets +1/+0 until end of turn.  
  Whenever Inferno Titan enters the battlefield or attacks, it deals 3 damage divided as you choose among one, two, or three target creatures and/or players.
 
 *   You divide the damage as you put Inferno Titan's triggered ability on the stack, not as it resolves. Each target must be assigned at least 1 damage. (In other words, as you put the ability on the stack, you choose whether to have it deal 3 damage to a single target, 2 damage to one target and 1 damage to another target, or 1 damage to each of three targets.)
@@ -939,7 +939,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Jace, Memory Adept](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Memory+Adept)
 
 [Jace, Memory Adept](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Memory+Adept)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Planeswalker -- Jace  
  4  
  \[+1\]: Draw a card. Target player puts the top card of his or her library into his or her graveyard.  
@@ -955,17 +955,17 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Jace's Archivist](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%27s+Archivist)
 
 [Jace's Archivist](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Archivist)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Vedalken Wizard  
  2/2  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Each player discards his or her hand, then draws cards equal to the greatest number of cards a player discarded this way.
+![Blue mana](/assets/mana/blue.svg), ![Tap](/assets/mana/tap.svg): Each player discards his or her hand, then draws cards equal to the greatest number of cards a player discarded this way.
 
 *   If this ability causes a player to draw more cards than are left in his or her library, that player loses the game as a state-based action. If this ability causes all players to do this, the game is a draw.
 
 ![220182](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=220182)
 
 [Lifelink](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifelink)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)  
  Enchantment -- Aura  
  Enchant creature  
  Enchanted creature has lifelink. (Damage dealt by the creature also causes its controller to gain that much life.)
@@ -975,7 +975,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![235193](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=235193)
 
 [Manabarbs](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manabarbs)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Enchantment  
  Whenever a player taps a land for mana, Manabarbs deals 1 damage to that player.
 
@@ -990,7 +990,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![230764](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=230764)
 
 [Manic Vandal](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manic+Vandal)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Human Warrior  
  2/2  
  When Manic Vandal enters the battlefield, destroy target artifact.
@@ -1000,7 +1000,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Master Thief](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+Thief)
 
 [Master Thief](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Thief)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Human Rogue  
  2/2  
  When Master Thief enters the battlefield, gain control of target artifact for as long as you control Master Thief.
@@ -1014,7 +1014,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![220116](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=220116)
 
 [Mesa Enchantress](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesa+Enchantress)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Human Druid  
  0/2  
  Whenever you cast an enchantment spell, you may draw a card.
@@ -1024,7 +1024,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![238572](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=238572)
 
 [Mind Control](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Control)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment -- Aura  
  Enchant creature  
  You control enchanted creature.
@@ -1034,7 +1034,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Mind Unbound](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Unbound)
 
 [Mind Unbound](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Unbound)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment  
  At the beginning of your upkeep, put a lore counter on Mind Unbound, then draw a card for each lore counter on Mind Unbound.
 
@@ -1043,7 +1043,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Monomania](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Monomania)
 
 [Monomania](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monomania)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Target player chooses a card in his or her hand and discards the rest.
 
@@ -1052,7 +1052,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![234567](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=234567)
 
 [Oblivion Ring](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  When Oblivion Ring enters the battlefield, exile another target nonland permanent.  
  When Oblivion Ring leaves the battlefield, return the exiled card to the battlefield under its owner's control.
@@ -1064,17 +1064,17 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Onyx Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Onyx+Mage)
 
 [Onyx Mage](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Onyx+Mage)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Human Wizard  
  2/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Target creature you control gains deathtouch until end of turn. (Any amount of damage it deals to a creature is enough to destroy it.)
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg): Target creature you control gains deathtouch until end of turn. (Any amount of damage it deals to a creature is enough to destroy it.)
 
 *   Multiple instances of deathtouch on the same creature provide no additional benefit. A creature dealt damage by a creature with multiple instances of deathtouch is destroyed only once.
 
 ![238574](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=238574)
 
 [Overrun](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  Creatures you control get +3/+3 and gain trample until end of turn. (If a creature you control would assign enough damage to its blockers to destroy them, you may have it assign the rest of its damage to defending player or planeswalker.)
 
@@ -1083,12 +1083,12 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![244251](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=244251)
 
 [Pentavus](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless7.gif)  
+![7 generic mana](/assets/mana/colorless7.svg)  
  Artifact Creature -- Construct  
  0/0  
  Pentavus enters the battlefield with five +1/+1 counters on it.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), Remove a +1/+1 counter from Pentavus: Put a 1/1 colorless Pentavite artifact creature token with flying onto the battlefield.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), Sacrifice a Pentavite: Put a +1/+1 counter on Pentavus.
+![1 generic mana](/assets/mana/colorless1.svg), Remove a +1/+1 counter from Pentavus: Put a 1/1 colorless Pentavite artifact creature token with flying onto the battlefield.  
+![1 generic mana](/assets/mana/colorless1.svg), Sacrifice a Pentavite: Put a +1/+1 counter on Pentavus.
 
 *   You can remove any +1/+1 counter on Pentavus to activate its first activated ability, not just ones created by Pentavus's other abilities.
 
@@ -1097,7 +1097,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Phantasmal Image](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phantasmal+Image)
 
 [Phantasmal Image](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Illusion  
  0/0  
  You may have Phantasmal Image enter the battlefield as a copy of any creature on the battlefield, except it's an Illusion in addition to its other types and it gains "When this creature becomes the target of a spell or ability, sacrifice it."
@@ -1106,7 +1106,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 
 *   Phantasmal Image copies exactly what was printed on the original creature and nothing more (unless that creature is copying something else or is a token; see below). It doesn't copy whether that creature is tapped or untapped, whether it has any counters on it or Auras attached to it, or any non-copy effects that have changed its power, toughness, types, color, or so on.
 
-*   If the chosen creature has ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost (such as Primordial Hydra), X is considered to be zero.
+*   If the chosen creature has ![X generic mana](/assets/mana/x.svg) in its mana cost (such as Primordial Hydra), X is considered to be zero.
 
 *   If the chosen creature is copying something else (for example, if the chosen creature is another Phantasmal Image), then Phantasmal Image enters the battlefield as whatever the chosen creature copied.
 
@@ -1121,7 +1121,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![244313](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=244313)
 
 [Ponder](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  Look at the top three cards of your library, then put them back in any order. You may shuffle your library.  
  Draw a card.
@@ -1131,7 +1131,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Pride Guardian](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pride+Guardian)
 
 [Pride Guardian](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pride+Guardian)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)  
  Creature -- Cat Monk  
  0/3  
  Defender (This creature can't attack.)  
@@ -1142,7 +1142,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![241832](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=241832)
 
 [Primeval Titan](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Giant  
  6/6  
  Trample  
@@ -1153,7 +1153,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Primordial Hydra](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Primordial+Hydra)
 
 [Primordial Hydra](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primordial+Hydra)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![X generic mana](/assets/mana/x.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Hydra  
  0/0  
  Primordial Hydra enters the battlefield with X +1/+1 counters on it.  
@@ -1165,18 +1165,18 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![237006](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=237006)
 
 [Quicksilver Amulet](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Amulet)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)  
  Artifact  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): You may put a creature card from your hand onto the battlefield.
+![4 generic mana](/assets/mana/colorless4.svg), ![Tap](/assets/mana/tap.svg): You may put a creature card from your hand onto the battlefield.
 
 *   You don't pay any costs of that creature card, including additional costs.
 
-*   If the creature card has ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost (like Primordial Hydra does), X is zero.
+*   If the creature card has ![X generic mana](/assets/mana/x.svg) in its mana cost (like Primordial Hydra does), X is zero.
 
 ![221484](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=221484)
 
 [Redirect](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Redirect)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Instant  
  You may choose new targets for target spell.
 
@@ -1191,7 +1191,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![233722](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=233722)
 
 [Reverberate](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reverberate)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Copy target instant or sorcery spell. You may choose new targets for the copy.
 
@@ -1212,7 +1212,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Scrambleverse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scrambleverse)
 
 [Scrambleverse](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrambleverse)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![6 generic mana](/assets/mana/colorless6.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  For each nonland permanent, choose a player at random. Then each player gains control of each permanent for which he or she was chosen. Untap those permanents.
 
@@ -1227,7 +1227,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![244253](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=244253)
 
 [Sengir Vampire](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Vampire  
  4/4  
  Flying  
@@ -1240,10 +1240,10 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Skinshifter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skinshifter)
 
 [Skinshifter](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinshifter)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Human Shaman  
  1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif): Choose one -- Until end of turn, Skinshifter becomes a 4/4 Rhino and gains trample; or until end of turn, Skinshifter becomes a 2/2 Bird and gains flying; or until end of turn, Skinshifter becomes a 0/8 Plant. Activate this ability only once each turn.
+![Green mana](/assets/mana/green.svg): Choose one -- Until end of turn, Skinshifter becomes a 4/4 Rhino and gains trample; or until end of turn, Skinshifter becomes a 2/2 Bird and gains flying; or until end of turn, Skinshifter becomes a 0/8 Plant. Activate this ability only once each turn.
 
 *   You choose the ability's mode when you activate it.
 
@@ -1260,7 +1260,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![237010](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=237010)
 
 [Smallpox](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Each player loses 1 life, discards a card, sacrifices a creature, then sacrifices a land.
 
@@ -1269,7 +1269,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![238330](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=238330)
 
 [Sorin Markov](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin+Markov)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Planeswalker -- Sorin  
  4  
  \[+2\]: Sorin Markov deals 2 damage to target creature or player and you gain 2 life.  
@@ -1319,7 +1319,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Sorin's Thirst](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sorin%27s+Thirst)
 
 [Sorin's Thirst](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%27s+Thirst)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Instant  
  Sorin's Thirst deals 2 damage to target creature and you gain 2 life.
 
@@ -1328,7 +1328,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Sorin's Vengeance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sorin%27s+Vengeance)
 
 [Sorin's Vengeance](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%27s+Vengeance)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Sorin's Vengeance deals 10 damage to target player and you gain 10 life.
 
@@ -1337,7 +1337,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Sphinx of Uthuun](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sphinx+of+Uthuun)
 
 [Sphinx of Uthuun](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx+of+Uthuun)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Sphinx  
  5/6  
  Flying  
@@ -1354,7 +1354,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Stave Off](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stave+Off)
 
 [Stave Off](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stave+Off)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)  
  Instant  
  Target creature gains protection from the color of your choice until end of turn. (It can't be blocked, targeted, dealt damage, or enchanted by anything of that color.)
 
@@ -1363,7 +1363,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Stingerfling Spider](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stingerfling+Spider)
 
 [Stingerfling Spider](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stingerfling+Spider)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Spider  
  2/5  
  Reach (This creature can block creatures with flying.)  
@@ -1374,7 +1374,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Stonehorn Dignitary](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stonehorn+Dignitary)
 
 [Stonehorn Dignitary](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonehorn+Dignitary)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Rhino Soldier  
  1/4  
  When Stonehorn Dignitary enters the battlefield, target opponent skips his or her next combat phase.
@@ -1386,7 +1386,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![241833](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=241833)
 
 [Sun Titan](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Giant  
  6/6  
  Vigilance  
@@ -1394,18 +1394,18 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 
 *   A permanent card is an artifact, creature, enchantment, land, or planeswalker card.
 
-*   The converted mana cost of a card in your graveyard is determined solely by the mana symbols printed in its upper right corner. The converted mana cost is the total amount of mana in that cost, regardless of color. For example, a card with mana cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) has converted mana cost 5.
+*   The converted mana cost of a card in your graveyard is determined solely by the mana symbols printed in its upper right corner. The converted mana cost is the total amount of mana in that cost, regardless of color. For example, a card with mana cost ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) has converted mana cost 5.
 
-*   If the mana cost of a card in your graveyard includes ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif), X is considered to be 0.
+*   If the mana cost of a card in your graveyard includes ![X generic mana](/assets/mana/x.svg), X is considered to be 0.
 
 *   If a card in your graveyard has no mana symbols in its upper right corner (because it's a land card, for example), its converted mana cost is 0.
 
 ![Sundial of the Infinite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sundial+of+the+Infinite)
 
 [Sundial of the Infinite](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundial+of+the+Infinite)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): End the turn. Activate this ability only during your turn. (Exile all spells and abilities on the stack. Discard down to your maximum hand size. Damage wears off, and "this turn" and "until end of turn" effects end.)
+![1 generic mana](/assets/mana/colorless1.svg), ![Tap](/assets/mana/tap.svg): End the turn. Activate this ability only during your turn. (Exile all spells and abilities on the stack. Discard down to your maximum hand size. Damage wears off, and "this turn" and "until end of turn" effects end.)
 
 *   Ending the turn this way means the following things happen in order:
      1) All spells and abilities on the stack are exiled. This includes spells and abilities that can't be countered.
@@ -1424,7 +1424,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![220157](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=220157)
 
 [Sutured Ghoul](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sutured+Ghoul)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Zombie  
  \*/\*  
  Trample  
@@ -1440,17 +1440,17 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Swiftfoot Boots](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swiftfoot+Boots)
 
 [Swiftfoot Boots](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swiftfoot+Boots)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact -- Equipment  
- Equipped creature has hexproof and haste. (It can't be the target of spells or abilities your opponents control, and it can attack and ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) as soon as it comes under your control.)  
- Equip ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): Attach to target creature you control. Equip only as a sorcery.)
+ Equipped creature has hexproof and haste. (It can't be the target of spells or abilities your opponents control, and it can attack and ![Tap](/assets/mana/tap.svg) as soon as it comes under your control.)  
+ Equip ![1 generic mana](/assets/mana/colorless1.svg) (![1 generic mana](/assets/mana/colorless1.svg): Attach to target creature you control. Equip only as a sorcery.)
 
 *   If an opponent gains control of a creature equipped by your Swiftfoot Boots, that creature can't be the target of spells and abilities you control.
 
 ![Taste of Blood](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Taste+of+Blood)
 
 [Taste of Blood](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taste+of+Blood)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Taste of Blood deals 1 damage to target player and you gain 1 life.
 
@@ -1459,7 +1459,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![234568](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=234568)
 
 [Tectonic Rift](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Rift)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Destroy target land. Creatures without flying can't block this turn.
 
@@ -1470,7 +1470,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Timely Reinforcements](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timely+Reinforcements)
 
 [Timely Reinforcements](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
  Sorcery  
  If you have less life than an opponent, you gain 6 life. If you control fewer creatures than an opponent, put three 1/1 white Soldier creature tokens onto the battlefield.
 
@@ -1483,10 +1483,10 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Trollhide](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trollhide)
 
 [Trollhide](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trollhide)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)  
  Enchantment -- Aura  
  Enchant creature  
- Enchanted creature gets +2/+2 and has "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif): Regenerate this creature." (The next time the creature would be destroyed this turn, it isn't. Instead tap it, remove all damage from it, and remove it from combat.)
+ Enchanted creature gets +2/+2 and has "![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg): Regenerate this creature." (The next time the creature would be destroyed this turn, it isn't. Instead tap it, remove all damage from it, and remove it from combat.)
 
 *   Activating the ability granted to the enchanted creature causes a "regeneration shield" to be created for it. The next time that creature would be destroyed that turn, the regeneration shield is used up instead. This works only if the creature is dealt lethal damage, dealt damage from a source with deathtouch, or affected by a spell or ability that says to "destroy" it. Other effects that cause the creature to be put into the graveyard (such as reducing its toughness to 0 or sacrificing it) don't destroy it, so regeneration won't save it. If it hasn't been used, the regeneration shield goes away as the turn ends.
 
@@ -1497,7 +1497,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Turn to Frog](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Turn+to+Frog)
 
 [Turn to Frog](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+to+Frog)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Target creature loses all abilities and becomes a 1/1 blue Frog until end of turn.
 
@@ -1514,7 +1514,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Vengeful Pharaoh](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vengeful+Pharaoh)
 
 [Vengeful Pharaoh](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Pharaoh)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Zombie  
  5/4  
  Deathtouch (Any amount of damage this deals to a creature is enough to destroy it.)  
@@ -1535,7 +1535,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Visions of Beyond](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Visions+of+Beyond)
 
 [Visions of Beyond](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visions+of+Beyond)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Draw a card. If a graveyard has twenty or more cards in it, draw three cards instead.
 
@@ -1544,7 +1544,7 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![Warstorm Surge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warstorm+Surge)
 
 [Warstorm Surge](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warstorm+Surge)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Red mana](/assets/mana/red.svg)  
  Enchantment  
  Whenever a creature enters the battlefield under your control, it deals damage equal to its power to target creature or player.
 
@@ -1555,10 +1555,10 @@ A planeswalker is a powerful ally that fights by your side. The rules for the pl
 ![227302](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=227302)
 
 [Worldslayer](https://web.archive.org/web/20110706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldslayer)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
  Artifact -- Equipment  
  Whenever equipped creature deals combat damage to a player, destroy all permanents other than Worldslayer.  
- Equip ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif) (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif): Attach to target creature you control. Equip only as a sorcery.)
+ Equip ![5 generic mana](/assets/mana/colorless5.svg) (![5 generic mana](/assets/mana/colorless5.svg): Attach to target creature you control. Equip only as a sorcery.)
 
 *   The equipped creature is also destroyed.
 

@@ -119,7 +119,7 @@ Click here to see such a card. (And yes, I know [we already previewed](https://w
 
 ![](https://i.ormos.uk/61/64/6164409a080947cde6f4e06450cce875f6dbc25220245bd0c314b2b8b5dec5e2.jpg)
 
-Yes, it's Ith, man of mazes and wands. (He's from *The Dark* back story, if you have no idea what I'm talking about.) The important part (for this column anyway) is the last line on the card. Yes, the “Suspend 4 – ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)” part. What makes things even more confusing is the fact that the reminder text had to be dropped from this card to make space for the other abilities. So, I guess I can start with the basics on suspend, the reminder text. For creatures:
+Yes, it's Ith, man of mazes and wands. (He's from *The Dark* back story, if you have no idea what I'm talking about.) The important part (for this column anyway) is the last line on the card. Yes, the “Suspend 4 – ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)” part. What makes things even more confusing is the fact that the reminder text had to be dropped from this card to make space for the other abilities. So, I guess I can start with the basics on suspend, the reminder text. For creatures:
 
 > *(Rather than play this card from your hand, you may pay \[some mana cost\] and remove it from the game with \[some number\] time counters on it. At the beginning of your upkeep, remove a time counter. When you remove the last, play it without paying its mana cost. It has haste.)*
 

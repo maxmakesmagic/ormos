@@ -744,7 +744,7 @@ Compare to [White Knight](https://web.archive.org/web/20120726000000/https://gat
 
 You lose 1 point of toughness (not nothing in the world of [Gut Shot](https://web.archive.org/web/20120726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot), but not too much in a world of Honor the Pure) and trade in first strike for exalted. Generally, I think exalted will be better because first strike only matters when someone is blocking, and blocking is not something you want to plan for-plan for when making your Constructed decks.
 
-You keep protection from black and you get an easier casting cost (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) to ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)). All-in-all a substantial net positive.
+You keep protection from black and you get an easier casting cost (![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) to ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)). All-in-all a substantial net positive.
 
 Definitely one of the ***Magic** 2013* exalted cards to earmark for future beatdowns.
 

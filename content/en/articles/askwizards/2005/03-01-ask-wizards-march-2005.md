@@ -277,7 +277,7 @@ render_recovery: []
 
 "Hi Matthew,
 
-"Bob Maher's invitational card is in the first standalone set slated for the fall of 2005 - *Ravnica: City of Guilds*. He ended up submitting a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) 2/1 with the ability 'During each upkeep you reveal the top card of your library and must pay life equal to the card's converted casting cost and put it in your hand.' There have been some tweaks to the card in development, and I am confident the card is better than ever. I've cast it dozens of times, and killed probably almost as many. I hope you enjoy the card as much as we have!"
+"Bob Maher's invitational card is in the first standalone set slated for the fall of 2005 - *Ravnica: City of Guilds*. He ended up submitting a ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) 2/1 with the ability 'During each upkeep you reveal the top card of your library and must pay life equal to the card's converted casting cost and put it in your hand.' There have been some tweaks to the card in development, and I am confident the card is better than ever. I've cast it dozens of times, and killed probably almost as many. I hope you enjoy the card as much as we have!"
 
   
 

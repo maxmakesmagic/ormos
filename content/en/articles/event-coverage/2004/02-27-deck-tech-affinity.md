@@ -55,7 +55,7 @@ Translated By 森 慶太
 
 ![Scale of Chiss-Goria](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scale+of+Chiss-Goria)
 
-「![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif):対象のクリーチャーはターン終了時まで +0/+1 の修正を得る」
+「![Tap](/assets/mana/tap.svg):対象のクリーチャーはターン終了時まで +0/+1 の修正を得る」
 
 このようなカードが構築戦プロツアーのデッキに投入されているのを目撃することになるなんて…あなたには想像できたでしょうか？　それでは、+0/+1 のかわりに +1/+0 修正だったらどうでしょう？　はたまた、0/2 飛行、ほかに何の能力ももたないクリーチャーなんていうのは？
 

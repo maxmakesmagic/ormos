@@ -74,7 +74,7 @@ There comes a time in every young man’s life when he asks, “Mom, have I gone
 
 This has absolutely nothing to do with anything. I’m just tapping the words, so you don’t have to!
 
-Did you know that I was recently offered employment with Wizards of the Coast? It’s true! (No, it’s not). Am I arguing with myself? (Yes, you are.) GET THEE GONE, VOICES IN MY HEAD! (No.) Evil parenthetical spirits. (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), 2/2. When Evil Parenthetical Spirits come into play, bracket target creature. It can’t split infinitives.)
+Did you know that I was recently offered employment with Wizards of the Coast? It’s true! (No, it’s not). Am I arguing with myself? (Yes, you are.) GET THEE GONE, VOICES IN MY HEAD! (No.) Evil parenthetical spirits. (![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg), 2/2. When Evil Parenthetical Spirits come into play, bracket target creature. It can’t split infinitives.)
 
 Hark, the angels sing! These are not yon voices in mine head, no! It is the original Gathering, the time of the [Quicken](https://web.archive.org/web/20080724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicken)ing. It is not madness, but mass-decapitations in the name of childbirth. I speak of [Highlander](http://en.wikipedia.org/wiki/Highlander_%28film%29). There can only be one!
 

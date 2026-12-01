@@ -108,12 +108,12 @@ Um, "special powers"? Enter phasing:
 
 Much cleaner. Same deal with [Tawnos's Coffin](https://web.archive.org/web/20050221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tawnos%27s+Coffin) from *Antiquities*:
 
-> *![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Select a creature in play; that creature is considered out of play as long as Coffin remains tapped. Hence the creature cannot be the target of spells and cannot receive damage, use special powers, attack, or defend. All counters and enchantments on the creature remain but are also out of play. If Coffin is untapped or removed, creature returns to play tapped. You may choose not to untap Coffin during the untap phase.*
+> *![3 generic mana](/assets/mana/colorless3.svg), ![Tap](/assets/mana/tap.svg): Select a creature in play; that creature is considered out of play as long as Coffin remains tapped. Hence the creature cannot be the target of spells and cannot receive damage, use special powers, attack, or defend. All counters and enchantments on the creature remain but are also out of play. If Coffin is untapped or removed, creature returns to play tapped. You may choose not to untap Coffin during the untap phase.*
 
 Now, its Oracle text, using the rules for phasing:
 
 > *You may choose not to untap Tawnos’s Coffin during your untap step.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target creature phases out. It can’t phase in as long as Tawnos’s Coffin remains tapped. When Tawnos’s Coffin leaves play or becomes untapped, the creature phases in tapped.*
+> ![3 generic mana](/assets/mana/colorless3.svg), ![Tap](/assets/mana/tap.svg): Target creature phases out. It can’t phase in as long as Tawnos’s Coffin remains tapped. When Tawnos’s Coffin leaves play or becomes untapped, the creature phases in tapped.*
 
 Let's hear it for the elegance of phasing!
 

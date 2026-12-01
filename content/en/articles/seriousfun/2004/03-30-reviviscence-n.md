@@ -182,8 +182,8 @@ There are two elements of this definition I'd like to explore – the altering o
 *Valorization #1: In addition to its other types and subtypes, the permanent becomes a Land-Iceberg with each of the following abilities:*
 
 *   “Tap: add one colorless mana to your mana pool.”
-*   “Tap: add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) to your mana pool. Each opponent puts a 1/1 blue penguin token into play with swimming. Swimming is like flying, but with islandwalk as well.”
-*   “Tap: add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) to your mana pool. Each opponent puts a 3/3 blue giant wizard penguin into play with swimming and ‘![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): target land is an island until end of turn.' Play this ability only once each turn.”
+*   “Tap: add ![Blue mana](/assets/mana/blue.svg) to your mana pool. Each opponent puts a 1/1 blue penguin token into play with swimming. Swimming is like flying, but with islandwalk as well.”
+*   “Tap: add ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) to your mana pool. Each opponent puts a 3/3 blue giant wizard penguin into play with swimming and ‘![2 generic mana](/assets/mana/colorless2.svg): target land is an island until end of turn.' Play this ability only once each turn.”
 
 Oh, yes, you *knew* these were coming back again:  
 ![](https://i.ormos.uk/ab/20/ab20737fa4847ded0076202c7e4da7edde9b782cd597a1a295da9add69bf7f48.jpg)
@@ -198,7 +198,7 @@ Oh, yes, you *knew* these were coming back again:
 *Valorization #3: In addition to its other types and subtypes, the permanent becomes a Land-Fortress with each of the following abilities:*
 
 *   “This permanent is indestructible.”
-*   “If at the end of any phase, you take mana burn from having at least ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) in your mana pool, you may put an ascension counter on this permanent.”“Remove five ascenscion counters from this permanent: target penguin becomes a legendary 5/5 blue giant wizard penguin lord with all of its original abilities and “1: gain control of target penguin. (This effect doesn't end at end of turn.)” 
+*   “If at the end of any phase, you take mana burn from having at least ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) in your mana pool, you may put an ascension counter on this permanent.”“Remove five ascenscion counters from this permanent: target penguin becomes a legendary 5/5 blue giant wizard penguin lord with all of its original abilities and “1: gain control of target penguin. (This effect doesn't end at end of turn.)” 
 
 Valorization should happen like morph – no response possible. Your group can certainly play with the frequency of valorization (up or down, more certain or more random, etc.). Bear in mind you *do* want to end up with at least one player in control of an Iceberg Labryrith Fortress – otherwise, what's the point? So play nice with the penguins.
 

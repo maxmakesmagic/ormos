@@ -113,7 +113,7 @@ As it is, you should generally look to play two colors (or two colors with a spl
 
 One of the big advantages to drafting a monocolored deck is that you never have issues fulfilling your color requirements. 
 
-Sure you can still get mana screwed or mana flooded, but you won't ever have a time where you are forced to mulligan a hand because you don't have the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) you need for your [Kor Aeronaut](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Aeronaut)—or, worse yet, keep a hand with a single [Plains](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) and [Kor Aeronaut](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Aeronaut) and be unable to cast it until turn seven because it took you that long to draw your second [Plains](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains).
+Sure you can still get mana screwed or mana flooded, but you won't ever have a time where you are forced to mulligan a hand because you don't have the ![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) you need for your [Kor Aeronaut](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Aeronaut)—or, worse yet, keep a hand with a single [Plains](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) and [Kor Aeronaut](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Aeronaut) and be unable to cast it until turn seven because it took you that long to draw your second [Plains](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains).
 
 ![](http://wizards.com//mtg/images/daily/li/li61_korAnd2Lands.jpg)  
 
@@ -169,7 +169,7 @@ If you find yourself with a couple of [Crypt Ripper](https://web.archive.org/web
 
 ![](http://wizards.com//mtg/images/daily/li/li61_verdict.jpg)
 
-Even if you have heavy black requirements, strongly consider bringing in a light second color so long as you will still be able to play eleven or twelve sources of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif).
+Even if you have heavy black requirements, strongly consider bringing in a light second color so long as you will still be able to play eleven or twelve sources of ![Black mana](/assets/mana/black.svg).
 
 **Feeling Blue**
 

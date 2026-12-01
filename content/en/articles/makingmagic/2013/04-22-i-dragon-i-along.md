@@ -180,7 +180,7 @@ Basically, yes. Technically, [Mana Drain](https://web.archive.org/web/2013042200
 
  
 
-Anyway, we were having this discussion for the umpteenth time during a *Dragon's Maze* design meeting and just decided to end the argument once and for all. What should [Mana Drain](https://web.archive.org/web/20130422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Drain) cost? ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif).
+Anyway, we were having this discussion for the umpteenth time during a *Dragon's Maze* design meeting and just decided to end the argument once and for all. What should [Mana Drain](https://web.archive.org/web/20130422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Drain) cost? ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg).
 
 ![](https://i.ormos.uk/18/2f/182f6c1ea7448ad065c55e0e481a4c973e26a8ddb8bb02ea22ba383aa27a61bc.jpg)
 

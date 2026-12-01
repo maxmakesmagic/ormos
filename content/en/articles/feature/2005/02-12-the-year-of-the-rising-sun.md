@@ -90,7 +90,7 @@ Send your rules questions to **Magic** Rules Manager John Carter. Can't find the
 
 **Q**: If I have a [Fumiko the Lowblood](https://web.archive.org/web/20050212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fumiko+the+Lowblood) and a [Ghostly Prison](https://web.archive.org/web/20050212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison) in play, does this force my opponent to tap most of his lands and attack every turn? --Alvanson S.
 
-**A**: No, Fumiko forces creatures to attack "if able". Creatures that are in Prison aren't "able" to attack unless their controller pays the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) bail to get them out on furlough.
+**A**: No, Fumiko forces creatures to attack "if able". Creatures that are in Prison aren't "able" to attack unless their controller pays the ![2 generic mana](/assets/mana/colorless2.svg) bail to get them out on furlough.
 
 ![Neko-Te](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Neko-Te)
 
@@ -106,7 +106,7 @@ Send your rules questions to **Magic** Rules Manager John Carter. Can't find the
 
 **A**: Yes, you can. Toshiro only breaks the rules for where and when spells can be played. His ability has nothing to do with an alternate method (the "how") of playing the spell \[CR 409.1b\].
 
-**\*Extra\*** An example of conflicting alternate methods of playing a spell would be trying to play a Morph creature with [Fist of Suns](https://web.archive.org/web/20050212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fist+of+Suns) (spending ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)).
+**\*Extra\*** An example of conflicting alternate methods of playing a spell would be trying to play a Morph creature with [Fist of Suns](https://web.archive.org/web/20050212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fist+of+Suns) (spending ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)).
 
 **Q**: If I have [Shirei, Shizo's Caretaker](https://web.archive.org/web/20050212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shirei%2C+Shizo%27s+Caretaker) and [Shimatsu the Bloodcloaked](https://web.archive.org/web/20050212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shimatsu+the+Bloodcloaked) in play with more than 1 +1/+1 counter on it, and the Shimatsu is destroyed, will it come back at the end of the turn? --Dave
 

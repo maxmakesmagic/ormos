@@ -281,7 +281,7 @@ Then a month or so later, I was finding ways to make more “artist matter” ca
 
 ### [Red-Hot Hottie](https://web.archive.org/web/20041122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red-Hot+Hottie)
 
-This card had a classic design blunder. Originally it was a 5/5 creature for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif). Can you see the mistake? Yes, its power was high enough that it killed every creature it fought. It never got to dole out its third-degree-burn counters. And what fun is that? To fix this problem we dropped the cost by 2 and lowered the power to 2 as well.
+This card had a classic design blunder. Originally it was a 5/5 creature for ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg). Can you see the mistake? Yes, its power was high enough that it killed every creature it fought. It never got to dole out its third-degree-burn counters. And what fun is that? To fix this problem we dropped the cost by 2 and lowered the power to 2 as well.
 
 ### [Rocket-Powered Turbo Slug](https://web.archive.org/web/20041122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rocket-Powered+Turbo+Slug)
 

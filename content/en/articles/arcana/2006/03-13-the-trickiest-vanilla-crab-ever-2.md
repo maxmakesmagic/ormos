@@ -60,7 +60,7 @@ For a time during the creation of *Legions*, blue had this vanilla creature in i
 >  Creature - Beast  
 >  4/4
 
-It was argued inside R&D that even at ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), a drawback-free 4/4 was out of flavor for blue for a common card. To rectify this, it lost a point of power and had its mana cost shaved:
+It was argued inside R&D that even at ![5 generic mana](/assets/mana/colorless5.svg)![Blue mana](/assets/mana/blue.svg), a drawback-free 4/4 was out of flavor for blue for a common card. To rectify this, it lost a point of power and had its mana cost shaved:
 
 > \[Crag Crab\]  
 >  4U  

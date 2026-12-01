@@ -200,7 +200,7 @@ You could play **[Blinding Beam](https://web.archive.org/web/20031220000000/http
 **Q:** Can you use the ability on **[Strands of Night](https://web.archive.org/web/20031220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strands+of+Night)** with a **[Celestial Dawn](https://web.archive.org/web/20031220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Dawn)** in play?  
  -- Andrew Wallace
 
-**A:** No, you can’t. **[Celestial Dawn](https://web.archive.org/web/20031220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Dawn)** changes all your lands to Plains, and while all the mana symbols are changed to ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), the names of land types on the cards remains unchanged, and you will be unable to pay the cost of sacrificing a Swamp, since you don’t have any.
+**A:** No, you can’t. **[Celestial Dawn](https://web.archive.org/web/20031220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Dawn)** changes all your lands to Plains, and while all the mana symbols are changed to ![White mana](/assets/mana/white.svg), the names of land types on the cards remains unchanged, and you will be unable to pay the cost of sacrificing a Swamp, since you don’t have any.
 
 **Q:** My opoonent has a **[Contamination](https://web.archive.org/web/20031220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contamination)** in play, and I’ve got **[Riftstone Portal](https://web.archive.org/web/20031220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftstone+Portal)** in my graveyard. Can I use the ability to still produce green or white mana?  
  -- Steven Daviea

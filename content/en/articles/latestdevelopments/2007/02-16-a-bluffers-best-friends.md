@@ -114,9 +114,9 @@ Let's start with the most obvious one.
 From Mark's [When They Were Young](https://web.archive.org/web/20070216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr35) column (August 2002):
 
 > *Joy Buzzer*  
-> *![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)*  
+> *![3 generic mana](/assets/mana/colorless3.svg)*  
 > *Artifact*  
-> *![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), : Name a card. Target opponent chooses a card at random from your hand. If he or she chooses the card you named, Joy Buzzer deals 2 damage to target creature or player.*
+> *![2 generic mana](/assets/mana/colorless2.svg), : Name a card. Target opponent chooses a card at random from your hand. If he or she chooses the card you named, Joy Buzzer deals 2 damage to target creature or player.*
 > 
 > *The* Tempest *design team (Mike Elliott, Richard Garfield, Charlie Catino, and I) went to Portland and spent a week huddled up in a borrowed house. We were working so hard that we felt we deserved to take one night off to see a movie. (We saw* The Frighteners*, for those of you who like obscure trivia.) Walking to the theater, Richard came up with this card. The idea behind it was that it was a bluffing card. For example, a player might name a card, like [Counterspell](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell), that wasn't even in his or her hand. Development liked the card, but felt it wasn't good enough to actually play, so we juggled the numbers around to create [Cursed Scroll](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll). Oops.*
 
@@ -133,9 +133,9 @@ Or, I could do it Richard's way, activating the Scroll over and over with a hand
 From *Mirrodin* design, probably the brainchild of one Mark Rosewater:
 
 > Bluffing Book  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)  
 >  Artifact  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), : Name a card. An opponent chooses true or false. If the opponent chose true and the named card is not in your hand, or if the opponent chose false and the card is in your hand, you may reveal your hand and draw a card.
+> ![2 generic mana](/assets/mana/colorless2.svg), : Name a card. An opponent chooses true or false. If the opponent chose true and the named card is not in your hand, or if the opponent chose false and the card is in your hand, you may reveal your hand and draw a card.
 
 ![Liar's Pendulum](https://i.ormos.uk/2f/0a/2f0ad4d0b91f4b042816669a9b5e01b80f9e5b2b28e1091db7a8d04833ed6e57.jpg)
 
@@ -143,7 +143,7 @@ As far as bluffing cards go, [Liar's Pendulum](https://web.archive.org/web/20070
 
 What impressed me the most about the card was that there were players that were just "better" at it than other players, even in playtesting. Pat Chapin, the development intern during the months we were working on *Mirrodin*, was particularly adept with the card. He'd draw card after card with the Pendulum, fooling others - myself included - time and time again, while constantly guessing correctly when it was on the opposite side of the table. Reading - and fooling - people were skills Chapin carefully honed. I remember being at one of Rosewater's Christmas parties when Pat pulled out a deck of regular playing cards, gave me half, and said, "Let's play Bluffing Book." Even without the context of a game of **Magic** to help guide our guesses, Pat out-drew me by about three to one.
 
-The Randy Buehler-led *Mirrodin* development team tried pushing the activation of [Liar's Pendulum](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liar%27s+Pendulum) down to ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) so that it might see more constructed play. But they later recanted, with Randy stating in Multiverse: "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) base and ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to activate seemed good, but team is worried that people will get tired of this card if we push it that hard. Backing off to ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) base and ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) to activate after much debate (and over some protests)."
+The Randy Buehler-led *Mirrodin* development team tried pushing the activation of [Liar's Pendulum](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liar%27s+Pendulum) down to ![1 generic mana](/assets/mana/colorless1.svg) so that it might see more constructed play. But they later recanted, with Randy stating in Multiverse: "![2 generic mana](/assets/mana/colorless2.svg) base and ![1 generic mana](/assets/mana/colorless1.svg) to activate seemed good, but team is worried that people will get tired of this card if we push it that hard. Backing off to ![1 generic mana](/assets/mana/colorless1.svg) base and ![2 generic mana](/assets/mana/colorless2.svg) to activate after much debate (and over some protests)."
 
 ### [The Kamigawa Deceivers](https://web.archive.org/web/20070216000000/http://ww2.wizards.com/gatherer/index.aspx?term=deceiver&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=Kamigawa%20Block)
 
@@ -151,7 +151,7 @@ The Randy Buehler-led *Mirrodin* development team tried pushing the activation o
 
 Like Garfield before him, Brian Tinsman created this cycle with the hopes that they would provide ample opportunities for bluffing during game play. They were even called "Bluffers" in playtesting, and their actual name - "Deceivers" - plays into the bluffing motif as well. But, just as before, most players figured out that the best way to play them was the "safe" way, with no bluffing involved.
 
-The most mana-efficient use of these cards was to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to check the top card of your library for land at the end of your opponent's turn, then if land was there, pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) during your own upkeep to activate the big ability just before you drew the land in question. Tinsman openly lamented around the office that "Spike" figured out how to take all the fun out of his cards. To his credit, though, there were plenty of times where checking for land and then attacking without revealing was a good play - the perfect bluff scenario.
+The most mana-efficient use of these cards was to pay ![1 generic mana](/assets/mana/colorless1.svg) to check the top card of your library for land at the end of your opponent's turn, then if land was there, pay ![2 generic mana](/assets/mana/colorless2.svg) during your own upkeep to activate the big ability just before you drew the land in question. Tinsman openly lamented around the office that "Spike" figured out how to take all the fun out of his cards. To his credit, though, there were plenty of times where checking for land and then attacking without revealing was a good play - the perfect bluff scenario.
 
 ### [Skyshroud Vampire](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyshroud+Vampire) and [Vampire Hounds](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Hounds)
 

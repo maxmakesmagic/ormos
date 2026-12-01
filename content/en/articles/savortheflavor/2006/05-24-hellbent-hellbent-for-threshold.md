@@ -119,7 +119,7 @@ Radiance began its existence as “Radiant.” Design used this word as a sort o
 
 ### Convoke
 
-> Convoke *(Each creature you tap while playing this spell reduces its cost by ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) or by one mana of that creature’s color.)*
+> Convoke *(Each creature you tap while playing this spell reduces its cost by ![1 generic mana](/assets/mana/colorless1.svg) or by one mana of that creature’s color.)*
 
 I have to say that I am extremely pleased with how well this mechanic fits the flavor of the Selesnya Conclave. The strength in numbers, everybody helps everybody else theme is well-represented in Convoke. But that does not mean it was easy coming up with a keyword.
 
@@ -127,13 +127,13 @@ The placeholder name for this mechanic was “Crittercast.” While it had a cat
 
 ### Transmute
 
-> Transmute ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) *(![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), Discard this card: Search your library for a card with the same converted mana cost as this card, reveal it, and put it into your hand. Then shuffle your library. Play only as a sorcery.)*
+> Transmute ![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg) *(![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg), Discard this card: Search your library for a card with the same converted mana cost as this card, reveal it, and put it into your hand. Then shuffle your library. Play only as a sorcery.)*
 
 Transmute represents one of the only *Ravnica* block keywords that I wish I could take back. Mechanically, “Transmute” does the job perfectly well (which is why it went straight from design placeholder name to final name). But, when I look back at it, I cannot help but think it does not quite fit the character of the Dimir well enough. It lacks the deceptive, manipulative quality of the guild. Since we took the placeholder name right off the bat, alternatives were never explored. Had we thought to seek one out, I am pretty sure we would have found something befitting the mechanic as well as the flavor of the [Szadek, Lord of Secrets](https://web.archive.org/web/20060524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Szadek%252C%2BLord%2Bof%2BSecrets).
 
 ### Replicate
 
-> Replicate ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) *(When you play this spell, copy it for each time you paid its replicate cost. You may choose new targets for the copies.)*
+> Replicate ![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg) *(When you play this spell, copy it for each time you paid its replicate cost. You may choose new targets for the copies.)*
 
 ![](https://i.ormos.uk/8d/70/8d704bcbd39ad91b1339e3dab5731303aa68203d552f12c0938a013a49f45aab.jpg)
 
@@ -158,7 +158,7 @@ Haunt is one of the two keywords that go the distance. It was the Design name an
 
 ### Forecast
 
-> Forecast —![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), Reveal This Card from your hand: …  
+> Forecast —![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg), Reveal This Card from your hand: …  
 > *(Play this ability only during your upkeep and only once each turn.)*
 
 Forecast was designed with the name “Brainwave,” and was meant to imply a small, preview spell that can be snapped off before the “real” spell is cast. This placeholder name fits the mechanic well, as does Forecast and a whole host of other contenders that I cannot remember. This mechanic had the longest list of usable keywords by far, but yet I cannot remember any of them off the top of my head. I guess that speaks to how much I must have liked any of them. While “Forecast” works with this mechanic on a number of levels, I still cannot call it a winner (but more on that later). Forecast, by definition, is “a prediction, as of coming events or conditions.” Sounds like a perfect match with the mechanic. And, taken in parts, Forecast could be interpreted as “Fore” (before) “Cast” (cast a spell) – to cast a spell before. Neat. But still not a winner. The thing that bothers me about this keyword is not the keyword at all, but the lack of connection between the mechanic and the flavor of the guild. What exactly does the guild of laws have to do with little pre-prestidigitations? I have tried to justify it in my mind – “Here is a little reading of the law…now here is *The Law* beating you down!” Or maybe they are so methodical and self-righteous that they just like to hear themselves blather out the same incantations over and ove…nah! That sounds like Replicate. Nope. I can’t figure this one out. Well, 9 out of 10 is pretty darn good.
@@ -174,7 +174,7 @@ I just realized at this very moment as I type that my favorite guilds all have r
 ### Graft
 
 > Graft 1 *(This creature comes into play with one +1/+1 counter on it. Whenever another creature comes into play, you may move a +1/+1 counter from this creature onto it.)*  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): Target creature with a +1/+1 counter on it gains …
+> ![1 generic mana](/assets/mana/colorless1.svg): Target creature with a +1/+1 counter on it gains …
 
 A few years back, there was an episode of *The X Files* where a genetic engineer is breeding freaks in a little country village out in nowheresville, or some such thing. Anyway, there was a character in this episode known as “The Great Mutato.” And so a keyword was born. Mutato was fun for the designers while it lasted, but the keyword was quickly changed once we actually got down to business on it. As far as I remember, this keyword went straight from “Mutato” to its present name, “Graft.” In the case of all the other names, the winning term was conceived by someone on the Design team or the Creative Team. Not this one. I first spotted the term “graft” in a name submission for what has ended up as [Vigean Graftmage](https://web.archive.org/web/20060524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigean+Graftmage). It was gold, Jerry. Gold! I swiped it right away. Graft was a fine fit, addressing the mechanical intent - exchange of bio-parts from one creature to another, as well as the flavor part - experimentation with biology and magic. Graft may not wow anybody with dripping flavor the way Hellbent or Dredge or Haunt do, but the lack of zing may actually be zing in itself. The Simic are a cold, emotionless bunch with minds on their work. “Graft” is just the sort of detached term they would use for putting one dude’s head on the end of another dude’s arm. I think Graft is quietly one of the block’s best keyword choices. Winner!
 

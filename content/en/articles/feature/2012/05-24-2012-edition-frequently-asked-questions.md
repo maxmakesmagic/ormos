@@ -181,7 +181,7 @@ As an alternative option, a Planechase game may be played with just a single com
 Cascade is a keyword that sometimes allows you to cast a bonus spell. Cascade originally appeared in the *Alara Reborn* set.
 
 > ![](https://i.ormos.uk/76/cb/76cb4d66c74d1b9e65d476ec854f2b3a796fbd06e5d5ae87d7dacacd97a5b464.jpg)Shardless Agent  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Artifact Creature -- Human Rogue  
 >  2/2  
 >  Cascade (When you cast this spell, exile cards from the top of your library until you exile a nonland card that costs less. You may cast it without paying its mana cost. Put the exiled cards on the bottom in a random order.)
@@ -236,11 +236,11 @@ The official rules for cascade are as follows:
 Devour is a keyword that allows predators to grow in size by preying upon other creatures. Devour originally appeared in the *Shards of Alara* block.
 
 > ![](https://i.ormos.uk/f2/cb/f2cb6c6be85153690c71f7a86a754d08c33b572532343374c0fb2bd3071a0811.jpg)Thorn-Thrash Viashino  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature -- Viashino Warrior  
 >  2/2  
 >  Devour 2 (As this enters the battlefield, you may sacrifice any number of creatures. This creature enters the battlefield with twice that many +1/+1 counters on it.)  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif): Thorn-Thrash Viashino gains trample until end of turn.
+> ![Green mana](/assets/mana/green.svg): Thorn-Thrash Viashino gains trample until end of turn.
 
 The official rules for devour are as follows:
 
@@ -267,10 +267,10 @@ The official rules for devour are as follows:
 The deadly Ninja practice the art of ninjutsu, appearing as from thin air to land a devastating attack. Ninjutsu originally appeared in the *Betrayers of Kamigawa* set.
 
 > ![](https://i.ormos.uk/25/7b/257b8620d247f8547bf37678a3b825ba96b62ce7636b02144257dc0fd0c75cf8.jpg)Ninja of the Deep Hours  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature -- Human Ninja  
 >  2/2  
->  Ninjutsu ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)  
+>  Ninjutsu ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg) (![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg), Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)  
 >  Whenever Ninja of the Deep Hours deals combat damage to a player, you may draw a card.
 
 The official rules for ninjutsu are as follows:
@@ -298,7 +298,7 @@ The official rules for ninjutsu are as follows:
 Totem armor is a keyword found on Auras that can save the permanents they're enchanting from being destroyed. Totem armor originally appeared in the \_Rise of the Eldrazi\_ set.
 
 > ![](https://i.ormos.uk/b5/46/b546d98007360cc08d84026c206c3fcbc54bead305958675555d4e8134a2d88e.jpg)Indrik Umbra  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)  
 >  Enchantment -- Aura  
 >  Enchant creature  
 >  Enchanted creature gets +4/+4 and has first strike, and all creatures able to block it do so.  
@@ -750,7 +750,7 @@ The official rules for totem armor are as follows:
 > ![](https://i.ormos.uk/30/eb/30ebd025c5159c50eb48a26311096eeb34d804b5a0020b5d9d71e289f84840fb.jpg)
 > 
 > Dragonlair Spider  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
 >  Creature -- Spider  
 >  5/6  
 >  Reach  
@@ -763,7 +763,7 @@ The official rules for totem armor are as follows:
 > ![](https://i.ormos.uk/40/21/4021e4c1d61c37524290142cf9475f4e7120febee46ae6ce6da0a0fcd0e4643f.jpg)
 > 
 > Dreampod Druid  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
 >  Creature -- Human Druid  
 >  2/2  
 >  At the beginning of each upkeep, if Dreampod Druid is enchanted, put a 1/1 green Saproling creature token onto the battlefield.
@@ -775,18 +775,18 @@ The official rules for totem armor are as follows:
 > ![](https://i.ormos.uk/d0/96/d096e5e3715fcf580d25a5349d51e4e743b7e1d1dc138b258b665f2a1adc17a1.jpg)
 > 
 > Elderwood Scion  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)  
 >  Creature -- Elemental  
 >  4/4  
 >  Trample, lifelink  
->  Spells you cast that target Elderwood Scion cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) less to cast.  
->  Spells your opponents cast that target Elderwood Scion cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) more to cast.
+>  Spells you cast that target Elderwood Scion cost ![2 generic mana](/assets/mana/colorless2.svg) less to cast.  
+>  Spells your opponents cast that target Elderwood Scion cost ![2 generic mana](/assets/mana/colorless2.svg) more to cast.
 
 *   None of Elderwood Scion's abilities affect abilities that target it.
 
 *   Aura spells require a target when they are cast. Elderwood Scion's cost-reduction ability will affect Aura spells cast targeting it.
 
-*   Spells you cast that target Elderwood Scion will cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) less to cast even if those spells have additional targets. The same is true for spells your opponents cast costing ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) more.
+*   Spells you cast that target Elderwood Scion will cost ![2 generic mana](/assets/mana/colorless2.svg) less to cast even if those spells have additional targets. The same is true for spells your opponents cast costing ![2 generic mana](/assets/mana/colorless2.svg) more.
 
 *   Elderwood Scion's cost-reduction ability can't reduce the colored mana requirement of a spell.
 
@@ -795,10 +795,10 @@ The official rules for totem armor are as follows:
 > ![](https://i.ormos.uk/f7/ca/f7ca4579258dbf980623578f09705c20d6a5f01eab54d6b04d7be3b26f645ef0.jpg)
 > 
 > Etherium-Horn Sorcerer  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
 >  Artifact Creature -- Minotaur Wizard  
 >  3/6  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): Return Etherium-Horn Sorcerer to its owner's hand.  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg): Return Etherium-Horn Sorcerer to its owner's hand.  
 >  Cascade (When you cast this spell, exile cards from the top of your library until you exile a nonland card that costs less. You may cast it without paying its mana cost. Put the exiled cards on the bottom in a random order.)
 
 *   Etherium-Horn Sorcerer's first ability can only be activated when it is on the battlefield. If Etherium-Horn Sorcerer isn't on the battlefield when the ability resolves, the ability won't do anything.
@@ -806,11 +806,11 @@ The official rules for totem armor are as follows:
 > ![](https://i.ormos.uk/bf/ae/bfae4983d11e1a5773af3f81a0f87bef7df0bfcf201ec77101f8bec73cc1c0e8.jpg)
 > 
 > Felidar Umbra  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
 >  Enchantment -- Aura  
 >  Enchant creature  
 >  Enchanted creature has lifelink.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): Attach Felidar Umbra to target creature you control.  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg): Attach Felidar Umbra to target creature you control.  
 >  Totem armor (If enchanted creature would be destroyed, instead remove all damage from it and destroy this Aura.)
 
 *   If Felidar Umbra is enchanting a creature with first strike, you can activate its ability and attach it to a creature without first strike during the first combat damage step. Each of those creatures will have lifelink when dealing combat damage and you'll gain life accordingly.
@@ -820,19 +820,19 @@ The official rules for totem armor are as follows:
 > ![](https://i.ormos.uk/05/de/05deb2f9f1308e78afed1848c14dbf61aaf239c6a36201ceedecad76d1241235.jpg)
 > 
 > Fractured Powerstone  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)  
 >  Artifact  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to your mana pool.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Roll the planar die. Activate this ability only any time you could cast a sorcery.
+> ![Tap](/assets/mana/tap.svg): Add ![1 generic mana](/assets/mana/colorless1.svg) to your mana pool.  
+> ![Tap](/assets/mana/tap.svg): Roll the planar die. Activate this ability only any time you could cast a sorcery.
 
 *   In non-Planechase games, Fractured Powerstone's second ability will have no effect.
 
-*   Rolling the planar die this way doesn't count when determining the cost of the special action of rolling the planar die. For example, if you roll the planar die twice in a turn, then activate Fractured Powerstone to roll it a third time, rolling the planar die again that turn will cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif).
+*   Rolling the planar die this way doesn't count when determining the cost of the special action of rolling the planar die. For example, if you roll the planar die twice in a turn, then activate Fractured Powerstone to roll it a third time, rolling the planar die again that turn will cost ![2 generic mana](/assets/mana/colorless2.svg).
 
 > ![](https://i.ormos.uk/c5/b9/c5b90c086962dfd2b049c556f97628a94e5cf9ebffe17220fdce255a2a01ba15.jpg)
 > 
 > Illusory Angel  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature -- Angel Illusion  
 >  4/4  
 >  Flying  
@@ -843,7 +843,7 @@ The official rules for totem armor are as follows:
 > ![](https://i.ormos.uk/b5/46/b546d98007360cc08d84026c206c3fcbc54bead305958675555d4e8134a2d88e.jpg)
 > 
 > Indrik Umbra  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)  
 >  Enchantment -- Aura  
 >  Enchant creature  
 >  Enchanted creature gets +4/+4 and has first strike, and all creatures able to block it do so.  
@@ -856,7 +856,7 @@ The official rules for totem armor are as follows:
 > ![](https://i.ormos.uk/4d/5d/4d5d0f437e587442e26111243fce76043bb830312e7512061b33959167349da4.jpg)
 > 
 > Krond the Dawn-Clad  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 >  Legendary Creature -- Archon  
 >  6/6  
 >  Flying, vigilance  
@@ -867,7 +867,7 @@ The official rules for totem armor are as follows:
 > ![](https://i.ormos.uk/91/6c/916c28b7b4f0857e929ca56aafcb650ac3aecb069558ddc7f31198969eb21608.jpg)
 > 
 > Maelstrom Wanderer  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![5 generic mana](/assets/mana/colorless5.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
 >  Legendary Creature -- Elemental  
 >  7/5  
 >  Creatures you control have haste.  
@@ -882,7 +882,7 @@ The official rules for totem armor are as follows:
 > ![](https://i.ormos.uk/0e/cf/0ecfdd01d5df905fb79f21ee63768955d2d62e90d01cd49dd2134146cd4bf380.jpg)
 > 
 > Mass Mutiny  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
 >  Sorcery  
 >  For each opponent, gain control of up to one target creature that player controls until end of turn. Untap those creatures. They gain haste until end of turn.
 
@@ -897,7 +897,7 @@ The official rules for totem armor are as follows:
 > ![](https://i.ormos.uk/3b/68/3b683eb9af85b6118307893b0f8b84306bc9d07477773277bc31dea04f037cce.jpg)
 > 
 > Preyseizer Dragon  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature -- Dragon  
 >  4/4  
 >  Flying  
@@ -909,28 +909,28 @@ The official rules for totem armor are as follows:
 > ![](https://i.ormos.uk/8d/fe/8dfe666cdc4fc59b73d9f71ab9f0d74f72257d007807470c5b359cdd24e1ff74.jpg)
 > 
 > Sai of the Shinobi  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)  
 >  Artifact -- Equipment  
 >  Equipped creature gets +1/+1.  
 >  Whenever a creature enters the battlefield under your control, you may attach Sai of the Shinobi to it.  
->  Equip ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)
+>  Equip ![2 generic mana](/assets/mana/colorless2.svg)
 
 *   If you choose not to attach Sai of the Shinobi to the creature, or if you can't (perhaps because the creature has protection from artifacts or has left the battlefield by the time the trigger resolves), Sai of the Shinobi doesn't move.
 
 > ![](https://i.ormos.uk/09/5d/095d3afc477170673994286751fc51b6ab46e193247ae6ab4c6e7594df20274c.jpg)
 > 
 > Sakashima's Student  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature -- Human Ninja  
 >  0/0  
->  Ninjutsu ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)  
+>  Ninjutsu ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg) (![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg), Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)  
 >  You may have Sakashima's Student enter the battlefield as a copy of any creature on the battlefield, except it's still a Ninja in addition to its other creature types.
 
 *   Because you return the unblocked attacking creature to its owner's hand while activating the ninjutsu ability, you can't have Sakashima's Student enter the battlefield as a copy of that creature.
 
 *   Sakashima's Student copies exactly what was printed on the original creature (unless that creature is copying something else or is a token; see below) and it is a Ninja in addition to its other types. It doesn't copy whether that creature is tapped or untapped, whether it has any counters on it or any Auras and Equipment attached to it, or any non-copy effects that have changed its power, toughness, types, color, or so on.
 
-*   If the chosen creature has ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost, X is zero.
+*   If the chosen creature has ![X generic mana](/assets/mana/x.svg) in its mana cost, X is zero.
 
 *   If the chosen creature is copying something else (for example, if the chosen creature is another Sakashima's Student), then your Sakashima's Student enters the battlefield as whatever the chosen creature copied.
 
@@ -945,22 +945,22 @@ The official rules for totem armor are as follows:
 > ![](https://i.ormos.uk/e1/8f/e18f772f075739e286fd14d9777bd52cfb71ed79150e89130a90d13d90d78bf0.jpg)
 > 
 > Silent-Blade Oni  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature -- Demon Ninja  
 >  6/5  
->  Ninjutsu ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)  
+>  Ninjutsu ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg) (![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg), Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)  
 >  Whenever Silent-Blade Oni deals combat damage to a player, look at that player's hand. You may cast a nonland card in it without paying that card's mana cost.
 
 *   If you cast a permanent spell this way, it will enter the battlefield under your control when it resolves. If you cast an instant or sorcery spell this way, that card will be put into its owner's graveyard when it resolves.
 
 *   The nonland card you cast via the triggered ability is cast as part of the resolution of that ability. Timing restrictions based on the card's type are ignored. Other restrictions, such as "Cast \[this card\] only during an opponent's turn," are not.
 
-*   If you cast a card without paying its mana cost, you can't pay any alternative costs, such as evoke or the alternative cost provided by the morph ability. If it has ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost, X must be 0. However, you can pay optional additional costs, such as kicker, and you must still pay mandatory additional costs, such as the one on Fling.
+*   If you cast a card without paying its mana cost, you can't pay any alternative costs, such as evoke or the alternative cost provided by the morph ability. If it has ![X generic mana](/assets/mana/x.svg) in its mana cost, X must be 0. However, you can pay optional additional costs, such as kicker, and you must still pay mandatory additional costs, such as the one on Fling.
 
 > ![](https://i.ormos.uk/e8/aa/e8aa5ebb8b7f980e6909b1247c7a4b976f90b7cc7e43d8fa1f2739e0dbcad2f5.jpg)
 > 
 > Thromok the Insatiable  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
 >  Legendary Creature -- Hellion  
 >  0/0  
 >  Devour X, where X is the number of creatures devoured this way (As this enters the battlefield, you may sacrifice any number of creatures. This creature enters the battlefield with X +1/+1 counters on it for each of those creatures.)
@@ -970,7 +970,7 @@ The official rules for totem armor are as follows:
 > ![](https://i.ormos.uk/ff/52/ff52529741a99f4fcf2e5cc4efdcf6d3cf95eb395d781487efe2042d9291dc06.jpg)
 > 
 > Vela the Night-Clad  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
 >  Legendary Creature -- Human Wizard  
 >  4/4  
 >  Intimidate  

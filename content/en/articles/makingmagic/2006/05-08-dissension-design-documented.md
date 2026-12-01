@@ -136,7 +136,7 @@ We talked about having forecast cards trigger from a non-public zone (your hand)
 *   Brainwave effects are most often smaller versions of the spell's effect. Some have effects that combo with the spell's effect. In rare cases, the abilities are only tangentially related for interesting game play decisions.
 *   Brainwave is naturally hard to fight against. We try to solve this by making the tension of using the brainwave card very relevant, and by upping the level of discard available.
 
-The discard was really, really powerful initially—[Brain Pry](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Pry) cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), [Delirium Skeins](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delirium+Skeins) only ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), and [Wit's End](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wit%27s+End)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif). Nutty. As forecast was scaled down, so was the discard to more “fair” levels.
+The discard was really, really powerful initially—[Brain Pry](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Pry) cost ![Black mana](/assets/mana/black.svg), [Delirium Skeins](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delirium+Skeins) only ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg), and [Wit's End](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wit%27s+End)![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg). Nutty. As forecast was scaled down, so was the discard to more “fair” levels.
 
 ![Hellhole Rats](https://i.ormos.uk/e2/da/e2daffa84e54726c05db7a067775ce5388fb6604bf29184d060b3750d18d85f7.jpg)
 
@@ -194,7 +194,7 @@ For a brief moment in design we toyed with the abilities affecting only other gr
 
 Development changed them to 0/0's, mostly to increase play decisions and to decrease difficulty in evaluating graft creatures' power and toughness on the fly. A good change.
 
-*   In the case of those with activated abilities—the blue or green creatures each have ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) in the activation cost. The multicolored creatures have colorless activations.
+*   In the case of those with activated abilities—the blue or green creatures each have ![Blue mana](/assets/mana/blue.svg) or ![Green mana](/assets/mana/green.svg) in the activation cost. The multicolored creatures have colorless activations.
 
 This small bit of structure didn't last, which is fine because it was really trivial.
 
@@ -246,10 +246,10 @@ The two Auras were [Ocular Halo](https://web.archive.org/web/20060508000000/http
 
 ![Azorius Herald](https://i.ormos.uk/d1/09/d109717313e6200bcbce6144a464cef19c18d5c5efbaa06dabdab6e3917cdb94.jpg)
 
-5) The new “twist” on the “enhanced” cards is that you are paying for a sorcery, and you get a creature as the free bonus if you paid the correct color of mana. For instance, for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) you can gain 4 life, but if you spend ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) to play it you also get a 2/1 unblockable creature.
+5) The new “twist” on the “enhanced” cards is that you are paying for a sorcery, and you get a creature as the free bonus if you paid the correct color of mana. For instance, for ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg) you can gain 4 life, but if you spend ![Blue mana](/assets/mana/blue.svg) to play it you also get a 2/1 unblockable creature.
 
 Sneaky Soldier  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
  Creature – Human Soldier  
  2/1  
  CARDNAME is unblockable.  

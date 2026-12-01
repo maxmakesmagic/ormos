@@ -205,7 +205,7 @@ Laconic Hitman (Uncommon)
  4/3  
 *Breakout* - Whenever CARDNAME attacks and any of your attacking creatures aren't blocked, you may destroy target tapped creature defending player controls.
 
-KEN: The breakout well apparently hasn't dried up yet. Rather large for that cost and ability—what does your uncommon ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)creature do that makes it as high a pick as Laconic Hitman?
+KEN: The breakout well apparently hasn't dried up yet. Rather large for that cost and ability—what does your uncommon ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)creature do that makes it as high a pick as Laconic Hitman?
 
 GTH: Breakout already dares your opponent to try racing, and this card issues the double-dare. I expect some fun playing with this and Pawn of Angathrak. Ogre Assassin is a quirky creature type combination that makes me smile.
 
@@ -430,7 +430,7 @@ Loot the Lifeless (Uncommon)
  Enchantment  
  Whenever a creature you control goes to a graveyard from the battlefield, you may pay R. If you do, draw a card, then discard a card.
 
-KEN: More cards in the red looting bandwagon. This card played great, though I feel it should loot for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) instead of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif). Your creatures are prone to dying in **Magic** regardless, but especially so when you're crashing your team into your opponent's team to breakout.
+KEN: More cards in the red looting bandwagon. This card played great, though I feel it should loot for ![1 generic mana](/assets/mana/colorless1.svg) instead of ![Red mana](/assets/mana/red.svg). Your creatures are prone to dying in **Magic** regardless, but especially so when you're crashing your team into your opponent's team to breakout.
 
 GTH: I'm not sure when I'd want to tinker with this card. A quirky Johnny card for sure, but in this Intro Deck it didn't seem to offer much.
 

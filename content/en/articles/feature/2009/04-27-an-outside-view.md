@@ -219,7 +219,7 @@ My point is that the right randomness in the right place can create exciting mom
 
  
 
-The thing I'm happiest about when I see this card is that it appreciates aesthetics. The converted mana cost is four, the mana required is ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif), the spell gains you 4 life, the flavor text is four lines. (I'm kidding about that last one.) On the surface this might seem silly, but I have studied aesthetics long enough to know that if something feels right that it simply makes people happier and more receptive. Aesthetics, for those of you that haven't seen me talk about this before, is the study/philosophy of the creation and appreciation of beauty. It's a lot more objective than you might assume. (For more about aesthetics, feel free to check out my column [Zen and the Art of Cycle Maintenance](/en/articles/makingmagic/2002/07-08-zen-and-the-art-of-cycle-maintenance).)
+The thing I'm happiest about when I see this card is that it appreciates aesthetics. The converted mana cost is four, the mana required is ![4 generic mana](/assets/mana/colorless4.svg), the spell gains you 4 life, the flavor text is four lines. (I'm kidding about that last one.) On the surface this might seem silly, but I have studied aesthetics long enough to know that if something feels right that it simply makes people happier and more receptive. Aesthetics, for those of you that haven't seen me talk about this before, is the study/philosophy of the creation and appreciation of beauty. It's a lot more objective than you might assume. (For more about aesthetics, feel free to check out my column [Zen and the Art of Cycle Maintenance](/en/articles/makingmagic/2002/07-08-zen-and-the-art-of-cycle-maintenance).)
 
 The more design I've done, the more I've come to respect how crucial the tiny details are. People notice them, oftentimes at a subconscious level. Numerous times, I've seen people on **Magic** forums support or reject a possible card because it does or doesn't "feel" right. Human nature is a force that designers have to design around. As I love to say, whenever you (as a designer) fight human nature, you lose. Good design complements human nature—it doesn't fight it.
 
@@ -259,7 +259,7 @@ I can tell that the intent of the design was to let players turn any artifact in
 
 Here's the problem. If you allow the card to sacrifice tokens then you essentially turn the card's ability into the following:
 
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) : Gain 1 life.
+![1 generic mana](/assets/mana/colorless1.svg) : Gain 1 life.
 
 When the 1/1 artifact flier turns into a 1/1 artifact flier you've neutralized the effect. The ability to gain a life for each mana you have is pretty powerful, especially on an artifact that could be used turn after turn. As such, the card's mana cost would have to reflect the existence of the ability. But the whole point of the card isn't to be a repeatable life gainer, so to keep the design intent, the word "nontoken" has to be added.
 

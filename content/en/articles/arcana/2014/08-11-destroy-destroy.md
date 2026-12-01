@@ -115,7 +115,7 @@ Sure, you know [Wrath of God](https://web.archive.org/web/20140811000000/http://
 
 Click to reveal.
 
-[Nova Cleric](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nova+Cleric) can be sacrificed to destroy all enchantments and costs just ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) to summon to the battlefield. [Abu Ja'far](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abu+Ja%27far) destroys all creatures blocking or blocked by it when it dies.
+[Nova Cleric](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nova+Cleric) can be sacrificed to destroy all enchantments and costs just ![White mana](/assets/mana/white.svg) to summon to the battlefield. [Abu Ja'far](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abu+Ja%27far) destroys all creatures blocking or blocked by it when it dies.
 
 **Blue has exactly two fairly obscure creatures that say "destroy all" or "destroy each." Can you name them? If you do, you get all of the points (no Gatherer-ing).**
 

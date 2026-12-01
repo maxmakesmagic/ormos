@@ -60,7 +60,7 @@ Victorも《エイヴンの賢人/[Sage Aven](https://web.archive.org/web/200308
 
 Victorも《霧衣の夢幻/[Mistform Dreamer](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Dreamer)》と裏返しでの《金属殻のカニ/[Chromeshell Crab](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromeshell+Crab)》を展開して相打ちブロックを狙いたいところだったが...こんな局面でこそ《死体の収穫者/[Corpse Harvester](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Harvester)》が強いわけである。ダメージをスタックしてから本来墓地に行くはずのクリーチャーをサクリファイスして起動コストにあてる。やられた側はたまったものじゃない。
 
-結局、Eugene Harveyがブロックされなかった《変異》![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)マナ支払って表返し、Victor van den Broekは投了を宣言するしかなくなってしまった。そう、《血沸く咆哮獣/[Bloodstoke Howler](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstoke+Howler)》だったのだ。
+結局、Eugene Harveyがブロックされなかった《変異》![6 generic mana](/assets/mana/colorless6.svg)![Red mana](/assets/mana/red.svg)マナ支払って表返し、Victor van den Broekは投了を宣言するしかなくなってしまった。そう、《血沸く咆哮獣/[Bloodstoke Howler](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstoke+Howler)》だったのだ。
 
 **Eugene Harvey-1 Victor van den Broek-0**
 

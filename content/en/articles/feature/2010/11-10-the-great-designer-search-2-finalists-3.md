@@ -118,7 +118,7 @@ MR: I feel like you understand what you are supposed to do to mechanically repre
 
 KEN: I guess it's a 2/2? I'd make an effort to not leave null entries in our database unless you enjoy playtesters making up their own broken numbers on the fly.
 
-Given that flip cards are in the set, this is the kind of trick we might do to spice up a planeswalker card. I wish it was less dependent on my opponent cooperating by playing creatures. Mythic rares at ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) should also beat up boring creatureless decks.
+Given that flip cards are in the set, this is the kind of trick we might do to spice up a planeswalker card. I wish it was less dependent on my opponent cooperating by playing creatures. Mythic rares at ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) should also beat up boring creatureless decks.
 
 AJ: Awesome flavor—a human finding their spark and ascending to planeswalker status should be a rare event to capture on a card, but I'd love to print it. The problem is flip cards—as much as I love them, they have so little space for text. I don't think either of your halves would actually fit. I would recommend finding another way to capture this flavor. The mechanics themselves on this card don't feel like they live up to the greatness promised by a mythic rare or the planeswalker spark event. The +1 ability in particular is a bit of a letdown after I fulfill what should be an epic quest. Honestly, your "failures" on this card are mostly because you found such an awesome event to turn into a card, and the card needs to hit on all cylinders to live up to that event.
 
@@ -190,7 +190,7 @@ The problem is, of course, that you're using the mechanic to convey stealing. I 
  Instant  
  Remove two target attacking creatures from combat. They each do damage equal to their power to the other.
 
-KEN: It costs ... ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)? A fine design. Nailed the rarity and column. I like to call the ability where two creatures deal damage equal to their power to each other "fight."
+KEN: It costs ... ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)? A fine design. Nailed the rarity and column. I like to call the ability where two creatures deal damage equal to their power to each other "fight."
 
 AJ: This line of text is an awesome and elegant design. I'm having trouble buying the second ability on a white card, even philosophically, since it's about disorder—the exact opposite of white. Well, I'm assuming it's a white card—the test I'm reviewing doesn't have a mana cost.
 
@@ -279,7 +279,7 @@ This is a card with counters that makes me feel better. The card makes sense by 
 
 KEN: OK. Random gold cards? Please present your well-documented extrapolated sales curves to our Vice President proving you're spending splash expertly. Is this gold and rare to fulfill the constraints of the design challenge? It feels mono-black and uncommon.
 
-Look at [Quest for the Gravelord](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+the+Gravelord) to see a similar and slightly better execution of this card; Gravelord has huge numbers (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) 5/5!) written on it.
+Look at [Quest for the Gravelord](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+the+Gravelord) to see a similar and slightly better execution of this card; Gravelord has huge numbers (![Black mana](/assets/mana/black.svg) 5/5!) written on it.
 
 AJ: The devil is in the details—sync up "into a graveyard" and "from your graveyard," otherwise players will misread the card and make embarassing mistakes. Those sort of feel-bad moments are not good for the game—we don't want our players feeling like idiots.
 
@@ -304,7 +304,7 @@ KEN: Why zero mana to reclaim? I don't believe being unsolvable by [Cancel](http
 
 Retrace was a semi-regrettable mechanic. That mechanic just increased card quality (by huge amounts). Reclaim is just raw card advantage from burning a usually useless resource. This card doesn't feed itself like [Worm Harvest](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worm+Harvest) does. I don't believe development will be kind to this mechanic—I doubt you'd even get [Greater Mossdog](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Mossdog) here.
 
-My first instinct is to try reclaim with no parameter, it's just exile two cards and pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) or maybe exile three cards and pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Then you'll have effectively fooled me into thinking you're Mark Rosewater—MaRo designs these kinds of infinite graveyard recursion raw-card-advantage repeating game state mechanics multiple times in every design team he's on. "Players will love it!" he says. "Players love to win; your mechanic is stupid powerful," I counter.
+My first instinct is to try reclaim with no parameter, it's just exile two cards and pay ![2 generic mana](/assets/mana/colorless2.svg) or maybe exile three cards and pay ![3 generic mana](/assets/mana/colorless3.svg). Then you'll have effectively fooled me into thinking you're Mark Rosewater—MaRo designs these kinds of infinite graveyard recursion raw-card-advantage repeating game state mechanics multiple times in every design team he's on. "Players will love it!" he says. "Players love to win; your mechanic is stupid powerful," I counter.
 
 AJ: The first line of text is simple, scales well over time, and is relatively unique. However, I believe that your compost-matters faction will find problematic interactions if you continue to make cards that both remove cards from the graveyard and return cards from the graveyard. It flows acceptably here, but these cards won't play nicely together, and players will be forced to waste time on "1% decisions": deciding which two cards to exile now, on the off chance that I draw my [Zombify](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombify) later.
 

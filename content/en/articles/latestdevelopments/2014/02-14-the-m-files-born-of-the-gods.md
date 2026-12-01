@@ -344,7 +344,7 @@ It's important to make sure that when we are pushing cards, we do it on cards th
 KEN 3/27/2013: Power uncreep!  
  TML 4/2/2013: I don't want GG 3/3 common.
 
-While [Swordwise Centaur](https://web.archive.org/web/20140214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swordwise+Centaur) is, in fact, less powerful than [Kalonian Tusker](https://web.archive.org/web/20140214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalonian+Tusker), we need to balance for Limited, and green common wanted a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) vanilla to help out green devotion. We are careful about doing too many "strictly betters" and "strictly worses" but with the number of cards we have to make every year, some of that will just happen.
+While [Swordwise Centaur](https://web.archive.org/web/20140214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swordwise+Centaur) is, in fact, less powerful than [Kalonian Tusker](https://web.archive.org/web/20140214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalonian+Tusker), we need to balance for Limited, and green common wanted a ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) vanilla to help out green devotion. We are careful about doing too many "strictly betters" and "strictly worses" but with the number of cards we have to make every year, some of that will just happen.
 
 ![Eye Gouge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eye+Gouge)
 

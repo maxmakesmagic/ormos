@@ -155,7 +155,7 @@ No, the supertype “snow” implies that it’s really cold. Maybe even icy.
 
 Dark Depths has no mana ability. That’s kind of strange for a land these days (it’s more like the kind of thing we’d’ve done back in the days of . . . *Ice Age* . . .), but there you go. There are two types of permanents that tap for mana: 1) A land that’s a Plains, Island, Swamp, Mountain, or Forest, and 2) A permanent that says it taps for mana. Dark Depths is neither of these. The supertype snow doesn’t come with an intrinsic mana ability.
 
-So what’s the deal with the symbol? Well, there will be plenty of snow permanents that *do* have mana abilities. For example, the card [Snow-Covered Island](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Island) taps for blue mana and has (or will have, as soon as Oracle is updated) the supertype snow. So you can use a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) produced by a [Snow-Covered Island](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Island), for example, to pay for an in a cost.
+So what’s the deal with the symbol? Well, there will be plenty of snow permanents that *do* have mana abilities. For example, the card [Snow-Covered Island](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Island) taps for blue mana and has (or will have, as soon as Oracle is updated) the supertype snow. So you can use a ![Blue mana](/assets/mana/blue.svg) produced by a [Snow-Covered Island](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Island), for example, to pay for an in a cost.
 
   
 
@@ -415,7 +415,7 @@ Click here to reveal the sarcasm-impaired version:
 
 ### June 8, 2006
 
-**Q**: [Death Denied](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Denied) is an instant that costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) to return any number of creatures back to the hand. There was the original card [Shattered Crypt](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattered+Crypt) which cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) along with being a sorcery. It had an additional cost of making the player lose life equal to the number of creatures returned. What went into the idea of making a much better version of this card?  
+**Q**: [Death Denied](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Denied) is an instant that costs ![X generic mana](/assets/mana/x.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) to return any number of creatures back to the hand. There was the original card [Shattered Crypt](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattered+Crypt) which cost ![X generic mana](/assets/mana/x.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) along with being a sorcery. It had an additional cost of making the player lose life equal to the number of creatures returned. What went into the idea of making a much better version of this card?  
  --Adam Cartrette  
  Jacksonville, FL
 
@@ -454,22 +454,22 @@ The short answer is that there's no fixed order for keywords. I check Oracle for
  Creature — Sliver Samurai Ninja  
  1/1  
  Sliver offering  
- Affinity for Auras with enchant Forest, kicker ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif), convoke  
+ Affinity for Auras with enchant Forest, kicker ![X generic mana](/assets/mana/x.svg), convoke  
  Ninjutsu  
  Fading  
  Graft 1, sunburst, amplify 1, bloodthirst 1, modular 0  
  Defender, flying, horsemanship, banding, bands with other Slivers, phasing, Urza's-walk, provoke, flanking, rampage 5, first strike, double strike, vigilance, trample, haste, bushido, protection from Yeti, shadow, substance  
- Cumulative upkeep ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), echo  
+ Cumulative upkeep ![2 generic mana](/assets/mana/colorless2.svg), echo  
  When Keyword Ultimus comes into play, if the kicker cost was paid, all Equipment lose equip until end of turn.  
  Imprint — When Keyword Ultimus comes into play, you may remove target creature card in your graveyard from the game.  
  As long as an imprinted creature card has flying, all creatures you control gain flying. The same is true for fear, first strike, double strike, haste, landwalk, protection, and trample.  
  Threshold — : Return target card with splice or storm from your graveyard to your hand.  
  Haunt, soulshift 4  
  Whenever the creature Keyword Ultimus haunts leaves play, scry 2.  
- Morph ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
- Madness ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif)  
- Cycling ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), transmute ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
- Forecast — ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): You may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) rather than pay the buyback, entwine, or flashback cost for spells you play this turn.  
+ Morph ![3 generic mana](/assets/mana/colorless3.svg)  
+ Madness ![0 generic mana](/assets/mana/colorless0.svg)  
+ Cycling ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg), transmute ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
+ Forecast — ![1 generic mana](/assets/mana/colorless1.svg): You may pay ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg) rather than pay the buyback, entwine, or flashback cost for spells you play this turn.  
  Dredge  
  Epic
 

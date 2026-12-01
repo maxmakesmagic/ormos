@@ -107,18 +107,18 @@ Abzan is the white-black-green clan. Its clan icon is a crossed pair of dragon s
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_o2khcvhc6o.png)
 
 Salt Road Patrol  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Creature — Human Scout  
  2/5  
- Outlast ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)*(![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Put a +1/+1 counter on this creature. Outlast only as a sorcery.)*
+ Outlast ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)*(![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg), ![Tap](/assets/mana/tap.svg): Put a +1/+1 counter on this creature. Outlast only as a sorcery.)*
 
 The official rules for outlast are as follows:
 
 702.106. Outlast
 
-702.106a Outlast is an activated ability. "Outlast \[cost\]" means "\[Cost\], ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Put a +1/+1 counter on this creature. Activate this ability only any time you could cast a sorcery."
+702.106a Outlast is an activated ability. "Outlast \[cost\]" means "\[Cost\], ![Tap](/assets/mana/tap.svg): Put a +1/+1 counter on this creature. Activate this ability only any time you could cast a sorcery."
 
-*   The cost to activate a creature's outlast ability includes the tap symbol (![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif)). A creature's outlast ability can't be activated unless that creature has been under your control continuously since the beginning of your turn.
+*   The cost to activate a creature's outlast ability includes the tap symbol (![Tap](/assets/mana/tap.svg)). A creature's outlast ability can't be activated unless that creature has been under your control continuously since the beginning of your turn.
 *   Several creatures with outlast also grant an ability to creatures you control with +1/+1 counters on them, including themselves. These counters could come from an outlast ability, but any +1/+1 counter on the creature will count.
 
 * * *
@@ -130,7 +130,7 @@ Jeskai is the blue-red-white clan. Its clan icon is a dragon eye. Prowess is a n
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_oz317wz4pu.png)
 
 Jeskai Elder  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Human Monk  
  1/2  
  Prowess *(Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)*  
@@ -157,9 +157,9 @@ Sultai is the black-green-blue clan. Its clan icon is a single dragon fang. Delv
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_yymdlpbluz.png)
 
 Dead Drop  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless9.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![9 generic mana](/assets/mana/colorless9.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
- Delve *(Each card you exile from your graveyard while casting this spell pays for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif).)*  
+ Delve *(Each card you exile from your graveyard while casting this spell pays for ![1 generic mana](/assets/mana/colorless1.svg).)*  
  Target player sacrifices two creatures.
 
 The official rules for delve are as follows:
@@ -185,7 +185,7 @@ Mardu is the red-white-black clan. Its clan icon is a pair of dragon wings. Raid
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_8emfnetq8i.png)
 
 Mardu Heart-Piercer  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Creature — Human Archer  
  2/3  
 *Raid* — When Mardu Heart-Piercer enters the battlefield, if you attacked with a creature this turn, Mardu Heart-Piercer deals 2 damage to target creature or player.
@@ -202,16 +202,16 @@ Temur is the green-blue-red clan. Its clan icon is a dragon's claws. Ferocious i
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_2xj3o0jkm0.png)
 
 Stubborn Denial  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)  
  Instant  
- Counter target noncreature spell unless its controller pays ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif).  
+ Counter target noncreature spell unless its controller pays ![1 generic mana](/assets/mana/colorless1.svg).  
 *Ferocious* — If you control a creature with power 4 or greater, counter that spell instead.
 
   
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_t3ndmavtnb.png)
 
 Roar of Challenge  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  All creatures able to block target creature this turn do so.  
 *Ferocious* — That creature gains indestructible until end of turn if you control a creature with power 4 or greater.
@@ -228,19 +228,19 @@ All five clans of Tarkir regularly use deception in their battles with each othe
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_cv7yxupc0r.png)
 
 Abzan Guide  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Human Warrior  
  4/4  
  Lifelink *(Damage dealt by this creature also causes you to gain that much life.)*  
- Morph ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)*(You may cast this card face down as a 2/2 creature for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*
+ Morph ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)*(You may cast this card face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*
 
 Other than some minor terminology changes and rules renumbering, the official rules for morph haven't changed since their last appearance in an expansion. They are as follows:
 
 702.36. Morph
 
-702.36a Morph is a static ability that functions in any zone from which you could play the card it's on, and the morph effect works any time the card is face down. "Morph \[cost\]" means "You may cast this card as a 2/2 face-down creature, with no text, no name, no subtypes, and no mana cost by paying ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif) rather than paying its mana cost." (See rule 707, "Face-Down Spells and Permanents.")
+702.36a Morph is a static ability that functions in any zone from which you could play the card it's on, and the morph effect works any time the card is face down. "Morph \[cost\]" means "You may cast this card as a 2/2 face-down creature, with no text, no name, no subtypes, and no mana cost by paying ![3 generic mana](/assets/mana/colorless3.svg) rather than paying its mana cost." (See rule 707, "Face-Down Spells and Permanents.")
 
-702.36b To cast a card using its morph ability, turn it face down. It becomes a 2/2 face-down creature card, with no text, no name, no subtypes, and no mana cost. Any effects or prohibitions that would apply to casting a card with these characteristics (and not the face-up card's characteristics) are applied to casting this card. These values are the copiable values of that object's characteristics. (See rule 613, "Interaction of Continuous Effects," and rule 706, "Copying Objects.") Put it onto the stack (as a face-down spell with the same characteristics), and pay ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif) rather than pay its mana cost. This follows the rules for paying alternative costs. You can use morph to cast a card from any zone from which you could normally play it. When the spell resolves, it enters the battlefield with the same characteristics the spell had. The morph effect applies to the face-down object wherever it is, and it ends when the permanent is turned face up.
+702.36b To cast a card using its morph ability, turn it face down. It becomes a 2/2 face-down creature card, with no text, no name, no subtypes, and no mana cost. Any effects or prohibitions that would apply to casting a card with these characteristics (and not the face-up card's characteristics) are applied to casting this card. These values are the copiable values of that object's characteristics. (See rule 613, "Interaction of Continuous Effects," and rule 706, "Copying Objects.") Put it onto the stack (as a face-down spell with the same characteristics), and pay ![3 generic mana](/assets/mana/colorless3.svg) rather than pay its mana cost. This follows the rules for paying alternative costs. You can use morph to cast a card from any zone from which you could normally play it. When the spell resolves, it enters the battlefield with the same characteristics the spell had. The morph effect applies to the face-down object wherever it is, and it ends when the permanent is turned face up.
 
 702.36c You can't cast a card face down if it doesn't have morph.
 
@@ -248,8 +248,8 @@ Other than some minor terminology changes and rules renumbering, the official ru
 
 702.36e See rule 707, "Face-Down Spells and Permanents," for more information on how to cast cards with morph.
 
-*   Morph lets you cast a card face down by paying ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), and lets you turn the face-down permanent face up any time you have priority by paying its morph cost.
-*   The face-down spell has no mana cost and has a converted mana cost of 0. When you cast a face-down spell, put it on the stack face down so no other player knows what it is, and pay ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). This is an alternative cost.
+*   Morph lets you cast a card face down by paying ![3 generic mana](/assets/mana/colorless3.svg), and lets you turn the face-down permanent face up any time you have priority by paying its morph cost.
+*   The face-down spell has no mana cost and has a converted mana cost of 0. When you cast a face-down spell, put it on the stack face down so no other player knows what it is, and pay ![3 generic mana](/assets/mana/colorless3.svg). This is an alternative cost.
 *   When the spell resolves, it enters the battlefield as a 2/2 creature with no name, mana cost, creature types, or abilities. It's colorless and has a converted mana cost of 0. Other effects that apply to the creature can still grant it any of these characteristics.
 *   Any time you have priority, you may turn the face-down creature face up by revealing what its morph cost is and paying that cost. This is a special action. It doesn't use the stack and can't be responded to. Only a face-down permanent can be turned face up this way; a face-down spell cannot.
 *   If a face-down creature loses its abilities, it can't be turned face up because it no longer has morph (or a morph cost).
@@ -271,7 +271,7 @@ A spell or ability is modal if it has two or more options preceded by "choose on
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_t41zoy2u8l.png)
 
 Sultai Charm  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Choose one —  
  • Destroy target monocolored creature.  
@@ -290,7 +290,7 @@ CARD-SPECIFIC NOTES
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_oc8e3dfdsf0.png)
 
 Abzan Charm  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
  Instant  
  Choose one —  
  •Exile target creature with power 3 or greater.  
@@ -304,7 +304,7 @@ Abzan Charm
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_hjuy6pdt5f.png)
 
 Act of Treason  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn.
 
@@ -316,7 +316,7 @@ Act of Treason
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_qgv7pxahhf.png)
 
 Altar of the Brood  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
  Artifact  
  Whenever another permanent enters the battlefield under your control, each opponent puts the top card of his or her library into his or her graveyard.
 
@@ -327,7 +327,7 @@ Altar of the Brood
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_d2lblkswp8.png)
 
 Anafenza, the Foremost  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
  Legendary Creature — Human Soldier  
  4/4  
  Whenever Anafenza, the Foremost attacks, put a +1/+1 counter on another target tapped creature you control.  
@@ -343,7 +343,7 @@ Anafenza, the Foremost
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_lx2gdf432z.png)
 
 Arc Lightning  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Arc Lightning deals 3 damage divided as you choose among one, two, or three target creatures and/or players.
 
@@ -355,7 +355,7 @@ Arc Lightning
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_fqxyzorbtv.png)
 
 Armament Corps  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Human Soldier  
  4/4  
  When Armament Corps enters the battlefield, distribute two +1/+1 counters among one or two target creatures you control.
@@ -368,12 +368,12 @@ Armament Corps
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_uvhggfnjds.png)
 
 Ashcloud Phoenix  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature — Phoenix  
  4/1  
  Flying  
  When Ashcloud Phoenix dies, return it to the battlefield face down.  
- Morph ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)*(You may cast this card face down as a 2/2 creature for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
+ Morph ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)*(You may cast this card face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
  When Ashcloud Phoenix is turned face up, it deals 2 damage to each player.
 
 *   If Ashcloud Phoenix is face down, you can turn it face up for its morph cost, even if you didn't cast Ashcloud Phoenix face down using its morph ability.
@@ -385,7 +385,7 @@ Ashcloud Phoenix
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_e7ws1yqkhq.png)
 
 Avalanche Tusker  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Creature — Elephant Warrior  
  6/4  
  Whenever Avalanche Tusker attacks, target creature defending player controls blocks it this combat if able.
@@ -398,7 +398,7 @@ Avalanche Tusker
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_nb2ud89p5q.png)
 
 Barrage of Boulders  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Barrage of Boulders deals 1 damage to each creature you don't control.  
 *Ferocious* — If you control a creature with power 4 or greater, creatures can't block this turn.
@@ -410,7 +410,7 @@ Barrage of Boulders
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_lbajpahk3v.png)
 
 Blinding Spray  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Creatures your opponents control get -4/-0 until end of turn.  
  Draw a card.
@@ -423,11 +423,11 @@ Blinding Spray
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_jxefvg7tq8.png)
 
 Bloodsoaked Champion  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)  
  Creature — Human Warrior  
  2/1  
  Bloodsoaked Champion can't block.  
-*Raid* — ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Return Bloodsoaked Champion from your graveyard to the battlefield. Activate this ability only if you attacked with a creature this turn.
+*Raid* — ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg): Return Bloodsoaked Champion from your graveyard to the battlefield. Activate this ability only if you attacked with a creature this turn.
 
 *   The activated ability can be activated only if Bloodsoaked Champion is in your graveyard. Notably, if it attacks and then dies later in the turn, you can use its ability to return it to the battlefield, as its attack satisfies its own activation instruction.
 
@@ -436,7 +436,7 @@ Bloodsoaked Champion
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_ynqvhc8gwq.png)
 
 Brave the Sands  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  Creatures you control have vigilance.  
  Each creature you control can block an additional creature.
@@ -448,10 +448,10 @@ Brave the Sands
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_2exuazqxpn.png)
 
 Briber's Purse  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)  
+![X generic mana](/assets/mana/x.svg)  
  Artifact  
  Briber's Purse enters the battlefield with X gem counters on it.  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Remove a gem counter from Briber's Purse: Target creature can't attack or block this turn.
+![1 generic mana](/assets/mana/colorless1.svg), ![Tap](/assets/mana/tap.svg), Remove a gem counter from Briber's Purse: Target creature can't attack or block this turn.
 
 *   Activating the ability targeting a creature that's already attacking or blocking won't remove it from combat or affect that attack or block.
 *   If Briber's Purse has no gem counters on it, it remains on the battlefield, although you can't activate its last ability.
@@ -461,7 +461,7 @@ Briber's Purse
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_fyzaisd8qh.png)
 
 Burn Away  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Burn Away deals 6 damage to target creature. When that creature dies this turn, exile all cards from its controller's graveyard.
 
@@ -472,7 +472,7 @@ Burn Away
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_da39yq7ru8.png)
 
 Butcher of the Horde  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
  Creature — Demon  
  5/4  
  Flying  
@@ -485,7 +485,7 @@ Butcher of the Horde
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_hj6h524835.png)
 
 Clever Impersonator  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Shapeshifter  
  0/0  
  You may have Clever Impersonator enter the battlefield as a copy of any nonland permanent on the battlefield.
@@ -494,7 +494,7 @@ Clever Impersonator
 *   Remember that if you control more than one legendary permanent with the same name, or more than one planeswalker with the same type, you'll need to choose one to remain on the battlefield and put the rest into their owner's graveyards.
 *   If Clever Impersonator enters the battlefield as a copy of a planeswalker, it will enter the battlefield with a number of loyalty counters on it equal to the loyalty printed in the lower right corner of the planeswalker card. It won't copy the number of loyalty counters on the original planeswalker.
 *   Clever Impersonator copies exactly what is printed on the chosen permanent (unless that permanent is copying something else or is a token; see below). It doesn't copy whether that permanent is tapped or untapped, whether that permanent has any counters on it or any Auras and/or Equipment attached to it, and it doesn't copy any non-copy effects that have changed that permanent's power, toughness, types, color, abilities, or so on.
-*   If the chosen permanent has ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost, X is considered to be 0.
+*   If the chosen permanent has ![X generic mana](/assets/mana/x.svg) in its mana cost, X is considered to be 0.
 *   If the chosen permanent is a copy of something else (for example, if the chosen permanent is another Clever Impersonator), then your Clever Impersonator enters the battlefield as whatever the chosen permanent copied.
 *   If the chosen permanent is a token, Clever Impersonator copies the original characteristics of that token as defined by the effect that put that token onto the battlefield. Clever Impersonator is not a token.
 *   Any enters-the-battlefield abilities of the chosen permanent will trigger when Clever Impersonator enters the battlefield. Any "as \[this permanent\] enters the battlefield" or "\[this permanent\] enters the battlefield with" abilities of the chosen permanent will also work.
@@ -506,7 +506,7 @@ Clever Impersonator
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_g5zrapxfhe.png)
 
 Crackling Doom  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
  Instant  
  Crackling Doom deals 2 damage to each opponent. Each opponent sacrifices a creature with the greatest power among creatures he or she controls.
 
@@ -520,9 +520,9 @@ Crackling Doom
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_3f2dk45z4d.png)
 
 Cranial Archive  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), Exile Cranial Archive: Target player shuffles his or her graveyard into his or her library. Draw a card.
+![2 generic mana](/assets/mana/colorless2.svg), Exile Cranial Archive: Target player shuffles his or her graveyard into his or her library. Draw a card.
 
 *   If the player's graveyard is empty, the player will shuffle his or her library, then you'll draw a card.
 
@@ -531,7 +531,7 @@ Cranial Archive
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_5w8qcczhcs.png)
 
 Crater's Claws  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![X generic mana](/assets/mana/x.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Crater's Claws deals X damage to target creature or player.  
 *Ferocious* — Crater's Claws deals X plus 2 damage to that creature or player instead if you control a creature with power 4 or greater.
@@ -543,7 +543,7 @@ Crater's Claws
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_m7jiu220op.png)
 
 Crippling Chill  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Tap target creature. It doesn't untap during its controller's next untap step.  
  Draw a card.
@@ -556,9 +556,9 @@ Crippling Chill
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_yymdlpbluz.png)
 
 Dead Drop  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless9.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![9 generic mana](/assets/mana/colorless9.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
- Delve *(Each card you exile from your graveyard while casting this spell pays for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif).)*  
+ Delve *(Each card you exile from your graveyard while casting this spell pays for ![1 generic mana](/assets/mana/colorless1.svg).)*  
  Target player sacrifices two creatures.
 
 *   The target player chooses which creatures he or she will sacrifice as Dead Drop resolves. If the player controls only one creature at that time, he or she will sacrifice it.
@@ -569,7 +569,7 @@ Dead Drop
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_9nzaw8ypbs.png)
 
 Death Frenzy  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  All creatures get -2/-2 until end of turn. Whenever a creature dies this turn, you gain 1 life.
 
@@ -581,7 +581,7 @@ Death Frenzy
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_gidomt1jmr.png)
 
 Deflecting Palm  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)  
  Instant  
  The next time a source of your choice would deal damage to you this turn, prevent that damage. If damage is prevented this way, Deflecting Palm deals that much damage to that source's controller.
 
@@ -593,7 +593,7 @@ Deflecting Palm
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_uh5evyphe1.png)
 
 Disdainful Stroke  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Counter target spell with converted mana cost 4 or greater.
 
@@ -604,7 +604,7 @@ Disdainful Stroke
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_lynefw6upn.png)
 
 Dragon Grip  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Enchantment — Aura  
 *Ferocious* — If you control a creature with power 4 or greater, you may cast Dragon Grip as though it had flash. *(You may cast it any time you could cast an instant.)*  
  Enchant creature  
@@ -618,10 +618,10 @@ Dragon Grip
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_pnox5qioaj.png)
 
 Dragon Throne of Tarkir  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)  
  Legendary Artifact — Equipment  
- Equipped creature has defender and "![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Other creatures you control gain trample and get +X/+X until end of turn, where X is this creature's power."  
- Equip ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)
+ Equipped creature has defender and "![2 generic mana](/assets/mana/colorless2.svg), ![Tap](/assets/mana/tap.svg): Other creatures you control gain trample and get +X/+X until end of turn, where X is this creature's power."  
+ Equip ![3 generic mana](/assets/mana/colorless3.svg)
 
 *   The value of X is determined as the activated ability resolves. If the equipped creature isn't on the battlefield at that time, use its power the last time it was on the battlefield to determine the value of X. If that power was negative, other creatures you control will lose power and toughness. For example, if the equipped creature was 2/2 and a spell gave it -5/-5 in response to Dragon Throne of Tarkir's activated ability, other creatures you control would get -3/-3 until end of turn.
 
@@ -630,7 +630,7 @@ Dragon Throne of Tarkir
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_b4b8c7emie.png)
 
 Dragonscale Boon  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
  Instant  
  Put two +1/+1 counters on target creature and untap it.
 
@@ -641,7 +641,7 @@ Dragonscale Boon
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_psi3ic38u3.png)
 
 Duneblast  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  Choose up to one creature. Destroy the rest.
 
@@ -652,7 +652,7 @@ Duneblast
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_mjpwadzslx.png)
 
 End Hostilities  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Sorcery  
  Destroy all creatures and all permanents attached to creatures.
 
@@ -663,7 +663,7 @@ End Hostilities
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_w7jhfqiduo.png)
 
 Feat of Resistance  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
  Instant  
  Put a +1/+1 counter on target creature you control. It gains protection from the color of your choice until end of turn.
 
@@ -674,7 +674,7 @@ Feat of Resistance
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_dikn5gv5fu.png)
 
 Flying Crane Technique  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)  
  Instant  
  Untap all creatures you control. They gain flying and double strike until end of turn.
 
@@ -685,11 +685,11 @@ Flying Crane Technique
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_im852p39ux.png)
 
 Ghostfire Blade  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
  Artifact — Equipment  
  Equipped creature gets +2/+2.  
- Equip ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
- Ghostfire Blade's equip ability costs ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) less to activate if it targets a colorless creature.
+ Equip ![3 generic mana](/assets/mana/colorless3.svg)  
+ Ghostfire Blade's equip ability costs ![2 generic mana](/assets/mana/colorless2.svg) less to activate if it targets a colorless creature.
 
 *   Face-down creatures and most artifact creatures are colorless.
 
@@ -698,18 +698,18 @@ Ghostfire Blade
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_y1e9n8llkj.png)
 
 Goblinslide  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Enchantment  
- Whenever you cast a noncreature spell, you may pay ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif). If you do, put a 1/1 red Goblin creature token with haste onto the battlefield.
+ Whenever you cast a noncreature spell, you may pay ![1 generic mana](/assets/mana/colorless1.svg). If you do, put a 1/1 red Goblin creature token with haste onto the battlefield.
 
-*   You make the decision whether to pay ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) as the ability resolves.
+*   You make the decision whether to pay ![1 generic mana](/assets/mana/colorless1.svg) as the ability resolves.
 
 * * *
 
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_plsbs4k6jr.png)
 
 Hardened Scales  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![Green mana](/assets/mana/green.svg)  
  Enchantment  
  If one or more +1/+1 counters would be placed on a creature you control, that many plus one +1/+1 counters are placed on it instead.
 
@@ -721,10 +721,10 @@ Hardened Scales
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_suj3eejs4y.png)
 
 Heart-Piercer Bow  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact — Equipment  
  Whenever equipped creature attacks, Heart-Piercer Bow deals 1 damage to target creature defending player controls.  
- Equip ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)
+ Equip ![1 generic mana](/assets/mana/colorless1.svg)
 
 *   The controller of Heart-Piercer Bow chooses the target of the triggered ability. Heart-Piercer Bow is the source of the damage, not the equipped creature.
 *   The triggered ability resolves before blockers are declared.
@@ -735,7 +735,7 @@ Heart-Piercer Bow
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_wqfbs4k6jr.png)
 
 Heir of the Wilds  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Human Warrior  
  2/2  
  Deathtouch  
@@ -748,10 +748,10 @@ Heir of the Wilds
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_hts7uzqp7j.png)
 
 Herald of Anafenza  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)  
  Creature — Human Soldier  
  1/2  
- Outlast ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)*(![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Put a +1/+1 counter on this creature. Outlast only as a sorcery.)*  
+ Outlast ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)*(![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg), ![Tap](/assets/mana/tap.svg): Put a +1/+1 counter on this creature. Outlast only as a sorcery.)*  
  Whenever you activate Herald of Anafenza's outlast ability, put a 1/1 white Warrior creature token onto the battlefield.
 
 *   The Warrior token is created before the +1/+1 counter is put on Herald of Anafenza.
@@ -761,12 +761,12 @@ Herald of Anafenza
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_bsff15wqeq.png)
 
 High Sentinels of Arashin  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Creature — Bird Soldier  
  3/4  
  Flying  
  High Sentinels of Arashin gets +1/+1 for each other creature you control with a +1/+1 counter on it.  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): Put a +1/+1 counter on target creature.
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg): Put a +1/+1 counter on target creature.
 
 *   High Sentinels of Arashin's activated ability can target and put +1/+1 counters on itself.
 *   High Sentinels of Arashin gets +1/+1 per creature, not per +1/+1 counter. It doesn't matter how many +1/+1 counters are on any other creature you control as long as there's one or more.
@@ -776,12 +776,12 @@ High Sentinels of Arashin
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_2f551xza9w.png)
 
 Hooded Hydra  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![X generic mana](/assets/mana/x.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Snake Hydra  
  0/0  
  Hooded Hydra enters the battlefield with X +1/+1 counters on it.  
  When Hooded Hydra dies, put a 1/1 green Snake creature token onto the battlefield for each +1/+1 counter on it.  
- Morph ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+ Morph ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  As Hooded Hydra is turned face up, put five +1/+1 counters on it.
 
 *   Use the number of +1/+1 counters that were on Hooded Hydra the last time it was on the battlefield to determine how many Snake tokens to create.
@@ -793,11 +793,11 @@ Hooded Hydra
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_h2ossinml6.png)
 
 Horde Ambusher  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Creature — Human Berserker  
  2/2  
  Whenever Horde Ambusher blocks, it deals 1 damage to you.  
- Morph—Reveal a red card in your hand. *(You may cast this card face down as a 2/2 creature for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
+ Morph—Reveal a red card in your hand. *(You may cast this card face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
  When Horde Ambusher is turned face up, target creature can't block this turn.
 
 *   Turning Horde Ambusher face up after blockers have been declared won't remove any creature from combat or change how any creature is blocking.
@@ -808,7 +808,7 @@ Horde Ambusher
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_uo865ptdmt.png)
 
 Howl of the Horde  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  When you cast your next instant or sorcery spell this turn, copy that spell. You may choose new targets for the copy.  
 *Raid* — If you attacked with a creature this turn, when you cast your next instant or sorcery spell this turn, copy that spell an additional time. You may choose new targets for the copy.
@@ -825,11 +825,11 @@ Howl of the Horde
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_unvr5e7gfs.png)
 
 Icefeather Aven  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Bird Shaman  
  2/2  
  Flying  
- Morph ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)*(You may cast this card face down as a 2/2 creature for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
+ Morph ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)*(You may cast this card face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
  When Icefeather Aven is turned face up, you may return another target creature to its owner's hand.
 
 *   If you control the only other creatures when Icefeather Aven is turned face up, you must target one of them. You choose whether that creature is returned to its owner's hand as the ability resolves.
@@ -839,7 +839,7 @@ Icefeather Aven
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_q3wyty9aui.png)
 
 Icy Blast  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![X generic mana](/assets/mana/x.svg)![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Tap X target creatures.  
 *Ferocious* — If you control a creature with power 4 or greater, those creatures don't untap during their controllers' next untap steps.
@@ -853,7 +853,7 @@ Icy Blast
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_rdb9j30rk0.png)
 
 Incremental Growth  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  Put a +1/+1 counter on target creature, two +1/+1 counters on another target creature, and three +1/+1 counters on a third target creature.
 
@@ -865,7 +865,7 @@ Incremental Growth
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_ecfyvfapwo.png)
 
 Ivorytusk Fortress  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Elephant  
  5/7  
  Untap each creature you control with a +1/+1 counter on it during each other player's untap step.
@@ -879,10 +879,10 @@ Ivorytusk Fortress
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_n3pd7pcr2q.png)
 
 Jeering Instigator  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Creature — Goblin Rogue  
  2/1  
- Morph ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)*(You may cast this card face down as a 2/2 creature for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
+ Morph ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)*(You may cast this card face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
  When Jeering Instigator is turned face up, if it's your turn, gain control of another target creature until end of turn. Untap that creature. It gains haste until end of turn.
 
 *   Jeering Instigator's last ability can target any creature, even one that's untapped or one you already control.
@@ -893,11 +893,11 @@ Jeering Instigator
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_rzzbzhif18.png)
 
 Kheru Bloodsucker  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
  Creature — Vampire  
  2/2  
  Whenever a creature you control with toughness 4 or greater dies, each opponent loses 2 life and you gain 2 life.  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), Sacrifice another creature: Put a +1/+1 counter on Kheru Bloodsucker.
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg), Sacrifice another creature: Put a +1/+1 counter on Kheru Bloodsucker.
 
 *   Kheru Bloodsucker's triggered ability will trigger when it dies if its toughness is 4 or greater.
 
@@ -906,11 +906,11 @@ Kheru Bloodsucker
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_i47n4j0w0m.png)
 
 Kheru Dreadmaw  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)  
  Creature — Zombie Crocodile  
  4/4  
  Defender  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), Sacrifice another creature: You gain life equal to the sacrificed creature's toughness.
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg), Sacrifice another creature: You gain life equal to the sacrificed creature's toughness.
 
 *   Use the toughness of the creature as it last existed on the battlefield to determine how much life you gain.
 
@@ -919,12 +919,12 @@ Kheru Dreadmaw
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_pre1t5pqnd.png)
 
 Kheru Lich Lord  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Zombie Wizard  
  4/4  
- At the beginning of your upkeep, you may pay ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif). If you do, return a creature card at random from your graveyard to the battlefield. It gains flying, trample, and haste. Exile that card at the beginning of your next end step. If it would leave the battlefield, exile it instead of putting it anywhere else.
+ At the beginning of your upkeep, you may pay ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg). If you do, return a creature card at random from your graveyard to the battlefield. It gains flying, trample, and haste. Exile that card at the beginning of your next end step. If it would leave the battlefield, exile it instead of putting it anywhere else.
 
-*   You decide whether to pay ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) as the ability resolves.
+*   You decide whether to pay ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg) as the ability resolves.
 *   The creature card returned to the battlefield is chosen at random as the ability resolves. If any player responds to the ability, that player won't yet know what card will be returned.
 *   Because the ability doesn't target any creature card, any creature card (including Kheru Lich Lord itself) put into the graveyard in response to that ability may be returned to the battlefield.
 *   The ability that exiles the card at the beginning of your next end step is a delayed triggered ability. If the delayed triggered ability is countered, the creature will stay on the battlefield and the ability won't trigger again. However, the replacement effect will still exile the creature when it eventually leaves the battlefield.
@@ -937,22 +937,22 @@ Kheru Lich Lord
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_mg2eneembf.png)
 
 Kheru Spellsnatcher  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Naga Wizard  
  3/3  
- Morph ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)*(You may cast this card face down as a 2/2 creature for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
+ Morph ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)*(You may cast this card face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
  When Kheru Spellsnatcher is turned face up, counter target spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard. You may cast that card without paying its mana cost for as long as it remains exiled.
 
 *   You can target a spell you control with Kheru Spellsnatcher's triggered ability. This will give you the ability to cast the card later without paying its mana cost.
 *   Because you're already casting the card using an alternative cost (by casting it without paying its mana cost), you can't pay any other alternative costs for the card, including casting it face down using the morph ability. You can pay additional costs, such as kicker costs. If the card has any mandatory additional costs, you must pay those.
-*   If the card has ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost, you must choose 0 as the value for X when casting it.
+*   If the card has ![X generic mana](/assets/mana/x.svg) in its mana cost, you must choose 0 as the value for X when casting it.
 
 * * *
 
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_gvb79dvwe4.png)
 
 Kin-Tree Invocation  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  Put an X/X black and green Spirit Warrior creature token onto the battlefield, where X is the greatest toughness among creatures you control.
 
@@ -964,10 +964,10 @@ Kin-Tree Invocation
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_jnuhi28wu6.png)
 
 Leaping Master  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Creature — Human Monk  
  2/1  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): Leaping Master gains flying until end of turn.
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg): Leaping Master gains flying until end of turn.
 
 *   Activating Leaping Master's ability after it's been blocked won't change or undo the block.
 
@@ -976,7 +976,7 @@ Leaping Master
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_52y6b3lhkl.png)
 
 Lens of Clarity  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
  Artifact  
  You may look at the top card of your library and at face-down creatures you don't control. *(You may do this at any time.)*
 
@@ -989,7 +989,7 @@ Lens of Clarity
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_13si1ewqvb.png)
 
 Mardu Ascendancy  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment  
  Whenever a nontoken creature you control attacks, put a 1/1 red Goblin creature token onto the battlefield tapped and attacking.  
  Sacrifice Mardu Ascendancy: Creatures you control get +0/+3 until end of turn.
@@ -1002,10 +1002,10 @@ Mardu Ascendancy
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_w17xz9rzr9.png)
 
 Mardu Warshrieker  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Creature — Orc Shaman  
  3/3  
-*Raid* — When Mardu Warshrieker enters the battlefield, if you attacked with a creature this turn, add ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) to your mana pool.
+*Raid* — When Mardu Warshrieker enters the battlefield, if you attacked with a creature this turn, add ![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg) to your mana pool.
 
 *   Mardu Warshrieker's raid ability isn't a mana ability even though it adds mana to your mana pool. It uses the stack and can be responded to.
 
@@ -1014,7 +1014,7 @@ Mardu Warshrieker
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_63fy07mal0.png)
 
 Master the Way  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Draw a card. Master the Way deals damage to target creature or player equal to the number of cards in your hand.
 
@@ -1026,7 +1026,7 @@ Master the Way
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_nwdljktstw.png)
 
 Meandering Towershell  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Turtle  
  5/9  
  Islandwalk *(This creature can't be blocked as long as defending player controls an Island.)*
@@ -1043,11 +1043,11 @@ Whenever Meandering Towershell attacks, exile it. Return it to the battlefield u
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_ahsi99l5sa.png)
 
 Mindswipe  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![X generic mana](/assets/mana/x.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
- Counter target spell unless its controller pays ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif). Mindswipe deals X damage to that spell's controller.
+ Counter target spell unless its controller pays ![X generic mana](/assets/mana/x.svg). Mindswipe deals X damage to that spell's controller.
 
-*   If the controller of the target spell pays ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif), the spell won't be countered. Mindswipe will still deal damage to that player.
+*   If the controller of the target spell pays ![X generic mana](/assets/mana/x.svg), the spell won't be countered. Mindswipe will still deal damage to that player.
 *   If the target spell is an illegal target as Mindswipe tries to resolve (perhaps because it was countered by another spell or ability), Mindswipe will be countered and none of its effects will happen. No damage will be dealt.
 
 * * *
@@ -1055,10 +1055,10 @@ Mindswipe
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_agbuf5m7nz.png)
 
 Molting Snakeskin  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)  
  Enchantment — Aura  
  Enchant creature  
- Enchanted creature gets +2/+0 and has "![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Regenerate this creature."
+ Enchanted creature gets +2/+0 and has "![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg): Regenerate this creature."
 
 *   The regeneration ability is granted to the enchanted creature. Only the creature's controller can activate the regeneration ability.
 
@@ -1067,11 +1067,11 @@ Molting Snakeskin
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_bvzrwtl3wf.png)
 
 Monastery Flock  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Bird  
  0/5  
  Defender, flying  
- Morph ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)*(You may cast this card face down as a 2/2 creature for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*
+ Morph ![Blue mana](/assets/mana/blue.svg)*(You may cast this card face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*
 
 *   If an attacking face-down Monastery Flock is turned face up, it will continue to be attacking even though it will have defender. If it's turned face up before blockers are declared, then creatures without flying or reach won't be able to block it.
 
@@ -1080,11 +1080,11 @@ Monastery Flock
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_docsu03clb.png)
 
 Mystic of the Hidden Way  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Human Monk  
  3/2  
  Mystic of the Hidden Way can't be blocked.  
- Morph ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)*(You may cast this card face down as a 2/2 creature for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*
+ Morph ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)*(You may cast this card face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*
 
 *   If a face-down Mystic of the Hidden Way is blocked and then turned face up, it stays blocked.
 
@@ -1093,7 +1093,7 @@ Mystic of the Hidden Way
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_gmtnm402rn.png)
 
 Narset, Enlightened Master  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)  
  Legendary Creature — Human Monk  
  3/2  
  First strike, hexproof  
@@ -1102,7 +1102,7 @@ Narset, Enlightened Master
 *   The cards are exiled face up. Casting the noncreature cards exiled this way follows the normal rules for casting those cards. You must follow all applicable timing rules. For example, if one of the exiled cards is a sorcery card, you can cast it only during your main phase while the stack is empty.
 *   You can't play any land cards exiled with Narset.
 *   Because you're already casting the card using an alternative cost (by casting it without paying its mana cost), you can't pay any other alternative costs for the card, including casting it face down using the morph ability. You can pay additional costs, such as kicker costs. If the card has any mandatory additional costs, you must pay those.
-*   If the card has ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost, you must choose 0 as the value for X when casting it.
+*   If the card has ![X generic mana](/assets/mana/x.svg) in its mana cost, you must choose 0 as the value for X when casting it.
 *   Any exiled cards you don't cast remain in exile.
 
 * * *
@@ -1110,7 +1110,7 @@ Narset, Enlightened Master
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_x4p59deuyk.png)
 
 Pearl Lake Ancient  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Leviathan  
  6/7  
  Flash  
@@ -1125,10 +1125,10 @@ Pearl Lake Ancient
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_ytwla42ofw.png)
 
 Pine Walker  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Elemental  
  5/5  
- Morph ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)*(You may cast this card face down as a 2/2 creature for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
+ Morph ![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)*(You may cast this card face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
  Whenever Pine Walker or another creature you control is turned face up, untap that creature.
 
 *   If a face-down creature other than Pine Walker is turned face up and the resulting permanent isn't a creature, Pine Walker's last ability won't trigger.
@@ -1138,11 +1138,11 @@ Pine Walker
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_481syde6kc.png)
 
 Quiet Contemplation  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment  
- Whenever you cast a noncreature spell, you may pay ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif). If you do, tap target creature an opponent controls and it doesn't untap during its controller's next untap step.
+ Whenever you cast a noncreature spell, you may pay ![1 generic mana](/assets/mana/colorless1.svg). If you do, tap target creature an opponent controls and it doesn't untap during its controller's next untap step.
 
-*   You decide whether to pay ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) as the triggered ability resolves.
+*   You decide whether to pay ![1 generic mana](/assets/mana/colorless1.svg) as the triggered ability resolves.
 *   The ability can target a creature that's already tapped. It still won't untap during its controller's next untap step.
 *   The ability tracks the creature, but not its controller. If the creature changes controllers before its first controller's next untap step has come around, then it won't untap during its new controller's next untap step.
 
@@ -1151,7 +1151,7 @@ Quiet Contemplation
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_473ycoquto.png)
 
 Raiders' Spoils  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment  
  Creatures you control get +1/+0.  
  Whenever a Warrior you control deals combat damage to a player, you may pay 1 life. If you do, draw a card.
@@ -1163,7 +1163,7 @@ Raiders' Spoils
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_58k3wyhkpr.png)
 
 Rakshasa Vizier  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Cat Demon  
  4/4  
  Whenever one or more cards are put into exile from your graveyard, put that many +1/+1 counters on Rakshasa Vizier.
@@ -1176,12 +1176,12 @@ Rakshasa Vizier
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_2cx3yweg30.png)
 
 Rattleclaw Mystic  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Human Shaman  
  2/1  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), or ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) to your mana pool.  
- Morph ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)*(You may cast this card face down as a 2/2 creature for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
- When Rattleclaw Mystic is turned face up, add ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) to your mana pool.
+![Tap](/assets/mana/tap.svg): Add ![Green mana](/assets/mana/green.svg), ![Blue mana](/assets/mana/blue.svg), or ![Red mana](/assets/mana/red.svg) to your mana pool.  
+ Morph ![2 generic mana](/assets/mana/colorless2.svg)*(You may cast this card face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
+ When Rattleclaw Mystic is turned face up, add ![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg) to your mana pool.
 
 *   Although turning a face-down creature with morph face up doesn't use the stack, Rattleclaw Mystic's triggered ability does use the stack, and players can respond to that ability. Notably, you can't turn Rattleclaw Mystic face up while casting a spell or activating an ability. You'll need to turn Rattleclaw Mystic face up and have its triggered ability resolve before you can spend that mana.
 
@@ -1190,9 +1190,9 @@ Rattleclaw Mystic
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_jk2jyl4acy.png)
 
 Retribution of the Ancients  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)  
  Enchantment  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), Remove X +1/+1 counters from among creatures you control: Target creature gets -X/-X until end of turn.
+![Black mana](/assets/mana/black.svg), Remove X +1/+1 counters from among creatures you control: Target creature gets -X/-X until end of turn.
 
 *   Once you announce that you are activating the ability of Retribution of the Ancients, no player may take any actions before you pay its costs. Notably, opponents can't try to remove a creature with counters on it to stop you from paying.
 
@@ -1201,7 +1201,7 @@ Retribution of the Ancients
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_ltkq79t5um.png)
 
 Ride Down  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)  
  Instant  
  Destroy target blocking creature. Creatures that were blocked by that creature this combat gain trample until end of turn.
 
@@ -1213,7 +1213,7 @@ Ride Down
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_ifu2vlih9m.png)
 
 Rite of the Serpent  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Destroy target creature. If that creature had a +1/+1 counter on it, put a 1/1 green Snake creature token onto the battlefield.
 
@@ -1227,7 +1227,7 @@ Rite of the Serpent
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_t3ndmavtnb.png)
 
 Roar of Challenge  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  All creatures able to block target creature this turn do so.  
 *Ferocious* — That creature gains indestructible until end of turn if you control a creature with power 4 or greater.
@@ -1241,7 +1241,7 @@ Roar of Challenge
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_hx4f5hoc9e.png)
 
 Rush of Battle  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Sorcery  
  Creatures you control get +2/+1 until end of turn. Warrior creatures you control gain lifelink until end of turn. *(Damage dealt by those Warriors also causes their controller to gain that much life.)*
 
@@ -1252,7 +1252,7 @@ Rush of Battle
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_jd5w4y8jud.png)
 
 Sarkhan, the Dragonspeaker  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Planeswalker — Sarkhan  
  4  
  +1: Until end of turn, Sarkhan, the Dragonspeaker becomes a legendary 4/4 red Dragon creature with flying, indestructible, and haste. *(He doesn't lose loyalty while he's not a planeswalker.)*  
@@ -1269,7 +1269,7 @@ Sarkhan, the Dragonspeaker
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_h7iivs9ut9.png)
 
 Savage Punch  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  Target creature you control fights target creature you don't control.  
 *Ferocious* — The creature you control gets +2/+2 until end of turn before it fights if you control a creature with power 4 or greater.
@@ -1283,7 +1283,7 @@ Savage Punch
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_rpanz1wxu8.png)
 
 Secret Plans  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment  
  Face-down creatures you control get +0/+1.  
  Whenever a permanent you control is turned face up, draw a card.
@@ -1295,20 +1295,20 @@ Secret Plans
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_hr676gbrej.png)
 
 See the Unwritten  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  Reveal the top eight cards of your library. You may put a creature card from among them onto the battlefield. Put the rest into your graveyard.  
 *Ferocious* — If you control a creature with power 4 or greater, you may put two creature cards onto the battlefield instead of one.
 
 *   You determine whether the ferocious ability applies before any creature cards are put onto the battlefield. If you put two creature cards onto the battlefield this way, those creatures enter the battlefield at the same time.
 *   Because you're not casting the creature cards, you can't pay any additional or alternative costs. You can't put the cards onto the battlefield face down.
-*   If a card you put onto the battlefield this way has ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost, X is considered to be 0.
+*   If a card you put onto the battlefield this way has ![X generic mana](/assets/mana/x.svg) in its mana cost, X is considered to be 0.
 
 * * *
 
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_pq5jweigrq.png)
 
-Seeker of the Way ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+Seeker of the Way ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
  Creature — Human Warrior  
  2/2  
  Prowess *(Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)*  
@@ -1321,7 +1321,7 @@ Seeker of the Way ![](http://magic.wizards.com/sites/all/modules/custom/wiz_auto
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_64ujbqip4a.png)
 
 Sidisi, Brood Tyrant  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
  Legendary Creature — Naga Shaman  
  3/3  
  Whenever Sidisi, Brood Tyrant enters the battlefield or attacks, put the top three cards of your library into your graveyard.  
@@ -1335,12 +1335,12 @@ Sidisi, Brood Tyrant
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_c5va4k1zcv.png)
 
 Singing Bell Strike  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment — Aura  
  Enchant creature  
  When Singing Bell Strike enters the battlefield, tap enchanted creature.  
  Enchanted creature doesn't untap during its controller's untap step.  
- Enchanted creature has "![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif): Untap this creature."
+ Enchanted creature has "![6 generic mana](/assets/mana/colorless6.svg): Untap this creature."
 
 *   Singing Bell Strike can be cast targeting any creature, including one that's already tapped.
 *   The activated ability that untaps the creature is granted to the enchanted creature. Only the creature's controller can activate this ability.
@@ -1350,10 +1350,10 @@ Singing Bell Strike
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_zpfzfkxx5n.png)
 
 Smoke Teller  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Human Shaman  
  2/2  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Look at target face-down creature.
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg): Look at target face-down creature.
 
 *   Smoke Teller's ability lets you look at the creature as the ability resolves. It doesn't let you look at it later, although you should be given a reasonable amount of time to look at it. In a multiplayer game, be sure not to reveal the card to other players.
 *   You could target a creature you control with Smoke Teller's ability, but there's no benefit to doing so. Remember, you may look at face-down spells you control on the stack and face-down permanents you control at any time.
@@ -1363,7 +1363,7 @@ Smoke Teller
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_ef1zoy2u8l.png)
 
 Sorin, Solemn Visitor  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
  Planeswalker — Sorin  
  4  
  +1: Until your next turn, creatures you control get +1/+0 and gain lifelink.  
@@ -1378,7 +1378,7 @@ Sorin, Solemn Visitor
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_t41zoy2u8l.png)
 
 Sultai Charm  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Choose one —  
  • Destroy target monocolored creature.  
@@ -1392,7 +1392,7 @@ Sultai Charm
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_806hp0rpmp.png)
 
 Sultai Flayer  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Naga Shaman  
  3/4  
  Whenever a creature you control with toughness 4 or greater dies, you gain 4 life.
@@ -1404,7 +1404,7 @@ Sultai Flayer
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_47gyba80nb.png)
 
 Surrak Dragonclaw  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Legendary Creature — Human Warrior  
  6/6  
  Flash  
@@ -1419,7 +1419,7 @@ Surrak Dragonclaw
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_53inbo57vc.png)
 
 Suspension Field  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  When Suspension Field enters the battlefield, you may exile target creature with toughness 3 or greater until Suspension Field leaves the battlefield. *(That creature returns under its owner's control.)*
 
@@ -1436,7 +1436,7 @@ Suspension Field
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_46o03zvad1.png)
 
 Swift Kick  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Target creature you control gets +1/+0 until end of turn. It fights target creature you don't control.
 
@@ -1449,11 +1449,11 @@ Swift Kick
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_x7fgrkizbl.png)
 
 Temur Charm  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Choose one —  
  • Target creature you control gets +1/+1 until end of turn. It fights target creature you don't control.  
- • Counter target spell unless its controller pays ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif).  
+ • Counter target spell unless its controller pays ![3 generic mana](/assets/mana/colorless3.svg).  
  • Creatures with power 3 or less can't block this turn.
 
 *   You can't cast Temur Charm choosing the first mode unless you target both a creature you control and a creature you don't control.
@@ -1466,11 +1466,11 @@ Temur Charm
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_fn3zcfiym8.png)
 
 Thousand Winds  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Elemental  
  5/6  
  Flying  
- Morph ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)*(You may cast this card face down as a 2/2 creature for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
+ Morph ![5 generic mana](/assets/mana/colorless5.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)*(You may cast this card face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
  When Thousand Winds is turned face up, return all other tapped creatures to their owners' hands.
 
 *   It doesn't matter if Thousand Winds is tapped or untapped (or even on the battlefield) when its last ability resolves. Tapped creatures except Thousand Winds will be returned to their owners' hands.
@@ -1481,8 +1481,8 @@ Thousand Winds
 
 Tomb of the Spirit Dragon  
  Land  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to your mana pool.  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): You gain 1 life for each colorless creature you control.
+![Tap](/assets/mana/tap.svg): Add ![1 generic mana](/assets/mana/colorless1.svg) to your mana pool.  
+![2 generic mana](/assets/mana/colorless2.svg), ![Tap](/assets/mana/tap.svg): You gain 1 life for each colorless creature you control.
 
 *   Count the number of colorless creatures you control (including face-down creatures) as the last ability resolves to determine how much life you gain.
 
@@ -1491,7 +1491,7 @@ Tomb of the Spirit Dragon
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_20vzn410h2.png)
 
 Tormenting Voice  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  As an additional cost to cast Tormenting Voice, discard a card.  
  Draw two cards.
@@ -1503,7 +1503,7 @@ Tormenting Voice
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_rk8nfmul9y.png)
 
 Trap Essence  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Counter target creature spell. Put two +1/+1 counters on up to one target creature.
 
@@ -1514,7 +1514,7 @@ Trap Essence
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_h64hgecfso.png)
 
 Trumpet Blast  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Attacking creatures get +2/+0 until end of turn.
 
@@ -1525,7 +1525,7 @@ Trumpet Blast
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_z0dgrwaj7w.png)
 
 Ugin's Nexus  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
  Legendary Artifact  
  If a player would begin an extra turn, that player skips that turn instead.  
  If Ugin's Nexus would be put into a graveyard from the battlefield, instead exile it and take an extra turn after this one.
@@ -1538,7 +1538,7 @@ Ugin's Nexus
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_kd8i8g4mxy.png)
 
 Valley Dasher  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Creature — Human Berserker  
  2/2  
  Haste  
@@ -1553,13 +1553,13 @@ Valley Dasher
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_ifdrhjszpr.png)
 
 Villainous Wealth  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![X generic mana](/assets/mana/x.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  Target opponent exiles the top X cards of his or her library. You may cast any number of nonland cards with converted mana cost X or less from among them without paying their mana costs.
 
 *   You cast the cards one at a time as Villainous Wealth is resolving, choosing modes, targets, and so on. The last card you cast will be the first one to resolve. Ignore timing restrictions based on the cards' types. Other timing restrictions, such as "Cast \[this card\] only during combat," must be followed.
 *   Because you're already casting the cards using an alternative cost (by casting them without paying their mana costs), you can't pay any other alternative costs for the cards, including casting them face down using the morph ability. You can pay additional costs, such as kicker costs. If the cards have any mandatory additional costs, you must pay those.
-*   If a card has ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost, you must choose 0 as the value for X when casting it.
+*   If a card has ![X generic mana](/assets/mana/x.svg) in its mana cost, you must choose 0 as the value for X when casting it.
 *   Any cards you don't cast this way will remain in exile.
 
 * * *
@@ -1567,7 +1567,7 @@ Villainous Wealth
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_cjzmf7divp.png)
 
 War-Name Aspirant  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Creature — Human Warrior  
  2/1  
 *Raid* — War-Name Aspirant enters the battlefield with a +1/+1 counter on it if you attacked with a creature this turn.  
@@ -1580,7 +1580,7 @@ War-Name Aspirant
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_pg82ix0vu3.png)
 
 Wingmate Roc  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Creature — Bird  
  3/4  
  Flying  
@@ -1594,7 +1594,7 @@ Wingmate Roc
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_7dlwme5m91.png)
 
 Winterflame  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Choose one or both —  
  • Tap target creature.  
@@ -1609,7 +1609,7 @@ Winterflame
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_y11uj54lgh.png)
 
 Zurgo Helmsmasher  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
  Legendary Creature — Orc Warrior  
  7/2  
  Haste  

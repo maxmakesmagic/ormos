@@ -170,7 +170,7 @@ CG06
 
 KEN: Feels like I'm seeing more 2/3s than ever in the contestants submissions these days. 2/3 hold off up to three 2/2s at a time, and two 2/3s are very good at holding off a 3/3 or two. Most common creatures are in the 1/1 to 3/3 range, and Spidermount Brave has Reach to chomp on the [Wind Drake](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake)s even.
 
-MG: OK. This is a strictly worse [Ember Weaver](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Weaver) or Pincer Spider, each of which was a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) common 2/3 with reach and another positive ability, but for simplicity's sake, I can certainly see printing this creature. A 2/3 creature with reach is entirely reasonable, and ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) is what it'd cost.
+MG: OK. This is a strictly worse [Ember Weaver](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Weaver) or Pincer Spider, each of which was a ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg) common 2/3 with reach and another positive ability, but for simplicity's sake, I can certainly see printing this creature. A 2/3 creature with reach is entirely reasonable, and ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg) is what it'd cost.
 
 MR: Snake people riding giant spiders is pretty cool. A fine French vanilla.
 
@@ -303,7 +303,7 @@ CG15
  Sorcery  
  Choose target creature you control and target creature an opponent controls. Each of those creatures deals damage equal to its power to the other.
 
-KEN: Fight! How about just ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)? I think there's tons of fun in this card so let's get players to cast it more.
+KEN: Fight! How about just ![Green mana](/assets/mana/green.svg)? I think there's tons of fun in this card so let's get players to cast it more.
 
 MG: I love this card. I've actually been advocating printing it for a while (I tried pretty hard in *Conflux*), as I think this is appropriate creature removal for green—the kind that relies on green having fatties! I've always viewed the flavor as a "law of the jungle"-style fight, but it fits in perfectly here as a duel.
 

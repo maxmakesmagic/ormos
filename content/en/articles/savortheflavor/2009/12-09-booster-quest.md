@@ -264,7 +264,7 @@ The good news is, you've finally located the entrance to the ruins of Hagra Cist
 These stone ruins extend deep under the marsh, their sloping sides keeping out tons of water and earth—probably with the help of strong enchantments. Your map has become useless now, so it's up to you to find the treasure you seek. As you explore the murky passages of the underground ruin, a large figure emerges and growls a vile spell at your party. He's an ogre—but this brute is no bandit. His mad, staring eyes and arcane strength identify him as a witch vessel, one whose soul has become corrupted by the evil power locked in the ruins. You'll have to overcome his curse with whatever skills you possess, or this adventure may come to an abrupt end.
 
 *   To succeed at this challenge, roll a 4 or greater on your d6.
-*   If your booster contains a creature with combined power and toughness 8 or greater, or a card with a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) in its rules text, get a +2 on your roll.
+*   If your booster contains a creature with combined power and toughness 8 or greater, or a card with a ![Tap](/assets/mana/tap.svg) in its rules text, get a +2 on your roll.
 
 ![](https://i.ormos.uk/14/51/1451aa321372055a1dc6ee72e3b3e447e87c7bcc0c02785c75fd123bdffad497.jpg)  
 

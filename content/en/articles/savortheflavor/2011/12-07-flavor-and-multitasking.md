@@ -119,7 +119,7 @@ Flavor lets you get away with more because it lets you unify a large number of c
 Is a lot easier to hold in your mind than this:
 
 > This creature can't be blocked except by other creatures that have this same ability or by creatures that have another ability that allows them to block creatures with this ability.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): This creature gets +1/+0 until end of turn.
+> ![Red mana](/assets/mana/red.svg): This creature gets +1/+0 until end of turn.
 
 And it's not just the text length. The flavor of the words connects with the flavor of the creature type (Dragon), the flavor of the art (of a cool dragon that's breathing fire), and the flavor of the name ("[Shivan Dragon](https://web.archive.org/web/20111207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon)"), creating a cognitive unit that is much easier for your mind to hold and manipulate.
 

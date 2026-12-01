@@ -49,14 +49,14 @@ render_recovery: []
 **Tiago Chan**  
  Denying Channel  
  Land  
- T: Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to your mana pool.  
+ T: Add ![1 generic mana](/assets/mana/colorless1.svg) to your mana pool.  
  2UU, Discard Denying Channel: Counter target spell.
 
 ![](https://i.ormos.uk/ff/b9/ffb97f62111719e4ed22571bd2ef4621e462b1c796259a8b2c14703ba0a43c85.jpg)
 
 **Paulo Vitor Damo da Rosa**  
  Prolific Visionary  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Human Wizard  
  2/2  
  Play with the top card of your library revealed.  
@@ -77,7 +77,7 @@ render_recovery: []
 
 **Evan Erwin**  
  Cap’n Tickles  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://media.magic.wizards.com/image_legacy_migration/images/Symbols/Symbol_rg_mana.gif)![](https://media.magic.wizards.com/image_legacy_migration/images/Symbols/Symbol_rg_mana.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![](https://media.magic.wizards.com/image_legacy_migration/images/Symbols/Symbol_rg_mana.gif)![](https://media.magic.wizards.com/image_legacy_migration/images/Symbols/Symbol_rg_mana.gif)  
  Creature -- Human Pirate  
  2/1  
  Haste  
@@ -88,7 +88,7 @@ render_recovery: []
 
 **Rich Hoaen**  
  Inebriation  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment  
  Whenever you play a spell, return that card to your hand and put a random card from your hand onto the stack.
 
@@ -96,7 +96,7 @@ render_recovery: []
 
 **Craig Jones**  
  Psychotic Professor  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Human Wizard  
  2/1  
  Whenever an instant or sorcery spell you control deals damage to an opponent, search your library for a red instant card and reveal it. Shuffle your library, then put the revealed card on top of it.  
@@ -106,7 +106,7 @@ render_recovery: []
 
 **Frank Karsten**  
  Eye of the Beholder  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Human Wizard  
  2/1  
  Each player plays with the top card of his or her library revealed and with his or her hand revealed.  
@@ -117,35 +117,35 @@ render_recovery: []
 
 **Raphael Levy**  
  Mindsear Battlemage  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Human Wizard  
  2/1  
- When Mindsear Battlemage comes into play, you may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)and name a card. If you do, that player reveals his or her hand and discards all cards with that name, then Mindsear Battlemage deals 2 damage to that player for each card he or she discarded this way. Otherwise, that player reveals his or her hand.
+ When Mindsear Battlemage comes into play, you may pay ![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)and name a card. If you do, that player reveals his or her hand and discards all cards with that name, then Mindsear Battlemage deals 2 damage to that player for each card he or she discarded this way. Otherwise, that player reveals his or her hand.
 
 ![](https://i.ormos.uk/cd/48/cd482d62431280589154f3ba2f5a47153c8b7fc9d1680b732b152f2a1f2ab574.jpg)
 
 **Steve Menendian**  
  Twilight Tutor  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
- If ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) was spent to play Twilight Tutor, search your library for an enchantment card and reveal it. If ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) was spent, search your library for an instant card and reveal it. If ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) was spent, search your library for a sorcery card and reveal it. If ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) was spent, search your library for a creature card and reveal it. Put a card revealed this way into your hand, then shuffle your library.
+ If ![White mana](/assets/mana/white.svg) was spent to play Twilight Tutor, search your library for an enchantment card and reveal it. If ![Blue mana](/assets/mana/blue.svg) was spent, search your library for an instant card and reveal it. If ![Red mana](/assets/mana/red.svg) was spent, search your library for a sorcery card and reveal it. If ![Green mana](/assets/mana/green.svg) was spent, search your library for a creature card and reveal it. Put a card revealed this way into your hand, then shuffle your library.
 
 >![](https://i.ormos.uk/37/02/3702928f60191f1aa59584939c5c47a64dd3e5354e449b37aca0f120d64e12f8.jpg)
 
 **Gabriel Nassif**  
  Bob the Dog  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Hound Wizard  
  1/3  
  Flash  
  Flying  
- When Bob the Dog comes into play, draw a card, then discard a card. If ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) was spent to play Bob the Dog, target player discards a card. If ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) was spent to play Bob the Dog, target creature gains protection from the color of your choice until end of turn.
+ When Bob the Dog comes into play, draw a card, then discard a card. If ![Black mana](/assets/mana/black.svg) was spent to play Bob the Dog, target player discards a card. If ![White mana](/assets/mana/white.svg) was spent to play Bob the Dog, target creature gains protection from the color of your choice until end of turn.
 
 ![](https://i.ormos.uk/35/c6/35c6de09f2f43714b4a7c7ae3497067c51f1f6dcd8197b446e4b0c40c4e36c2c.jpg)
 
 **Shuhei Nakamura**  
  Kou-Bash  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature - Human Jester  
  0/0  
  As Kou-Bash comes into play, you may reveal a creature card from your hand with converted mana cost 3 or less or choose a creature card in a graveyard with a converted mana cost 3 or less.  
@@ -155,7 +155,7 @@ render_recovery: []
 
 **Antoine Ruel**  
  Reivilo  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![Green mana](/assets/mana/green.svg)  
  Creature -- Frog  
  1/1  
  When Reivilo comes into play, draw two cards for each other permanent named Reivilo. If you draw six or more cards this way, you win the game.  
@@ -165,7 +165,7 @@ render_recovery: []
 
 **Kenji Tsumura**  
  I Hate Pacts  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment  
  Players skip their upkeep steps.  
  At the beginning of your draw step, put a kogamo counter on I Hate Pacts.  
@@ -175,7 +175,7 @@ render_recovery: []
 
 **Guillaume Wafo-Tapa**  
  Tropical Faerie  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Faerie Wizard  
  1/1  
  Flash  
@@ -187,7 +187,7 @@ render_recovery: []
 
 **Jelger Wiegersma**  
  Greatest Gargadon  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Human Wizard  
  2/4  
  When Greatest Gargadon comes into play, choose instant or sorcery. Your opponents can’t play cards of the chosen type. You can’t play cards of the type that wasn’t chosen.
@@ -196,7 +196,7 @@ render_recovery: []
 
 **Shota Yasooka**  
  Avatar of Fire and Ice  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Avatar  
  4/4  
  Discard a blue card, Discard a card, Pay 1 life: Counter target spell.  

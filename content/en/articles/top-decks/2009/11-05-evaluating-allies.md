@@ -126,7 +126,7 @@ I mention this second because as a card, as an Ally, it seems such a pale compar
 
 But despite looking weaker than the Blademaster, [Oran-Rief Survivalist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oran-Rief+Survivalist) is eerily exactly what we might expect for its cost, too.
 
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), 2/2...
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg), 2/2...
 
 ![](https://i.ormos.uk/4a/62/4a6205326036583b1a18fe567a21e1c7ef0e1efc717c5ed1e1e2173c7e7afd67.jpg)  
 

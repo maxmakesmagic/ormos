@@ -93,7 +93,7 @@ When Arcanis leaves play, the enchantment no longer enchants a legal permanent, 
 
  **A:** No, you can’t. Abilities on permanents (like enchantments) can only be used while they are in play unless they say otherwise. Once Terror destroys the creature, the Mourning has no legal creature to enchant, and is put in the graveyard. You can’t activate its ability in the graveyard.
 
- **Q:** Do the effects of multiple enchantments stack? For instance if I control three **[Goblin War Drums](https://web.archive.org/web/20030201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+War+Drums)** does that mean my creatures must be blocked by six or more creatures? Or if I have two **[Goblin Warrens](https://web.archive.org/web/20030201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warrens)** and pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) and sacrifice two Goblins, would I get six Goblin creature tokens?
+ **Q:** Do the effects of multiple enchantments stack? For instance if I control three **[Goblin War Drums](https://web.archive.org/web/20030201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+War+Drums)** does that mean my creatures must be blocked by six or more creatures? Or if I have two **[Goblin Warrens](https://web.archive.org/web/20030201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warrens)** and pay ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg) and sacrifice two Goblins, would I get six Goblin creature tokens?
 
 --Daniel Bedell, Portland, OR
 

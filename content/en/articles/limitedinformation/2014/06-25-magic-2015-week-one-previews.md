@@ -122,7 +122,7 @@ Let's dive in.
 
 Possibly named after me (no), Dauntless River Marshal kicks things off with a bang. First, we must dust off ye olde [Vanilla Test](https://web.archive.org/web/20140625000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptrtr12/video15) and see how this Human Soldier stacks up.
 
-A 2/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif).
+A 2/1 for ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg).
 
 Sure, that passes. Perhaps not exciting, but it passes. Now we read the rest and see that there is a lot more going on here than first appears. On each card in this cycle, there are two abilities. One is static and the other is activated.
 
@@ -130,11 +130,11 @@ The static ability is the same on all of them, so I'll just go over that part he
 
 *Re-dusts off ye olde Vanilla Test*
 
-A 3/2 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif). What?? Now we are talking business. That's all it takes to go from ho-hum to hot stuff. We have seen 3-power creatures for two mana quite often in recent blocks, and they are almost universally good. This one is no exception.
+A 3/2 for ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg). What?? Now we are talking business. That's all it takes to go from ho-hum to hot stuff. We have seen 3-power creatures for two mana quite often in recent blocks, and they are almost universally good. This one is no exception.
 
 Assuming we are in blue, Dauntless River Marshal is already pretty strong. Now let's take a look at that activated ability:
 
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Tap target creature.
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg): Tap target creature.
 
 I don't know about you, but I find that exciting. If you are a properly aggressive white-blue deck, just activating this once or twice will likely win you most any damage race. Sure, it's not the cheapest tap ability we have ever seen, but who cares? It comes on a 3/2 for two mana!
 
@@ -146,7 +146,7 @@ Let's move on to Jorubai Murk Lurker as we continue the discussion of this cycle
 
 [Harbor Bandit](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harbor+Bandit) leaned toward the aggressive end of the spectrum. Switching the colors apparently switched its desire to beatdown a bit, too.
 
-Jorubai Murk Lurker looks to be an excellent card in a blue-black control deck. While a 1/3 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) doesn't pass the Vanilla Test at all, a 2/4 that can give any creature lifelink until end of turn for only ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) kind of makes that not matter too much.
+Jorubai Murk Lurker looks to be an excellent card in a blue-black control deck. While a 1/3 for ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg) doesn't pass the Vanilla Test at all, a 2/4 that can give any creature lifelink until end of turn for only ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg) kind of makes that not matter too much.
 
 As you'll see as we move further into this cycle, the mere two-mana activation cost is the cheapest of the bunch. It will be trivial to give two creatures lifelink on the same turn, for example. This is the kind of play that makes a damage race nearly impossible to win for your opponent. If you have this plus virtually any respectable creature on the battlefield at the same time, your opponent simply won't be able to effectively enter combat against you.
 
@@ -158,7 +158,7 @@ This card is just plain scary. From the artwork to the stats to the activated ab
 
 That's a solid beater right there.
 
-But wait, there's more. The activated ability on this card is kind of insane. ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) to "[Shock](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)" something. (By the way, we use that term because of the actual card [Shock](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock).) I realize that paying five mana for just 2 damage may not look very efficient at first glance, but don't be fooled: If you get to activate this one or two times during the course of a game, the game will end quickly and in your favor.
+But wait, there's more. The activated ability on this card is kind of insane. ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg) to "[Shock](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)" something. (By the way, we use that term because of the actual card [Shock](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock).) I realize that paying five mana for just 2 damage may not look very efficient at first glance, but don't be fooled: If you get to activate this one or two times during the course of a game, the game will end quickly and in your favor.
 
 The ability to just throw around damage (it hits creatures or players) is a powerful ability and I'm not surprised at all to see it cost five mana. Imagine paying five to outright kill a relevant creature on the board. Without using a card from your hand. Yeah.
 
@@ -170,7 +170,7 @@ Once you see "Kird" in the name and "Creature – Ape" on the type line, you sho
 
 No, you won't be getting hyper-efficient starts to your Limited games with Kird Chieftain, but I have a feeling your endgame will be considerably stronger.
 
-Kird Chieftain is a [Hill Giant](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant) (more slang: [Hill Giant](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant)s are 3/3 creatures for four mana. Specifically, ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)), but he doesn't stop there. With the addition of a Forest (much like his younger sibling), he grows to 4/4.
+Kird Chieftain is a [Hill Giant](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant) (more slang: [Hill Giant](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant)s are 3/3 creatures for four mana. Specifically, ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)), but he doesn't stop there. With the addition of a Forest (much like his younger sibling), he grows to 4/4.
 
 How big of a difference is 3/3 for four mana versus 4/4 for four mana?
 
@@ -194,7 +194,7 @@ My guess is that your opponent won't have many good blocks. This is where threat
 
 First things first, a 2/2 for one mana is solid on the Vanilla Test. It's about as good as it gets for a one-drop. That said, I want to caution against getting too excited about it. There have been quite a few 2-powered one-drops in *Magic* history, and not too many have been Limited powerhouses. They are usually playable, and in the right build they can be quite strong, but they don't command premium picks like you might expect.
 
-Sunblade Elf isn't finished with us yet, though. For ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), you can give your entire team of creatures +1/+1 until end of turn. This is a big, game-swinging ability, but it's a narrow one. You need multiple creatures on the battlefield to make this good, and you need a whole slew of tokens or similar to make it great.
+Sunblade Elf isn't finished with us yet, though. For ![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg), you can give your entire team of creatures +1/+1 until end of turn. This is a big, game-swinging ability, but it's a narrow one. You need multiple creatures on the battlefield to make this good, and you need a whole slew of tokens or similar to make it great.
 
 If we compare the ability to Kird Chieftain's ability, for example, we can see that [the setup cost](https://web.archive.org/web/20140625000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/li/291) is much higher on Sunblade Elf's ability. The Chieftain can just target itself in a pinch, creating a massive 6/6 trampler that is *attacking as early as turn five*. Sunblade Elf? It can only make itself a 3/3, and that's on turn five (at the earliest).
 

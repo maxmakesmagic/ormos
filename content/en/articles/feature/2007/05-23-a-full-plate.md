@@ -341,8 +341,8 @@ As I said, *Future Sight* offers two new Vanguard avatars. Let's take a look at 
 
 Starting hand size = 8  
  Starting life total = 23  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), Discard a card: Copy three instant cards chosen at random. You may play one of the copies without paying its mana cost.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), Discard a card: Copy three sorcery cards chosen at random. You may play one of the copies without paying its mana cost. Play this ability only any time you could play a sorcery.
+![3 generic mana](/assets/mana/colorless3.svg), Discard a card: Copy three instant cards chosen at random. You may play one of the copies without paying its mana cost.  
+![3 generic mana](/assets/mana/colorless3.svg), Discard a card: Copy three sorcery cards chosen at random. You may play one of the copies without paying its mana cost. Play this ability only any time you could play a sorcery.
 
  
 
@@ -406,7 +406,7 @@ This avatar has a design similar to the popular Momir Vig avatar. You just get s
 
 Starting hand size = 7  
  Starting life total = 27  
- The first creature spell you play each turn costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) less to play. The first noncreature spell each opponent plays each turn costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) more to play.
+ The first creature spell you play each turn costs ![1 generic mana](/assets/mana/colorless1.svg) less to play. The first noncreature spell each opponent plays each turn costs ![1 generic mana](/assets/mana/colorless1.svg) more to play.
 
  
 

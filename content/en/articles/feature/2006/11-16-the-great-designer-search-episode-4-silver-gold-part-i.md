@@ -210,17 +210,17 @@ Yes, today's challenge was one near and dear to my heart - *Un* design. Here's w
 ![](https://i.ormos.uk/9f/d2/9fd2ba18706ebf441f475c2a24561df2a95e22a9cf621dfd9db9334f22fd2802.jpg)
 
 **Demonic Tutored**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
  Creature - Human Wizard  
  0/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), 1/2: Search your library for a card, then shuffle your library and put that card on top of it.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), 1/2: Draw a card.
+![Black mana](/assets/mana/black.svg), 1/2: Search your library for a card, then shuffle your library and put that card on top of it.  
+![Blue mana](/assets/mana/blue.svg), 1/2: Draw a card.
 
 Picture: A wizard (from [Apprentice Wizard](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apprentice+Wizard)) stands over a dead demon (from [Demonic Tutor](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor)) with a stiletto in its chest. The wizard holds the spell book that the demon held in [Demonic Tutor](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor). They are in a dark library, and out a window can be seen a volcano erupting. The [Phyrexian Librarian](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Librarian) floats by in the background, oblivious to the scene.  
  Flavor Text: "I guess I graduated."
 
 **Experimental Brain Surgery**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  Remove your library from the game. Replace it with another deck you own.
 
@@ -228,7 +228,7 @@ Art: Urza is a [Deranged Hermit](https://web.archive.org/web/20061116000000/http
  Flavor text: "After Urza's operation was complete, he was a much happier planeswalker. Really."
 
 **The First Dragon**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![6 generic mana](/assets/mana/colorless6.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Legendary Creature - Eldest Dragon  
  8/8  
  At the beginning of each upkeep, reveal a dragon creature card from outside the game. The First Dragon gains all of the abilities of the revealed card.
@@ -237,7 +237,7 @@ Picture: A huge dragon is stretching, as if waking from a long nap. The dragon h
  Flavor Text: "I am so out of here." - [Norin the Wary](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Norin+the+Wary)
 
 **Line Item Veto**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Remove one sentence from the rules text of target card.
 
@@ -246,11 +246,11 @@ Picture: Drawn in the style of editorial cartoons, a president is sitting at a d
  Flavor text: "This flavor text intentionally left blank."
 
 **Spike Feeder**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
  Creature - Spike  
  0/0  
  Spike Feeder comes into play with 2 +1/+1 counters on it.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), remove a +1/+1 counter from Spike Feeder: put a +1/+1 counter on target creature.  
+![2 generic mana](/assets/mana/colorless2.svg), remove a +1/+1 counter from Spike Feeder: put a +1/+1 counter on target creature.  
  Remove a +1/+1 counter from Spike Feeder: target players loses X life and you gain X life where X is the number of Pro-tour points that player has.
 
 Picture: Use the original Spike Feeder art as a model, but replace the apple with Kai Budde and Jon Finkel hanging from the tree branch, looking rather scared. Make the Spike more menacing and larger, slightly pushing out of the card frame.  
@@ -263,7 +263,7 @@ I used this opportunity to make cards that answer interesting magic questions in
 ![](https://i.ormos.uk/1c/b6/1cb650edf3801367b5eb73e98cc84c08ede467dd8d2b1cabe1e1a0c9e686ec78.jpg)
 
 **Angel of Death** (rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
  Legendary Creature - Angel Demon  
  5/5  
  Flying  
@@ -273,7 +273,7 @@ I used this opportunity to make cards that answer interesting magic questions in
  First off, this has the most gratuitous babe art that would be possible to print. The effect of the entire card is to make something extremely pleasing that draws the eye, because of course...you're not allowed to look at it (unless it's yours)! The figure will be more beautiful angel than demon, but with dark contrasts of white/black. Art will be full-card size, with text overlay. The frame will be designed white, black, sleek and sexy, not the standard gold border. Obsidian and diamond would look nice. I think RK Post would do this one well. (See attached graphic)
 
 **Proxy** (rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  When you play Proxy for the first time, write the name of another **Magic** card on it. Proxy permanently becomes a copy of the named card. (This effect doesn't end at end of game)
 
@@ -281,16 +281,16 @@ I used this opportunity to make cards that answer interesting magic questions in
  Picture a card without the art, the name dropped down right above the type. Then put a second one, blank, on top of it. The idea is you write the chosen card info on the top half. Because it is becoming any other card (and there is little room), there is no formal art, so I'm moving the "art" to the frame. This card is a treasure, to be coveted, as it is "the perfect" card for anyone. The frame can remain mainly gold, but should be very fancy, such as shiny metal and brightly colored jewels. (See attached graphic)
 
 **Call of the Pro** (rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  Choose a random Pro Tour card you own from outside the game and put that card into play. That card is a red and green champion creature token with power and toughness equal to its PT Top 8s.  
- Flashback ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)
+ Flashback ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)
 
 /"In response, I Slay Darwin Kastle."/  
  Which pros are going to show up this time? Who knows? Several ideas for art: bunch of known players crashing through the forest, ala [Call of the Herd](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd); goblin with Julien Nuijten's head; someone holding many trophies, who is also much bigger than everyone else. Include the Pro Tour logo on the card. It'd be cool to have this packaged as a double-card, with a Jeroen Remie as a value-added buddy to get you started (a special one would appear in any pack that Call of the Pro is in). Needs better flavor text, but I like the general idea.
 
 **Goodnight Badmoon** (rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment  
  At the end of your turn, reveal the top card of your library, say "Goodnight..." and that card's name, then remove it from the game face down.  
  At the beginning of your upkeep, if your opponents can't name all cards removed from the game with Goodnight Badmoon, put those cards in your hand.
@@ -298,7 +298,7 @@ I used this opportunity to make cards that answer interesting magic questions in
 Think creepy and cute. Art is simplistic, like a children's book, with solid colors. It shows the corner of a room, shadowed, with a fireplace and a window, through which the Badmoon lurks. An evil-looking old-lady bunny sitting in a chair holds a finger to her lips. Focus is on the room rather than any of these things. The card's boxes and frames are all hazy, dreamlike, fuzzing into each other. The subtly implied "evil" is calmly waiting for you to fall asleep and forget about it.
 
 **Quantum Leap** (rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![X generic mana](/assets/mana/x.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Each player removes the top X cards of his or her library from the game. Then, starting with you, players take turns choosing any one of the removed cards and playing it without paying its mana cost. Continue this until all removed cards that can be played, have been. (You can't play spells without legal targets)
 
@@ -322,7 +322,7 @@ Quantum Leap - The rules run away screaming from this. I think it's grokkable en
 ![](https://i.ormos.uk/61/32/61320ceca9b7ef1e88939b33ec5b76b33cab011e8036f6b7d578de718ab783e2.jpg)
 
 **Division of Labor**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Enchantment  
  (permanents can't change sides while in play)  
 \- Whenever a creature you control on the left deals damage to a player, draw a card.  
@@ -333,7 +333,7 @@ Illustration of two lines of creatures- this is where a planeswalker's grunts li
  Artist name should be laid out like a fraction. (first name over last name)
 
 **Getting a Head**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  Remove from the game any portion of your library, permanents, and hand.  
  Another player joins the game as your teammate with those resources.  
@@ -343,7 +343,7 @@ Illustration of two lines of creatures- this is where a planeswalker's grunts li
 Illustration of a **Magic** player (not necessarily human) in the act of playing, with a new head (preferably a different species) being sewn on. The hand doing the graft should be coming from "outside" the card art, overlapping the card border. The card itself should also be many pieces stitched together- most should be gold, green, or black, but there will be an off-color piece, a piece of **Magic** card back, a couple pieces of skin, etc. The two black mana symbols should be stiched together. The artist should be two artist names hyphenated. (eg: Ron-Rebbeca Guay-Spencer)
 
 **Out with the Old**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Destroy all permanents with the old **Magic** card face.  
  Remove all cards with the old **Magic** card face in all graveyards from the game.  
@@ -352,7 +352,7 @@ Illustration of a **Magic** player (not necessarily human) in the act of playing
 Illustration of MaRo. (the real one or the Creature - Elemental, depending on whether using the real MaRo is deemed appropriate) He is using His Great Powers to destroy all manner of old magic icons that have surrounded him, such as Moxes, the old [Counterspell](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) art, Juzam Djinn, [Leviathan](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leviathan), the original Serra and Sengir, etc. Card face (the new card face, of course) should be slightly exagerrated and extra pristine, to subtley draw attention to it.
 
 **Double, Double, Toil and Trouble**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
  Creature - Witch Witch  
  2/2  
  You may announce sorceries, instants and abilities using rhyming poetry - You may then play a copy.  
@@ -362,7 +362,7 @@ Illustration of MaRo. (the real one or the Creature - Elemental, depending on wh
 Two matching witches with matching bubbling cauldrons. Art layout should be reminiscent of classic shapeshifter cards, where one side is almost a mirror of the other. Each cauldron contains "classic" spell ingredients (eyes, frogs, mana symbols, magic cards, etc.) and should be visibly producing the same spell. (A "fireball" or some other choice of magical effect) Artist name should contain a rhyme, of course.
 
 **Executive Decision**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![X generic mana](/assets/mana/x.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment  
  Executive Decision comes into play with X paper clips.  
  Remove a paper clip from Executive Decision: Reveal two cards in your hand with the same card type. Paper clip them together. Treat them as a single card, with combined cost, power, toughness, types, and abilities. (they remain clipped unless they enter your library)
@@ -385,7 +385,7 @@ Entire card resembles a wooden desktop. Text box is a parchment blotter pad- the
  -chris's evil twin
 
 Rare Drafter  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
  Creature - Human Rogue  
  2/2  
  Protection from non-rares  
@@ -395,15 +395,15 @@ Rare Drafter
 The card shows a young thief sitting at a table, greedily hording figurines of dragons, and other iconic rare types. They should look as shiny and valuable as possible. One of his hands grabs for his own enlarged gold expansion symbol. If it can be made to look good, all of the card's text should be in some bright golden font. Possibly, replace the normal mana symbols with gems of the appropriate color.
 
 **Spork**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
- When you cast Spork, Spork becomes a copy of target spell except that colored mana in its mana cost may be paid for with ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) instead. This effect lasts FOREVER. (This effect doesn't end upon resolution, end of turn, at the end of the game, or ever.)
+ When you cast Spork, Spork becomes a copy of target spell except that colored mana in its mana cost may be paid for with ![Blue mana](/assets/mana/blue.svg) or ![Red mana](/assets/mana/red.svg) instead. This effect lasts FOREVER. (This effect doesn't end upon resolution, end of turn, at the end of the game, or ever.)
 
 The artwork is a Ravinica insignia style watermark of a spork upside down on a white background. There should be blanks to fill in for mana cost, name, power/toughness, and type, so that the card looks like a **Magic** card when held upside down. The idea is the player should be able to record the information of the spell he copies and have it look like that card when held upside down.  
 **Flavor text:** "The 'S.P.' stands for 'Super Permanent!'" - Zalandrin, Izzet Guildmage
 
 **Counter Insurgency**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Instant  
  Until end of turn all counters on permanents you control are 1/1 creatures under your control. (They're still counters.)
 
@@ -411,17 +411,17 @@ The picture shows an army of dice, coins, and scraps of paper with arms and legs
  Flavor text: "Bah, cautious bean counters! I say just throw everything at them and see what explodes!" - Jaya Ballard, Task Mage.
 
 **Changemonger**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)  
  Creature - Elf Merchant Countershaper  
  2/3  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), : If target counter or token is a coin replace that coin with two coins of combined equal or lesser value. Those coins are counters or tokens of the same type.
+![1 generic mana](/assets/mana/colorless1.svg), : If target counter or token is a coin replace that coin with two coins of combined equal or lesser value. Those coins are counters or tokens of the same type.
 
 The picture shows an elf in a suit sitting in a bank being given a coin with +1/+1 written in large text on it on it and giving back two smaller coins that also have +1/+1 written on them. Behind him are shelves with various types of counters and tokens used throughout **Magic** history:  
  miniature statues of elephants and goblins, a plaque that says FATE on it, maybe some spores...  
 **Flavor text:** "The concept of money was foreign to the elves. They never understood why you couldn't always give more than you receive."
 
 **Boon-doggle** (Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
  Instant  
  Gain 3 life or prevent 3 damage from being dealt to a single target!  
  Add 3 black mana to your mana pool.  
@@ -445,7 +445,7 @@ Thanks for letting me be a part of this contest.
 -----
 
 **Muscle Memory**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  As an additional cost to play Muscle Memory, turn any number of cards in play you control face down.  
  For each face down card you control, target opponent guesses its name then turns it face up.  
@@ -455,39 +455,39 @@ Thanks for letting me be a part of this contest.
 Layout: Ravenous apes run amok. A gamer flees for his life. The apes are pounding (and possibly feasting) on human brains that used to belong inside gamers' skulls. A dead gamer lies near his dunce cap. An overly smart-looking professor calmly observes. The rules text box is outlined like a brain. A small pile of feces lies in the frame bottom.
 
 **Spike, Tourney Winner**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
  Legendary Creature - Human Gamer  
  5/6  
  Broken (This card is broken. It has proven itself unbalanced in tournament play and is currently banned or restricted.)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif): Search up your sleeve for a Broken card, reveal it, then put it in your hand.  
+![3 generic mana](/assets/mana/colorless3.svg): Search up your sleeve for a Broken card, reveal it, then put it in your hand.  
  "**Magic** was sooo much better with ante..."
 
 Layout: The subject has spikey hair, triangular lens sunglasses, a tiny bit of bling-bling, and headphones to his MP3 player. His shirt reads, "my rating &gt; yours". He has [Lotus Petal](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Petal), [Necropotence](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence), [Ancient Den](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Den), and [Hermit Druid](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid) amongst his pockets and hands. He has his passport visible and a laminated Pro Tour Competitor badge drapped around his neck.The card frame and llustration bleed like a Pro Player Card. There is a paperclipped news headline to the card that reads, "DCI Alert: Spike has been emergency Restricted in All Formats."
 
 **Izzet My Turn?!**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  During your draw step, if I am in your hand, you must reveal me saying, "Izzet My Turn?!"  
- When you have both ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) in your mana pool and me in your hand, you must play me.  
+ When you have both ![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg) in your mana pool and me in your hand, you must play me.  
  Draw a card for each draw step that you revealed me from your hand.  
  "What a second, who's playing with who here?"
 
 Layout: This card is anthropomorphic; it is actually trying to cast itself despite the player being in control of it. It has bloodshot eyes, sweat beads, and clenched, straining teeth. It has cartoon-like hands and feet poking in. It is pushing aside two other barely visible cards ([Electrolyze](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze) and [Fire // Ice](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+%2F%2F+Ice)) in an effort to leap out of the player's hand onto the table. The edges are 'worn' from 'seeing too much play'. Has a typical Izzet watermark, but the dragon has ?! over its head instead of a crown.
 
 **Big Blind**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  All players play one hand of No-Limit Texas Hold 'em Poker using their life points as chips, your library as the shoe, the five colors of **Magic** as suits, and each card's converted mana cost as its rank. You are the dealer and the big blind is two life. Redeal any colorless cards. The winner gains the pot in life. Afterwards, shuffle all cards that were dealt during Big Blind back into your library.
 
 Layout: This card looks like a Queen of Spades with a pseudo-mirror-fold along the diagonal. The normal frame border is missing. The upper-right half shows Braids filling in as our Queen of Black, indicated as a 'Two of Black'. Jaya, upside-down at bottom-left, is our Queen of Red as a 'Two of Red'. Braids and Jaya are in equal emphasis, shooting each other a look. The title box appears both on the top half (Braids) and upside down on the bottom half (Jaya). The rest of the card info is centered along the diagonal. I've included a rough image.
 
 **Smith N. Wesson, Vigilante**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)  
  A Creature of whom *Legends* are told  
  2/3  
  Aliases: the Dwarf, the Rogue, the Assassin  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif), : Put six bullet counters on Smith N. Wessen, Vigilante if there are no bullet counters on him.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), remove a bullet counter from Smith, : Smith deals 1 damage to target creature or player. Untap Smith.  
+![6 generic mana](/assets/mana/colorless6.svg), : Put six bullet counters on Smith N. Wessen, Vigilante if there are no bullet counters on him.  
+![1 generic mana](/assets/mana/colorless1.svg), remove a bullet counter from Smith, : Smith deals 1 damage to target creature or player. Untap Smith.  
  Whenever Smith deals damage to a creature, that creature falls to the ground in agonizing pain (turn it face down as a 2/2 creature).  
  "My bullets teach humility. My gun preaches justice."
 
@@ -518,7 +518,7 @@ Smith N. Wesson, Vigilante - (Flavor) Breaks **Magic's** flavor rules for a true
 ![](https://i.ormos.uk/b7/8e/b78e7b125ba59b82812262e0fbd79714b6a1bd753f186f2182d1fcc11a9ca071.jpg)
 
 **Abyssal Datekeeper** (Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
  Creature - Avatar  
  4/4  
  Flying  
@@ -529,7 +529,7 @@ Smith N. Wesson, Vigilante - (Flavor) Breaks **Magic's** flavor rules for a true
 Abyssal Datekeeper's theme is the calendar, so I'd like [Abyssal Gatekeeper](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abyssal+Gatekeeper)'s art and layout to resemble a day calendar as much as possible. The picture itself should be a parody of the old [Abyssal Gatekeeper](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abyssal+Gatekeeper) but he should be attached to a giant Phyrexianesque calendar. He should be using one of his many arms to read a day planner. His power and toughness box should be changed to look like a day calendar entry. The flavor text should be written in like a note on a calendar page.
 
 **Izzet Roulette** (Online Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![X generic mana](/assets/mana/x.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Remove from the game a copy of a random instant or sorcery with converted mana cost X. At any time this game you may play that spell as though it was in your hand without paying its mana cost.  
  Buyback - Discard a basic land.  
@@ -538,7 +538,7 @@ Abyssal Datekeeper's theme is the calendar, so I'd like [Abyssal Gatekeeper](htt
 I'd like this card to look like an ode to Niv-Mizzet himself much in the same style as the Izzet signet. Card frame should be sculpted for Niv's beauty. The art would have Niv Blindfolded casting a deadly spell on a poor Izzet goblin (Tik). In the background of the art I'd like to see a charred picture of Momir Vig's avatar, since it was obviously Niv's inspiration.
 
 **Unopposable Force** (Offline Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
  Creature - Elemental  
  5/5  
  Unopposable Force may not be equipped.  
@@ -548,7 +548,7 @@ I'd like this card to look like an ode to Niv-Mizzet himself much in the same st
 Unopposable Force's picture should focus on a large elemental with fingers that do not have thumbs. The force should be trying to hold things but keep dropping them to the ground and right out of the card art, where they would be falling through the text box and an assortment of equipments would be littered on the bottom boarder including swords, [Bonesplitter](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter)s, Jittes, etc.
 
 **Graw, the Epistemophobe** (Online Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
  Legendary Creature - Cyclops  
  25/25  
  Graw, the Epistemophobe gets -1/-1 for each card in your library.  
@@ -557,7 +557,7 @@ Unopposable Force's picture should focus on a large elemental with fingers that 
 I'd like to see Graw coming out of his art box with a look of terror on his face looking at a wise looking wizard in the bottom corner of his art. The wizard himself should look fairly harmless and terribly dwarfed in comparison to the Cyclops but should be trying to instruct Graw with a blackboard. The comparisons between the two should be fairly reminiscent of an elephant and a mouse.
 
 **Token Victory**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)  
  Sorcery  
  Put a white and green enchantment token named "Token Victory" into play with  
  "At the beginning of your upkeep, if you control ten token permanents and no non-token permanents, you win the game."  
@@ -573,7 +573,7 @@ The major problem I had with *Unhinged* was that it was exclusively offline. I d
 ![](https://i.ormos.uk/a0/37/a03717ebea4049ebddbeddbabba3335c2a190a95c3793cd0b51b431c3b7123d2.jpg)
 
 **Yank into the Void** (Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
  Instant  
  Remove target player from the game until end of turn. (While removed from the game, players may not lose life, be the target of spells or abilities, or be enchanted. They may not attack, block, play any spells or abilities, take any actions, or make any decisions).  
  "Have you been avoiding me?"
@@ -583,15 +583,15 @@ Card description:
 
 **Mind Trick** (Rare)  
  Enchantment  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): Target opponent searches your library and chooses a card, then you may guess its converted mana cost. If you are right, put the card into your hand, otherwise remove it from the game. Then shuffle your library.  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
+![1 generic mana](/assets/mana/colorless1.svg): Target opponent searches your library and chooses a card, then you may guess its converted mana cost. If you are right, put the card into your hand, otherwise remove it from the game. Then shuffle your library.  
  "Pick a card, any card"
 
 Card description:  
  The art shows two wizards. One has the confident air of someone who has just guessed right. The other is holding a card at arms length. He is cringing because the top half of the card is in the process of transforming into a full blown tidal kraken, in mid pounce. Scattered over the rest of the card, we see small cards, some face down, some face up; the detritus of incorrect guesses.
 
 **Turn of the seasons** (Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
  Enchantment  
  CARDNAME comes into play with any orientation.  
  At the beginning of your upkeep, rotate CARDNAME one quarter turn clockwise to the next season.  
@@ -605,7 +605,7 @@ Card description:
  The top 30% of this card contains the title bar, type bar, and main text box, leaving a large square area below. Centered in this square is the card art, surrounded by four small text boxes containing the season specific rules. When a box is on top, its text is right side up. Seasons flow in their natural order. The art shows a fisheye view of a neutral outdoor scene with a continuum of seasons wrapping around, matching the seasonal rules boxes. In the art and on the card, we see woodland animals being born, frolicking, and then dying.
 
 **Psych** (Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  You may play CARDNAME only if no opponents have played a spell since your last turn.  
  Look at target player's hand. You may play a non-land card in it without paying its mana cost.
@@ -614,7 +614,7 @@ Card description:
  The back of this card has the words "Go ahead, I double dare you." superimposed on a normal card back. On the front, the art shows a red mage with hands aflame as though he had started a spell, but decided to hold back. Before him, he sees an illusory blue/black mage threatening a counterspell. In reality, she is behind him siphoning a spell out of his head. The card looks as though a sticker is being peeled off revealing this card. Through the translucent back of the "sticker", we see that it is a counterspell called "Double Dare".
 
 Mark Rosewater (Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Legendary Creature - Human Designer  
  2/2  
 : Until end of turn, remove any keyword or phrase from the text of target permanent or spell.  
@@ -632,7 +632,7 @@ I'm aiming for a range of out of the box designs. "Yank into the [Void](https://
 ![](https://i.ormos.uk/66/d5/66d5583324f2f1c62a7989204c4106f7494eace6b858c0f09e5f9e24aed76063.jpg)
 
 **Is it Show and Tell?** (rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  Choose a card in your hand and place it on the table face down. Your opponent gets ten yes/no questions about the face down card, which you must answer truthfully. At the end of the questions if your opponent guesses the face down card correctly, put it in your graveyard. Otherwise you may play that card without paying its mana cost.  
 *In the next Limited Information: why you shouldn't play guessing games against people with Telepathy.*
@@ -640,7 +640,7 @@ I'm aiming for a range of out of the box designs. "Yank into the [Void](https://
 Concept: Focus on an [Orgg](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orgg), sitting at a table counting on his (four) hands, looking befuddled and lost in contemplation. Encircling his head are floating symbols: Scimitar expansion, "?", "X"-mana, "?", "Black mana", a gumdrop. In the lower left corner of the text box is a picture of [Ragamuffyn](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ragamuffyn) thinking (in a thought bubble) ?I'll never tell...?
 
 **Respectify** (rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![White mana](/assets/mana/white.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  Each player draws cards equal to the number of mulligans they've taken during the match. If instead during the match a player has audibly complained about luck, bad beats, ridiculous topdecks, or any other misfortunes that has happened to *every single player that's ever played the game*, then this card does nothing for them. Actually that player has to sacrifice a land, the whiner.  
 *Hear that? That's the sound of a classy tournament player. And crickets.*
@@ -648,7 +648,7 @@ Concept: Focus on an [Orgg](https://web.archive.org/web/20061116000000/https://g
 Concept: A player sitting on side of the table, looking purple in the face and ranting. He hasn't noticed his young opponent has replaced himself with a straw doll, and is off in the corner playing videogames. The young opponent has a little blood trickling down his ear.
 
 **Revenging Power Stakes** (rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Engage target opponent in a contest of wits as you each search your libraries for a land, creature, or artifact and remove it from the game face down. The contest is decided by land beating artifact, artifact beating creature, and creature beating land.  
  Each player reveals their card at the same time. The winner of the contest draws three cards (*no one wins a tie)*.  
@@ -657,7 +657,7 @@ Concept: A player sitting on side of the table, looking purple in the face and r
 Concept: A gigantic coliseum/arena. In the middle are two minotaurs sitting at a table, each holding a fist or a hoof aloft. The arena is filled to the brim with screaming fans and monsters. In the bottom of the text box, [Rock Lobster](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rock+Lobster), [Paper Tiger](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paper+Tiger), and [Scissors Lizard](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scissors+Lizard) are lighting a menorah.
 
 **The Great Designer Besmirch** (rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
  Creature- Judge Jury Executioner  
  2/2  
  Very Scary Fear (*This creature can only be blocked by two or more black and/or artifact creatures.)*  
@@ -667,7 +667,7 @@ Concept: A gigantic coliseum/arena. In the middle are two minotaurs sitting at a
 Concept: A smiling imp in a powdered wig holding a large set of scales. On one side, 3-4 obvious R&D members. On the other side is a teeming mass of **Magic** players overflowing their side of the scales. The R&D side is much heavier.
 
 **The Sky is Falling Again** (rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
  Instant  
  When you play The Sky is Falling Again, if it's the year 2055, everyone wins.  
  Otherwise, choose two: Counter target silver spell, or destroy target silver creature or sliver creature , or target player takes damage equal to the number of people watching your game, or put a 3/3 Pink Elephant into play, or all creatures target opponent controls can't do anything this turn (*anything includes everything)*.  
@@ -686,23 +686,23 @@ This was a fun challenge, perhaps too fun. I had lots of ideas for humor, my fav
 **Save Point** (rare)
 
 Paper version:  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment  
  When Save Point comes into play, record each player's life total.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), sacrifice Save Point: Return each player's life total to its recorded value. If a player no longer in the game gains a positive life total this way, that player may rejoin the game with a new hand of 7 cards.
+![3 generic mana](/assets/mana/colorless3.svg), sacrifice Save Point: Return each player's life total to its recorded value. If a player no longer in the game gains a positive life total this way, that player may rejoin the game with a new hand of 7 cards.
 
 Online version:  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment  
  As Save Point comes into play, save the game state. *(This includes everything about the game. Players can't see information saved this way.)*  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif): Return the game to its saved state, except this card is removed from the game.
+![3 generic mana](/assets/mana/colorless3.svg): Return the game to its saved state, except this card is removed from the game.
 
 The art: A cursor selecting Reload Game from a computer game menu screen. The other options are New Game, Save Game, and Richard Proposes to Lily. There is a Shandalar screenshot in the background.
 
 **Jackie, Paper Fugitive** (paper rare, not sold online)
 
 Paper version:  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![Red mana](/assets/mana/red.svg)  
  Legendary Creature-Human Rogue  
  5/1  
  When Jackie, Paper Fugitive comes into play, it deals 5 damage to target opponent.  
@@ -719,14 +719,14 @@ The online version can't be owned or put into decks. At the beginning of each pl
 **Bug** (rare)
 
 Paper version:  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
  Creature-Insect  
  6/1  
  Whenever a player plays a spell or ability targeting Bug, that player must swat Bug within 5 seconds or it's countered. You may slide Bug around on the table to try to prevent this.  
 *I said make it into a FEATURE not a creature!-Richard Garfield*
 
 Online version  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Enchantment-Aura  
  Flash, Enchant spell *(Play this in response to the spell.)*  
  As Bug comes into play, choose a random instant or sorcery card in online **Magic**. Enchanted spell is now a copy of that card. *(If it is now a targeted spell with no legal targets chosen, it's countered on resolution.)*  
@@ -749,22 +749,22 @@ The paper version should look like a card does online: simply rendered, not the 
 **OH MY GOD!** (rare)
 
 Paper version:  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
  Instant  
- Gain 3 life. Draw 3 cards. Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) to your mana pool. OH MY GOD! deals 3 damage to target creature or player. Target creature gets +3/+3 until end of turn.  
+ Gain 3 life. Draw 3 cards. Add ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) to your mana pool. OH MY GOD! deals 3 damage to target creature or player. Target creature gets +3/+3 until end of turn.  
  At any time in a game with silver-bordered cards, you may reveal the top card of your library. If it's OH MY GOD!, you may play it this turn without paying its mana cost. Otherwise, you lose the game. *(Don't look at it. Just slam it.)*
 
 Online version:  
  \* \*  
  Instant  
  As OH MY GOD! is put into anywhere from your library, choose 2 different colors at random. OH MY GOD!'s mana cost becomes one of each of those colors.  
- If white was chosen, gain 3 life. Blue, draw 3 cards. Black, add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) to your mana pool. Red, OH MY GOD! deals 3 damage to target creature or player. Green, target creature gets +3/+3 until end of turn.
+ If white was chosen, gain 3 life. Blue, draw 3 cards. Black, add ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) to your mana pool. Red, OH MY GOD! deals 3 damage to target creature or player. Green, target creature gets +3/+3 until end of turn.
 
 The art: The head from [Ancestral Recall](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall), set against the background from Alpha [Healing Salve](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Healing+Salve)'s art, being hit by the Alpha [Lightning Bolt](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and growing like the guy in 7th Edition [Giant Growth](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth), with the cold fire of Alpha [Dark Ritual](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) swirling around it.
 
 The online version during a game should look like this, or the equivalent, when drawn:  
  OH MY GOD! (rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Gain 3 life. Draw 3 cards.  
  With no other text.
@@ -772,13 +772,13 @@ The online version during a game should look like this, or the equivalent, when 
 **Protection Racket** (rare)
 
 Paper version:  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment  
  At the beginning of your upkeep, each opponent chooses "Pay" or "Don't Pay." Gain 5 life for each opponent who chose "Pay." Double all life loss this turn by players who chose "Don't Pay."  
 *Nice lands you've got here. Be a shame if flaming rocks were to fall on them.*
 
 Online version:  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment  
  At the beginning of your upkeep, target opponent loses 1 life and you gain 1 life.  
  During games of Pong, your paddle is indestructible.  

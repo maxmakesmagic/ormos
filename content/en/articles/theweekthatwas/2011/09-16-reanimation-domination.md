@@ -100,7 +100,7 @@ I am very excited to get a chance to play with this card. Its mana cost is secon
 
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw160_3Cards1.jpg)  
 
-It is unlikely that your opponent will have been able to muster much offense to attack your Liliana and you should be able to untap for a turn three with some if not all of her loyalty intact. You activate her again and happily discard your Unburial Rites, cast it immediately for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), and bring back the monster you discarded last turn. You still have Liliana to hurl diabolic edicts at your opponent or—just a turn later—rend their permanents in half.
+It is unlikely that your opponent will have been able to muster much offense to attack your Liliana and you should be able to untap for a turn three with some if not all of her loyalty intact. You activate her again and happily discard your Unburial Rites, cast it immediately for ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg), and bring back the monster you discarded last turn. You still have Liliana to hurl diabolic edicts at your opponent or—just a turn later—rend their permanents in half.
 
 ![](https://i.ormos.uk/01/cf/01cf6ed7dd56d140786b7def59b3d08d53a942f923a5cefbaf3443f60d68b833.jpg)  
 

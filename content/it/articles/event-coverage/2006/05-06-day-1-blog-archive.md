@@ -386,16 +386,16 @@ render_recovery:
 
 間違いなく志村も世界レベルの強豪なのだが、さすがにここは「胸を借りる」とでも表現するほかなさそうである。
 
-**志村**：![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)タッチ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
-**Finkel**：![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)
+**志村**：![Blue mana](/assets/mana/blue.svg)![Green mana](/assets/mana/green.svg)タッチ![Red mana](/assets/mana/red.svg)  
+**Finkel**：![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![White mana](/assets/mana/white.svg)
 
 ### Game 1
 
-先手をとった志村が《検分するスプライト/[Surveilling Sprite](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surveilling+Sprite)》に《妨害の公使/[Minister of Impediments](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minister+of+Impediments)》を続ける立ち上がりを見せると、後手Finkelも《アゾリウスの一番翼/[Azorius First-Wing](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+First-Wing)》から《オルゾフの印鑑/[Orzhov Signet](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Signet)》経由の《急使の鷹/[Courier Hawk](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courier+Hawk)》と応じる。一方が1/1フライヤー＆1/1タッパー、もう一方も1/2フライヤー＆2/2フライヤーという応酬である。実は志村はメインカラーである![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)が出ないのだが、それを感じさせない展開だ。
+先手をとった志村が《検分するスプライト/[Surveilling Sprite](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surveilling+Sprite)》に《妨害の公使/[Minister of Impediments](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minister+of+Impediments)》を続ける立ち上がりを見せると、後手Finkelも《アゾリウスの一番翼/[Azorius First-Wing](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+First-Wing)》から《オルゾフの印鑑/[Orzhov Signet](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Signet)》経由の《急使の鷹/[Courier Hawk](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courier+Hawk)》と応じる。一方が1/1フライヤー＆1/1タッパー、もう一方も1/2フライヤー＆2/2フライヤーという応酬である。実は志村はメインカラーである![Green mana](/assets/mana/green.svg)が出ないのだが、それを感じさせない展開だ。
 
 志村はFinkelの2/2飛行《アゾリウスの一番翼》をタッパーの《公使》で封じこめながら《ゴルガリの腐敗農場/[Golgari Rot Farm](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Rot+Farm)》をセットしてマナを伸ばし、Finkelは地上に2/1先制攻撃の《夜番の巡回兵/[Nightguard Patrol](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightguard+Patrol)》を配備。1/2飛行の《急使の鷹》によってFinkelが小さくビートを刻む展開となった。
 
-《ゴルガリの腐敗農場》がアンタップしたことによって待望の![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)をとうとう手に入れた志村は、ディセンションのシミック＝ギルドの注目のカードである3/3飛行《突撃ゼッペリド/[Assault Zeppelid](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Zeppelid)》を召喚。さらに、続くターンにも「ラヴニカ最強コモンクリーチャー」との呼び声もある《ヴィダルケンの放逐者/[Vedalken Dismisser](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Dismisser)》を呼び出して敵陣の《鷹》をライブラリーの最上段へと追放し、反転攻勢の構えを作った。《セッペリド》でアタック3点。
+《ゴルガリの腐敗農場》がアンタップしたことによって待望の![Green mana](/assets/mana/green.svg)をとうとう手に入れた志村は、ディセンションのシミック＝ギルドの注目のカードである3/3飛行《突撃ゼッペリド/[Assault Zeppelid](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Zeppelid)》を召喚。さらに、続くターンにも「ラヴニカ最強コモンクリーチャー」との呼び声もある《ヴィダルケンの放逐者/[Vedalken Dismisser](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Dismisser)》を呼び出して敵陣の《鷹》をライブラリーの最上段へと追放し、反転攻勢の構えを作った。《セッペリド》でアタック3点。
 
 《ヴィダルケンの放逐者》によってドローを淀まされてしまったFinkelは、地上の《巡回兵》をタップされながら1/2飛行《急使の鷹》を再召喚するだけというアクションにならざるをえない。
 
@@ -409,7 +409,7 @@ render_recovery:
 
 ……しかし、ここで魅せるのがスタープレイヤーだ。
 
-キャントリップ呪文を使い捨てにでもするかのような何気ない仕草で、ジョニー・マジックは![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)をひねりだし、一体の白いクリーチャーを召喚した。
+キャントリップ呪文を使い捨てにでもするかのような何気ない仕草で、ジョニー・マジックは![6 generic mana](/assets/mana/colorless6.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)をひねりだし、一体の白いクリーチャーを召喚した。
 
 ![Blazing Archon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blazing+Archon)
 
@@ -421,7 +421,7 @@ Jon Finkel健在なり。スタープレイヤーかくあるべし。
 
 …しかし、ここで逆転に次ぐ逆転が実現した。
 
-志村 一郎は8マナを使用しての《思考訓練/[Train of Thought](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Train+of+Thought)》によってカードを4枚ドロー。そこで得た《撤廃/[Repeal](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal)》によって《魅力的な執政官》をバウンス（![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless9.gif)!?）することに成功し、見事にかつての最強王者に土をつけた。
+志村 一郎は8マナを使用しての《思考訓練/[Train of Thought](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Train+of+Thought)》によってカードを4枚ドロー。そこで得た《撤廃/[Repeal](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal)》によって《魅力的な執政官》をバウンス（![Blue mana](/assets/mana/blue.svg)![9 generic mana](/assets/mana/colorless9.svg)!?）することに成功し、見事にかつての最強王者に土をつけた。
 
 **志村 1-0 Finkel**
 
@@ -439,7 +439,7 @@ Jon Finkel健在なり。スタープレイヤーかくあるべし。
 
 もっとも、この《ドレイク》は続くFinkelの攻撃宣言によって2/3《工作員》との相討ちということになった。Finkelは戦闘後に《工作員》と《グリフィン》を《死の円舞曲/[Macabre Waltz](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Macabre+Waltz)》によって回収し、手札からは《不和の化身/[Avatar of Discord](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+Discord)》を捨てた。捨てられたカードをじっくりと確認して、志村はまばたきする。
 
-それにしても、志村は再利用されていく《仮面の工作員》と《侵略グリフィン》に対する根本的解決策となるカード――タッチ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)した《大竜巻/[Savage Twister](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister)》だとか、せめてタッパーの《妨害の公使》だとか――を引けない。せいぜい、3/3の《シミックのぼろ布蟲/[Simic Ragworm](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Ragworm)》を地上に展開できたのみである。
+それにしても、志村は再利用されていく《仮面の工作員》と《侵略グリフィン》に対する根本的解決策となるカード――タッチ![Red mana](/assets/mana/red.svg)した《大竜巻/[Savage Twister](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister)》だとか、せめてタッパーの《妨害の公使》だとか――を引けない。せいぜい、3/3の《シミックのぼろ布蟲/[Simic Ragworm](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Ragworm)》を地上に展開できたのみである。
 
 先ほどの試合、土壇場での《魅力的な執政官/[Blazing Archon](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Archon)》で魅せたFinkelは、ここぞと5マナ4/3飛行クリーチャーの《空の軽騎兵/[Sky Hussar](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Hussar)》を展開。
 
@@ -652,8 +652,8 @@ Jon Finkel健在なり。スタープレイヤーかくあるべし。
 
 そんな大礒のラウンドごとの対戦メモを見てみると、試合展開によるライフトータルの推移だけでなく、プレイにおける彼の所感や雑感、マッチのキーとなったカードなどがあれこれメモされている。彼の精巧で緻密なプレイスキルは、こうした日々の研鑽によって磨かれているということだろう。是非とも見習ってみたい習慣だ。
 
-**大礒**：![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
-**Bernardo**：![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)
+**大礒**：![Blue mana](/assets/mana/blue.svg)![White mana](/assets/mana/white.svg)![Red mana](/assets/mana/red.svg)  
+**Bernardo**：![Blue mana](/assets/mana/blue.svg)![White mana](/assets/mana/white.svg)![Red mana](/assets/mana/red.svg)
 
 ### Game 1
 
@@ -675,7 +675,7 @@ Bernardoの《玉突き衝突/[Carom](https://web.archive.org/web/20060506000000
 
 鮮やかな《玉突き衝突》を決めた後、エンドステップにBernardoは2枚目の《撤廃》を《幽霊の管理人》へとプレイし、バウンス効果とともにさらなる1枚をキャントップ。とかく優良キャントリップ呪文の連発で印象的なのがBernardoのデッキである。
 
-続く7ターン目。ここでBernardoがプレイした《ヴィダルケンの策謀者/[Vedalken Plotter](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Plotter)》がゲームに大きな影響を与えた。一般的には相手のキーとなるバウンスラウンドを奪い取ることによって相手のマナベースを攻撃しつつアドバンテージを取るという使い方をするクリーチャーだが……今回の《策謀者》は大礒の《平地/[Plains](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains)》を奪うという役目を果たした。これによって大礒は![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)マナソースを失ってしまい、これが随分と長い間回復できなかったのだ。
+続く7ターン目。ここでBernardoがプレイした《ヴィダルケンの策謀者/[Vedalken Plotter](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Plotter)》がゲームに大きな影響を与えた。一般的には相手のキーとなるバウンスラウンドを奪い取ることによって相手のマナベースを攻撃しつつアドバンテージを取るという使い方をするクリーチャーだが……今回の《策謀者》は大礒の《平地/[Plains](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains)》を奪うという役目を果たした。これによって大礒は![White mana](/assets/mana/white.svg)マナソースを失ってしまい、これが随分と長い間回復できなかったのだ。
 
 大礒は苦しみながら3/3《鉱岩流液獣/[Petrahydrox](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petrahydrox)》を展開して《蛮族の裂け目切り》への相討ちを企図するが、ここでもBernardoのコンバットトリック、《飛び火/[Leap of Flame](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leap+of+Flame)》がそれを阻む。
 
@@ -685,13 +685,13 @@ Bernardoの《玉突き衝突/[Carom](https://web.archive.org/web/20060506000000
 
 ともあれ、さっそく戦闘後に次なる3/3、《ギルド渡りの急使/[Transguild Courier](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transguild+Courier)》をプレイするBernardoであった。
 
-さて、苦しい大礒も《テラリオン/[Terrarion](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terrarion)》から![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)をなんとか捻出して《爆撃グリフィン/[Divebomber Griffin](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divebomber+Griffin)》の召喚につなぐが、返すターンにBernardoは3/3《急使》と1/1《策謀者》での攻撃を通してから《スカルガンの火の鳥/[Skarrgan Firebird](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skarrgan+Firebird)》召喚！　「狂喜」を満たして舞い降りた不死鳥のサイズは6/6飛行。堂々のフィニッシャーサイズだ。
+さて、苦しい大礒も《テラリオン/[Terrarion](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terrarion)》から![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)をなんとか捻出して《爆撃グリフィン/[Divebomber Griffin](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divebomber+Griffin)》の召喚につなぐが、返すターンにBernardoは3/3《急使》と1/1《策謀者》での攻撃を通してから《スカルガンの火の鳥/[Skarrgan Firebird](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skarrgan+Firebird)》召喚！　「狂喜」を満たして舞い降りた不死鳥のサイズは6/6飛行。堂々のフィニッシャーサイズだ。
 
 返すターンに大礒は3/3《オーガの門壊し/[Ogre Gatecrasher](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Gatecrasher)》を配備し、次なるBernardoの攻撃に対して防備をはかる。6/6《スカルガンの火の鳥》を3/2《爆撃グリフィン》でのブロックからの「爆撃」能力起動で、3/3同士を素直に相討ちで仕留めて一安心。矢の雨のように降り続けたBernardoのコンバットトリックも、さすがに種切れということだろうか。
 
-ちなみに、《スカルガンの火の鳥》を回収できるようになるには、まだまだ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)がひとつ足りない状態なのだが、潤沢な![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)を背景にBernardoは《オルドルーンの猛士/[Ordruun Commando](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordruun+Commando)》をプレイ。
+ちなみに、《スカルガンの火の鳥》を回収できるようになるには、まだまだ![Red mana](/assets/mana/red.svg)がひとつ足りない状態なのだが、潤沢な![White mana](/assets/mana/white.svg)を背景にBernardoは《オルドルーンの猛士/[Ordruun Commando](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordruun+Commando)》をプレイ。
 
-ここで大礒は2/1《野良剣歯猫/[Sabertooth Alley Cat](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sabertooth+Alley+Cat)》と1/2飛行《ウトヴァラの頭剥ぎ/[Utvara Scalper](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utvara+Scalper)》という2体を召喚して対抗するも、Bernardoの4/1《オルドルーンの猛士》のアタックは通さざるをえない。この戦闘後にBernardoは《謎の幻霊/[Enigma Eidolon](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enigma+Eidolon)》を呼び出してターンを渡し、大礒は回避能力もちのクリーチャーたち（猫は![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)を払って能力起動）で攻撃を宣言。4点食らって3点返すというダメージレースだ。
+ここで大礒は2/1《野良剣歯猫/[Sabertooth Alley Cat](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sabertooth+Alley+Cat)》と1/2飛行《ウトヴァラの頭剥ぎ/[Utvara Scalper](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utvara+Scalper)》という2体を召喚して対抗するも、Bernardoの4/1《オルドルーンの猛士》のアタックは通さざるをえない。この戦闘後にBernardoは《謎の幻霊/[Enigma Eidolon](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enigma+Eidolon)》を呼び出してターンを渡し、大礒は回避能力もちのクリーチャーたち（猫は![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)を払って能力起動）で攻撃を宣言。4点食らって3点返すというダメージレースだ。
 
 大礒は殴り返した後に《ボロスのギルド魔道士/[Boros Guildmage](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Guildmage)》を召喚し、さらに《幽霊の管理人》の追加を画策。しかし、ここでのタップアウトを狙ったBernardoの《驚愕ルーン/[Runeboggle](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeboggle)》が突き刺さり、大礒の《管理人》はカウンターされてしまう。またしてもBernardoは1枚のカードをキャントリップ。
 

@@ -119,7 +119,7 @@ This week will be dedicated to the loftiest of creature types, the angel. And I'
 
 **Me:** Could you describe the original card?
 
-**Serra:** It was simply called Angel. The cost was the same. \[![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)\] For the illustration, Richard had cut out a picture of the superhero Angel from the *Uncanny X-men* comic. Even in its earliest incarnation it flew and had the “doesn't tap to attack” ability.
+**Serra:** It was simply called Angel. The cost was the same. \[![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)\] For the illustration, Richard had cut out a picture of the superhero Angel from the *Uncanny X-men* comic. Even in its earliest incarnation it flew and had the “doesn't tap to attack” ability.
 
 **Me:** A lot of newer players might not realize how unique an angel was back then.
 
@@ -185,7 +185,7 @@ This week will be dedicated to the loftiest of creature types, the angel. And I'
 
 <table><tbody><tr><td><br><i>&quot;Que Serra, Serra&quot; art by Douglas Shuler<br>(Card art was never used)</i></td></tr></tbody></table>
 
-**Me:** It was called Que Serra, Serra. It was ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) for a 4/4 flying creature that didn't tap to attack. The only difference was the following text: “During your turn, describe to your opponents how Que Serra, Serra is broken and unbalances the game. If you don't, sacrifice Que Serra, Serra at end of turn.” It was my attempt to bring you back to the game. You want to see the art? The idea behind the card was that the art would fill up the entire frame and the text would be superimposed on top of it. We even had Doug Shuler who did the original [Serra Angel](https://web.archive.org/web/20040621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) art illustrate the card. So, here for the first time is the art from Que Serra, Serra (right).
+**Me:** It was called Que Serra, Serra. It was ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) for a 4/4 flying creature that didn't tap to attack. The only difference was the following text: “During your turn, describe to your opponents how Que Serra, Serra is broken and unbalances the game. If you don't, sacrifice Que Serra, Serra at end of turn.” It was my attempt to bring you back to the game. You want to see the art? The idea behind the card was that the art would fill up the entire frame and the text would be superimposed on top of it. We even had Doug Shuler who did the original [Serra Angel](https://web.archive.org/web/20040621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) art illustrate the card. So, here for the first time is the art from Que Serra, Serra (right).
 
 **Serra:** I like it.
 
@@ -255,7 +255,7 @@ This week will be dedicated to the loftiest of creature types, the angel. And I'
 
 **Me:** Did I tell you I saw the [Hurloon Minotaur](https://web.archive.org/web/20040621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurloon+Minotaur) panhandling the other day?
 
-**Serra:** I never understood how he got such good PR. ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) for 2/3!
+**Serra:** I never understood how he got such good PR. ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) for 2/3!
 
 **Me:** That's all we have for today.
 

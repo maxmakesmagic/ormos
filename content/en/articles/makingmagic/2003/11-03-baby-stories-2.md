@@ -106,7 +106,7 @@ My plan for today's column was to show you some of the cards that appeared in th
 Today's column is pretty free-form. I'm simply leafing through the playtest file in order (meaning white, blue, black, red, green, artifacts) and stopping whenever I come to a card that seemed interesting.
 
 **Armor Master**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
 Creature – Soldier  
 2/1  
 CARDNAME gets +2/+2 if equipped with armor.
@@ -116,15 +116,15 @@ CARDNAME gets +2/+2 if equipped with armor.
 As white was the color of armor, we thought it would be cool to have a creature that was improved when it wore armor. Note that it wasn't until development that the boosted by equipment theme was cemented in white.
 
 **Porcelain Knight**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 Creature- Knight  
 3/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): Prevent 1 damage to CARDNAME.
+![2 generic mana](/assets/mana/colorless2.svg) or ![White mana](/assets/mana/white.svg): Prevent 1 damage to CARDNAME.
 
 We began fooling around with alternative activation costs from the very beginning of the design because we felt they worked so well on artifacts. This is an example where we tried to see if the same mechanic would work on a colored card. By mid-design, we figured out that the two costs had to be further apart than one mana to be interesting, so we decided to just put them on artifacts.
 
 **Zealous Warrior**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
 Creature — Warrior  
 1/4  
 If you control two or more artifacts, CARDNAME gets +2/+0.
@@ -132,7 +132,7 @@ If you control two or more artifacts, CARDNAME gets +2/+0.
 During the early part of design, we experimented a lot with different ways to make artifacts matter to other cards in the set. This theme would later work its way to black on the Nim creatures.
 
 **Send 'em Farming**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
 Instant  
 Affinity – Artifacts (*For each artifact you have in play, CARDNAME costs 1 less.*)  
 Remove target attacking creature from the game.
@@ -140,33 +140,33 @@ Remove target attacking creature from the game.
 Early on we also experimented with affinity for artifacts in blue's allies, white and black, as well as in blue and artifact. As the developers started playtesting during design, they convinced the design team that the affinity mechanic, for power reasons, needed to be kept to a minimum number of cards. In addition, we liked the idea of the mechanic focusing on a single color. Thus, we took it out of white and black.
 
 **Bulwark**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)  
 Enchantment  
 All your creatures get +0/+1. All your artifact creatures get an additional +0/+1.
 
 Here's another lost card that demonstrates the design team trying to come up with different ways to make "artifact matters" cards in the various colors.
 
 **Gromling**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)  
 Creature – Illusion  
 1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Tap or untap target artifact.
+![Blue mana](/assets/mana/blue.svg), ![Tap](/assets/mana/tap.svg): Tap or untap target artifact.
 
 Yes, [Auriok Transfixer](https://web.archive.org/web/20031103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Transfixer) started as a blue card. The design team found that blue had more design space for artifact friendly cards, so we moved this ability off to white. We took off the "or untap" to fit the card into white's section of the color pie.
 
 ![Fixed: Gromling and Whirlwinders](https://i.ormos.uk/87/41/8741e826ba595ae87b28dd54a12e3fdcab4d3a8ecab55fd2fd6af0ae1285e9ba.jpg)
 
 **Whirlwinders**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)  
 Creature – Vedalken  
 3/2  
 Flying  
-Affinity – Artifacts (*For each artifact you have in play, CARDNAME costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) less.*)
+Affinity – Artifacts (*For each artifact you have in play, CARDNAME costs ![1 generic mana](/assets/mana/colorless1.svg) less.*)
 
 For the entire time [Somber Hoverguard](https://web.archive.org/web/20031103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard) was in design, it cost one less.
 
 **Bouncing Beebles**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
 Creature – Beeble  
 2/2  
 CARDNAME is unblockable if defending player controls an artifact.
@@ -174,32 +174,32 @@ CARDNAME is unblockable if defending player controls an artifact.
 I just wanted the world to know that for at least the first playtest, this card was still a beeble. It's also interesting to note that we seriously considered giving this card artifactwalk. By we I mean the designers as the actual rules and templating people shot me dirty looks for merely suggesting it.
 
 **The More You Know**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
 Sorcery  
-Affinity – Artifacts (*For each artifact you have in play, CARDNAME costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) less.*)  
+Affinity – Artifacts (*For each artifact you have in play, CARDNAME costs ![1 generic mana](/assets/mana/colorless1.svg) less.*)  
 Draw two cards.
 
 For all of design, Thoughtcast also cost one less mana. You can begin to see why we separate R&D into designers and developers.
 
 **Smarty Pants**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![X generic mana](/assets/mana/x.svg)![Blue mana](/assets/mana/blue.svg)  
 Instant  
-Counter target spell unless its controller pays an additional ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif).  
-Affinity – Artifacts (*For each artifact rune you have in play, CARDNAME costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) less.*)
+Counter target spell unless its controller pays an additional ![X generic mana](/assets/mana/x.svg).  
+Affinity – Artifacts (*For each artifact rune you have in play, CARDNAME costs ![1 generic mana](/assets/mana/colorless1.svg) less.*)
 
-I thought this card was clever. With four artifacts in play, I can sink for five for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). Having ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in an affinity for artifacts spell proved to be a tad confusing.
+I thought this card was clever. With four artifacts in play, I can sink for five for ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg). Having ![X generic mana](/assets/mana/x.svg) in an affinity for artifacts spell proved to be a tad confusing.
 
 ![Reconstruction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reconstruction)
 
 **Reconstruction**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)  
 Sorcery  
 Bring one artifact from your graveyard to your hand.
 
 Here's a repeat from the first playtest that didn't make it into the final set.
 
 **Weapon Master**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
 Creature – Soldier  
 2/1  
 CARDNAME gets +2/+2 if equipped with a weapon.
@@ -207,29 +207,29 @@ CARDNAME gets +2/+2 if equipped with a weapon.
 Here's the mirror of the Armor Master. Oddly, the black version was much, much better.
 
 **Life Syphon**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Black mana](/assets/mana/black.svg)  
 Sorcery  
-Affinity – Artifacts (*For each artifact you have in play, CARDNAME costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) less.*)  
+Affinity – Artifacts (*For each artifact you have in play, CARDNAME costs ![1 generic mana](/assets/mana/colorless1.svg) less.*)  
 CARDNAME deals 3 damage to target creature or player. You gain 3 life.
 
 I showed you a white card with affinity for artifacts, so it seems only fair to show you a black one.
 
 **Mass Fear**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
 Sorcery  
 All your creatures gain "can't be blocked except by artifact creatures and black creatures" until end of turn.
 
 For some reason the design team thought it was particularly funny to have more fear than normal in this set. Here's a bland fear card that was luckily put out to pasture early in design.
 
 **Go Fish**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
 Sorcery  
 Name a non-land card. Target player reveals his or her hand and discards all copies of the named card.
 
 I've put variants of this card in designs for the last several years. It was in the first *Mirrodin* playtest because I didn't realize [Cabal Therapy](https://web.archive.org/web/20031103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) had actually made it into *Judgment*. (The card had been cut in development numerous times.) And yes, this is a much suckier version.
 
 **Gung-ho Orc**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
 Creature- Orc  
 4/1  
 Sacrifice an artifact: CARDNAME gains haste and first strike until end of turn.
@@ -237,7 +237,7 @@ Sacrifice an artifact: CARDNAME gains haste and first strike until end of turn.
 This card would later morph into [Krark-Clan Grunt](https://web.archive.org/web/20031103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Grunt). The red "sacrifice artifacts for effects" ability was one of the themes in the set from the beginning.
 
 **Explosive Goblin**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
 Creature- Goblin  
 2/2  
 When CARDNAME is put into the graveyard from play, destroy target artifact.
@@ -245,7 +245,7 @@ When CARDNAME is put into the graveyard from play, destroy target artifact.
 You think *Mirrodin* has a lot of artifact hate? You should have seen the first playtest. Here's one of many artifact kills built into the early set.
 
 **Fixed Pixies**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
 Creature – Elf  
 2/1  
 Protection from artifacts
@@ -253,7 +253,7 @@ Protection from artifacts
 The early playtest names tend to tell it like it is. [Tel-Jilad Chosen](https://web.archive.org/web/20031103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen) is just a cleaned up [Argothian Pixies](https://web.archive.org/web/20031103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Argothian+Pixies).
 
 **Spuzzy Bugger**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
 Creature- Bear  
 2/2  
 If CARDNAME deals damage to an opponent, you may destroy target artifact that player controls.
@@ -263,23 +263,23 @@ If CARDNAME deals damage to an opponent, you may destroy target artifact that pl
 ![Spike Drone](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spike+Drone)
 
 **Spike Drone**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![Green mana](/assets/mana/green.svg)  
 Creature – Spike  
 0/0  
 Spike Drone comes into play with one +1/+1 counter on it.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), Remove a +1/+1 counter from Spike Drone: Put a +1/+1 counter on target creature.
+![2 generic mana](/assets/mana/colorless2.svg), Remove a +1/+1 counter from Spike Drone: Put a +1/+1 counter on target creature.
 
 With all the +1/+1 counters running around *Mirrodin*, we toyed around early in design with bringing back the spikes. The set ended up being too busy to support them, but I promise someday the spikes will return.
 
 **Crumble**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![Green mana](/assets/mana/green.svg)  
 Instant  
 Destroy target artifact; artifact creatures may not regenerate. Artifact's controller gains life points equal to target artifact's casting cost.
 
 Here's a card that matches two ongoing themes: the massive amount of artifact kill and the repeats that showed up early but never made it into the set.
 
 **Squire Gnome**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
 Artifact Creature – Gnome  
 1/1  
 CARDNAME gets +2/+2 as long as its equipped.
@@ -287,7 +287,7 @@ CARDNAME gets +2/+2 as long as its equipped.
 In the first design, this was the only creature that was enhanced by being equipped by any type of equipment. The card worked out so well (and trust me, this version was a beating in limited) that we later chose to expand the theme and move it to white.
 
 **Clay Soldier**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)  
 Artifact Creature - Soldier  
 2/2  
 Whenever CARDNAME becomes blocked, regenerate it.
@@ -295,15 +295,15 @@ Whenever CARDNAME becomes blocked, regenerate it.
 This card went through seven or eight changes. It's ironic that the card ([Duskworker](https://web.archive.org/web/20031103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskworker)) ended up right back where we started. (Okay with one added activated ability.)
 
 **Artifact Lover**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless7.gif)  
+![7 generic mana](/assets/mana/colorless7.svg)  
 Artifact Creature  
 4/4  
-Affinity – Artifacts (*For each artifact you have in play, CARDNAME costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) less.*)
+Affinity – Artifacts (*For each artifact you have in play, CARDNAME costs ![1 generic mana](/assets/mana/colorless1.svg) less.*)
 
 Myr Enforcer was one of a few cards that was printed in the set as it appeared in the first playtest.
 
 **Boots of Speed**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
 Artifact Equipment- Armor  
 Equipped creature has haste and does not tap when attacking.  
 Whenever the creature CARDNAME equips is put into the graveyard from play, return CARDNAME to its owner's hand.
@@ -311,111 +311,111 @@ Whenever the creature CARDNAME equips is put into the graveyard from play, retur
 This is the earliest version of [Lightning Greaves](https://web.archive.org/web/20031103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves). Note that at this time, artifact equipment worked exactly like creature enchantments.
 
 **Urza's Fuse**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
 Artifact – Item  
 Sacrifice CARDNAME: Regenerate target permanent. Draw a card.
 
 Go [Welding Jar](/en/articles/makingmagic/2003/10-20-dear-diary)!
 
 **Cubic Zirconium**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
 Artifact  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Each player may untap a land.
+![Tap](/assets/mana/tap.svg): Each player may untap a land.
 
 I forget why this card got killed but I assume it was for one of two reasons: 1) It was super weak and ultra lame or 2) It was broken.
 
 **Marble Golem**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
 Artifact Creature - Golem  
 3/4  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): CARDNAME does not tap to attack this turn.
+![White mana](/assets/mana/white.svg): CARDNAME does not tap to attack this turn.
 
 Design was close. So very close.
 
 **White Scepter**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
 Artifact - Item  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target player gains 2 life.
+![3 generic mana](/assets/mana/colorless3.svg), ![Tap](/assets/mana/tap.svg) or ![White mana](/assets/mana/white.svg), ![Tap](/assets/mana/tap.svg): Target player gains 2 life.
 
 In early playtest, the Shards (then the Scepters) were common. The white one sucked so we changed it from life gain to [Pearl Shard](https://web.archive.org/web/20031103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pearl%2BShard).
 
 **Blessed Armor**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
 Artifact Equipment – Armor  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): Equipped creature gets +0/+1 until end of turn.  
+![2 generic mana](/assets/mana/colorless2.svg) or ![White mana](/assets/mana/white.svg): Equipped creature gets +0/+1 until end of turn.  
 Whenever CARDNAME is put into the graveyard from play, return CARDNAME to its owner's hand.
 
 To try and make equipment cooler than creature enchantments, we originally tried to build abilities into each sub-type that helped work around the normal vulnerabilities of localized permanents. Armor always returned to your hand when the creature died. It was this flavor of reusable equipment that later led us down the path that ended up with the current equipment.
 
 **Scroll of Healing**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
 Artifact – Runes  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif), Sacrifice CARDNAME or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), Sacrifice CARDNAME: Prevent all damage to target creature or player from any one source.
+![4 generic mana](/assets/mana/colorless4.svg), Sacrifice CARDNAME or ![White mana](/assets/mana/white.svg), Sacrifice CARDNAME: Prevent all damage to target creature or player from any one source.
 
 Scrolls were going to function similarly to *Nemesis*' seals although with an alternative activation cost.
 
 **Metallic Bird**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
 Artifact Creature – Bird  
 1/2  
 Flying  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), Sacrifice CARDNAME: Counter target spell unless its controller pays an additional ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif).
+![Blue mana](/assets/mana/blue.svg), Sacrifice CARDNAME: Counter target spell unless its controller pays an additional ![2 generic mana](/assets/mana/colorless2.svg).
 
 The Replica cycle was in *Mirrodin* since the first playtest. Somehow turning into a wizard from a bird got the creature an extra toughness. Hmm, perhaps proof of Wizards' greater conspiracy to keep birds down? (Just take a look at [Kangee, Aerie Keeper](https://web.archive.org/web/20031103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kangee%2C+Aerie+Keeper) if you want more proof.)
 
 ![Crystal Shard](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crystal+Shard)
 
 **Blue Scepter**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
 Artifact - Item  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target player draws a card and discards a card.
+![3 generic mana](/assets/mana/colorless3.svg), ![Tap](/assets/mana/tap.svg) or ![Blue mana](/assets/mana/blue.svg), ![Tap](/assets/mana/tap.svg): Target player draws a card and discards a card.
 
 The original blue shard also did something different. Once again, the [Crystal Shard](https://web.archive.org/web/20031103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crystal%2BShard) made the card stronger.
 
 **Orb of Frost**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
 Artifact Equipment - Item  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), Tap equipped creature: Tap or untap target creature.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Untap equipped creature.
+![1 generic mana](/assets/mana/colorless1.svg), Tap equipped creature: Tap or untap target creature.  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg): Untap equipped creature.
 
 I really liked this card. It shouldn't have been common, but I thought it was real cool. The card was killed when we decided to bring back [Icy Manipulator](https://web.archive.org/web/20031103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator).
 
 **Robo-Minion**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
 Artifact Creature – Minion  
 1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target creature gets –2/-0 until end of turn.
+![3 generic mana](/assets/mana/colorless3.svg), ![Tap](/assets/mana/tap.svg) or ![Black mana](/assets/mana/black.svg), ![Tap](/assets/mana/tap.svg): Target creature gets –2/-0 until end of turn.
 
 Besides having a golem cycle with colored activations and a shard cycle with alternative activation costs, the original playtest file had a cycle of creatures with an alternative activation cost (all with a tap).
 
 **Black Scepter**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
 Artifact - Item  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Look at target player's hand and choose a non-land card. No copy of the chosen card may be played this turn.
+![3 generic mana](/assets/mana/colorless3.svg), ![Tap](/assets/mana/tap.svg) or ![Black mana](/assets/mana/black.svg), ![Tap](/assets/mana/tap.svg): Look at target player's hand and choose a non-land card. No copy of the chosen card may be played this turn.
 
 We struggled with the black shard for a long time. This version was ultra-lame. We thought up the raise dead variant early on, but it simply didn't feel common. Development later solved this problem when the shards got moved to uncommon.
 
 **Gauntlet of Pain**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
 Artifact Equipment - Armor  
 Equipped creature gets +1/-1.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Equipped creature gets an additional +1/-1 until end of turn.
+![Black mana](/assets/mana/black.svg): Equipped creature gets an additional +1/-1 until end of turn.
 
 Here's a piece of equipment from back in the day when you could put equipment on the opponent's creatures. I'm not sure the flavor of this card. You leave the shiny gauntlet lying on the battlefield and some dumb goblin feels compelled to put it on?
 
 **Red Scepter**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
 Artifact - Item  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): CARDNAME deals 1 damage to target creature or player.
+![4 generic mana](/assets/mana/colorless4.svg), ![Tap](/assets/mana/tap.svg) or ![Red mana](/assets/mana/red.svg), ![Tap](/assets/mana/tap.svg): CARDNAME deals 1 damage to target creature or player.
 
 ![Green Scepter](https://i.ormos.uk/60/d1/60d184ff74ff8b3531152a1afe3df4d5428ffe41a85d18647c4fc5861c92b97e.jpg)
 
-The earliest version of the red shard cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif) to activate as I was trying to not strictly obsolete [Rod of Ruin](https://web.archive.org/web/20031103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rod+of+Ruin). It's also interesting to note that this is the only shard whose ability stayed the same through design and development.
+The earliest version of the red shard cost ![4 generic mana](/assets/mana/colorless4.svg) to activate as I was trying to not strictly obsolete [Rod of Ruin](https://web.archive.org/web/20031103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rod+of+Ruin). It's also interesting to note that this is the only shard whose ability stayed the same through design and development.
 
 **Green Scepter**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
 Artifact - Item  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target creature gets +2/+2 until end of turn.
+![3 generic mana](/assets/mana/colorless3.svg), ![Tap](/assets/mana/tap.svg) or ![Green mana](/assets/mana/green.svg), ![Tap](/assets/mana/tap.svg): Target creature gets +2/+2 until end of turn.
 
 I felt it was important for all the green mages out there to know that early on the green shard was a force to be reckoned with. All the designers were playing this in their decks regardless of if they were playing green. The card was later changed as the development team needed to swap around certain abilities.
 

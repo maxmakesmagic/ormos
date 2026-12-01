@@ -193,7 +193,7 @@ Yeah, yeah, green's Soldier is a multi-color card. Ain't I a sneak? I just didn'
 
 **23) What Soldier has two abilities that are identical except the +'s in the first ability are -'s in the second?** 
 
-[Flailing Soldier](https://web.archive.org/web/20030526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flailing+Soldier) (*Mercadian Masques*). "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): Flailing Soldier gets +1/+1 until end of turn. Any player may play this ability. ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): Flailing Soldier gets -1/-1 until end of turn. Any player may play this ability."
+[Flailing Soldier](https://web.archive.org/web/20030526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flailing+Soldier) (*Mercadian Masques*). "![1 generic mana](/assets/mana/colorless1.svg): Flailing Soldier gets +1/+1 until end of turn. Any player may play this ability. ![1 generic mana](/assets/mana/colorless1.svg): Flailing Soldier gets -1/-1 until end of turn. Any player may play this ability."
 
 **24) What Soldier is a 1/1 when alone but a 2/1 when two of them are in play? (Hint: it's not a Sliver.)**
 

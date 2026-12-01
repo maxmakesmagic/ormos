@@ -135,7 +135,7 @@ There is one card in *Onslaught* just begging for a morph deck: [Ixidor, Reality
 
 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ixidor%252C%2BReality%2BSculptor)
 
-The great luxury of a deck with Ixidor is that you really only need access to blue mana and Ixidor for all of your morphing fun. If your creatures stay face-down, they are still legitimate threats at 3/3 and if needed you can flip any of them over for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). What Ixidor decks need to worry about, then, is how to reliably find Ixidor, how to get him into play quickly, and then how to protect him once he’s there. Without Ixidor, an army of [Gray Ogre](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Ogre)s is pretty underpowered.
+The great luxury of a deck with Ixidor is that you really only need access to blue mana and Ixidor for all of your morphing fun. If your creatures stay face-down, they are still legitimate threats at 3/3 and if needed you can flip any of them over for ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg). What Ixidor decks need to worry about, then, is how to reliably find Ixidor, how to get him into play quickly, and then how to protect him once he’s there. Without Ixidor, an army of [Gray Ogre](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Ogre)s is pretty underpowered.
 
 ### DOING THE SLIDE
 

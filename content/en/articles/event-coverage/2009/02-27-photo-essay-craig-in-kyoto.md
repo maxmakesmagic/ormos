@@ -57,7 +57,7 @@ render_recovery:
 
 日曜日に開催された決勝トーナメントで懸けられた優勝賞金は40,000ドル！　大画面スクリーンで展開されるのは冴えわたる妙技に劇的なトップデッキ。
 
-特に大歓声が起こったのは準々決勝のナシフ（Gabriel Nassif／フランス）のスーパートップデッキ。「これしかない・・・！」という思いからか、![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)と色マナを倒すジェスチャーをした上でナシフはライブラリーの最上段を公開。
+特に大歓声が起こったのは準々決勝のナシフ（Gabriel Nassif／フランス）のスーパートップデッキ。「これしかない・・・！」という思いからか、![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)と色マナを倒すジェスチャーをした上でナシフはライブラリーの最上段を公開。
 
 そして、それは・・・
 

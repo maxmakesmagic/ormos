@@ -61,7 +61,7 @@ archive_source:
   sha256: 069adccb76d5cf9efb822285ee21c9445b1333752829c176ab2bf414160d5cdf
 render_recovery: []
 ---
-[Dawn of the Dead](https://web.archive.org/web/20020122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+of+the+Dead) was originally the name of card in *Odyssey*: a black enchantment that read, "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), remove two cards in your graveyard from the game: put a 2/2 black zombie creature token into play." But at the last minute, R&D decided that the card needed to be green, so they switched it into what we all know now as [Bearscape](https://web.archive.org/web/20020122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bearscape).
+[Dawn of the Dead](https://web.archive.org/web/20020122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+of+the+Dead) was originally the name of card in *Odyssey*: a black enchantment that read, "![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg), remove two cards in your graveyard from the game: put a 2/2 black zombie creature token into play." But at the last minute, R&D decided that the card needed to be green, so they switched it into what we all know now as [Bearscape](https://web.archive.org/web/20020122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bearscape).
 
 However, everyone liked the name "Dawn of the Dead," and art had already been commissioned, so they purposefully made a *Torment* card that could use them.
 

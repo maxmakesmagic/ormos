@@ -138,7 +138,7 @@ It looks like our deck will be pretty evenly spread across the three colors. You
 
 ![Seaside Citadel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seaside+Citadel)
 
-Now I'll quickly jot down the number of mana symbols of each color that my deck is playing. For cards like [Snakeform](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snakeform) or [Shorecrasher Mimic](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shorecrasher+Mimic) I'll count ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green-blue.gif) as 0.5 blue and 0.5 green. I don't want to count these as a full mana for either blue or green because it will skew our final mana base.
+Now I'll quickly jot down the number of mana symbols of each color that my deck is playing. For cards like [Snakeform](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snakeform) or [Shorecrasher Mimic](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shorecrasher+Mimic) I'll count ![Green or blue mana](/assets/mana/green-blue.svg) as 0.5 blue and 0.5 green. I don't want to count these as a full mana for either blue or green because it will skew our final mana base.
 
 Green mana symbols: 24  
  White mana symbols: 18  

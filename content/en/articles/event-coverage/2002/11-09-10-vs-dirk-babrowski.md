@@ -103,7 +103,7 @@ render_recovery:
 
 　そして･･･石田はここで2枚目の《大メダル》をプレイせずに3ターン目を終了。つまり、スペルを引き当てたかブラフであるかの2択である。そして、これは実際にトップデッキしてきた《対抗呪文/[Counterspell](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)》でBabrowskiの必殺パターンを退けることとなった。
 
-《納墓/[Entomb](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb)》をノータイムでカウンターし、続く第4ターンになってから![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)をたてて2枚目の《大メダル》をプレイする石田。どうやら、タップアウトしていた先ほどの段階で《納墓》を通し、《陰謀団式療法》でバックアップしてリアニメイトスペルという戦略をとったほうが結果としては正しかったようだ。
+《納墓/[Entomb](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb)》をノータイムでカウンターし、続く第4ターンになってから![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)をたてて2枚目の《大メダル》をプレイする石田。どうやら、タップアウトしていた先ほどの段階で《納墓》を通し、《陰謀団式療法》でバックアップしてリアニメイトスペルという戦略をとったほうが結果としては正しかったようだ。
 
 　つまり、石田の《対抗呪文/[Counterspell](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)》トップデッキこそが勝敗のターニングポイントとなったのである。
 

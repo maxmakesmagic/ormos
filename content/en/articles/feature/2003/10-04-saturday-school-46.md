@@ -98,7 +98,7 @@ Can't find the answer to your question? Maybe he's already answered it! Try the 
 
 ![Culling Scales](https://i.ormos.uk/8e/06/8e06106d71d57217ce0ebc8b505790f630e25347d10690c8204a976960faed21.jpg)
 
-**Q:** If I have [Culling Scales](https://web.archive.org/web/20031004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+Scales) and there is only one permanent with converted mana cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), and it can't be the target of spells or abilities, and other permanents costs more - what will happen? -- Dimitiy Remerov, Novosibirsk, Russia
+**Q:** If I have [Culling Scales](https://web.archive.org/web/20031004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+Scales) and there is only one permanent with converted mana cost ![1 generic mana](/assets/mana/colorless1.svg), and it can't be the target of spells or abilities, and other permanents costs more - what will happen? -- Dimitiy Remerov, Novosibirsk, Russia
 
 **A:** [Culling Scales](https://web.archive.org/web/20031004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+Scales) can only target the permanent with the lowest converted mana cost (you choose which if there is a tie). If it's not possible to target a permanent with the lowest mana cost, the ability has no legal targets, so it gets removed from the stack and won't do anything.
 

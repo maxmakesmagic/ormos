@@ -103,7 +103,7 @@ render_recovery: []
 
 ![Forest](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
 
-**[Forest](https://web.archive.org/web/20090202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)** – *Shards of Alara* basic land. Through *Fifth Edition*, basic lands had the rules text (for example) "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to your mana pool." The "single giant ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)" first appeared in *Portal*, but it didn't make it onto "regular" **Magic** cards until *Sixth Edition*.
+**[Forest](https://web.archive.org/web/20090202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)** – *Shards of Alara* basic land. Through *Fifth Edition*, basic lands had the rules text (for example) "![Tap](/assets/mana/tap.svg): Add ![Green mana](/assets/mana/green.svg) to your mana pool." The "single giant ![Green mana](/assets/mana/green.svg)" first appeared in *Portal*, but it didn't make it onto "regular" **Magic** cards until *Sixth Edition*.
 
 ![Mountain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
 

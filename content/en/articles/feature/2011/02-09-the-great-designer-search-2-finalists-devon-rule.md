@@ -125,7 +125,7 @@ Ageless Patriarch (Foil Rare)
  Flying, trample  
  Whenever CARDNAME deals combat damage to a player, you gain that many gold counters. *(Gold counters can be spent as colorless mana or life payments.)*
 
-KEN: RAWR! A very nice design indeed, but this design would make a far cooler ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) Dragon. We made Hoarding Dragon to play into the "dragons guard treasure" trope. I suppose Vampires have their decadence, but it's the dragons that sit on piles of gold.
+KEN: RAWR! A very nice design indeed, but this design would make a far cooler ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) Dragon. We made Hoarding Dragon to play into the "dragons guard treasure" trope. I suppose Vampires have their decadence, but it's the dragons that sit on piles of gold.
 
 Of course, all that is completely made up, but if you walk around in a purple Santa costume, everyone will tell you you're doing it wrong.
 
@@ -162,7 +162,7 @@ Smuggler (Common)
  2/2  
  Whenever CARDNAME deals combat damage to a player, gain two gold counters. *(Gold counters can be spent as colorless mana or life payments.)*
 
-KEN: Nice. You've addressed judge critique of the weird 1/3 for 2 gold stats. He makes more aesthetic sense as a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) 2/2 now.
+KEN: Nice. You've addressed judge critique of the weird 1/3 for 2 gold stats. He makes more aesthetic sense as a ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg) 2/2 now.
 
 GTH: This is simple enough to make me excited to earn gold. The flavor here is very tight, which I appreciate. This gives me dreams of tapping to deal 2 damage and add two mana to my pool, which is attractive in any deck.
 
@@ -205,13 +205,13 @@ Garden Guard (Common)
  2/2  
  Hireling *(This creature enters the battlefield with a +1/+1 counter for each gold counter spent to cast it.)*
 
-KEN: The single colorless bugs me, making it only 2/2 or 3/3 for a parasitic mechanic. I understand simple is simple, but I'd prefer a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) 2/2 or two-drop 1/1 artifact creature.
+KEN: The single colorless bugs me, making it only 2/2 or 3/3 for a parasitic mechanic. I understand simple is simple, but I'd prefer a ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg) 2/2 or two-drop 1/1 artifact creature.
 
 GTH: It was nice to have a simple two-mode hireling that made decisions easy. The three-mode ones are much more complex in play than I had thought.
 
 TML: Another awesome and serviceable hireling guy. I enjoyed these dudes.
 
-MR: I'm not sure you had to create Lower-City Courier and Garden Guard. I think you could have made common cards for each that didn't step so much on each other. Also, even though 3/3 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) is good, I discovered how much when I drew this card later in the game, I found the ability to only use one gold frustrating. I think I would have preferred if this card were a little more expensive and a little bigger.
+MR: I'm not sure you had to create Lower-City Courier and Garden Guard. I think you could have made common cards for each that didn't step so much on each other. Also, even though 3/3 for ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg) is good, I discovered how much when I drew this card later in the game, I found the ability to only use one gold frustrating. I think I would have preferred if this card were a little more expensive and a little bigger.
 
 Lustersilk Weaver (Common)  
  2GG  
@@ -254,7 +254,7 @@ Vault Shade (Common)
 
 KEN: Seen this guy before. Still a weirdo, but an ok spout for spending excess gold.
 
-GTH: In gold world you've let the shade not have to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), and so you need to make its bonus weaker. This is okay, but another trick could be to roll multiple activations into one (e.g., ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): +2/+2). On his own he seems to have many options available to him, and gold counters in the environment only complicate things. I would consider moving this to uncommon.
+GTH: In gold world you've let the shade not have to pay ![Black mana](/assets/mana/black.svg), and so you need to make its bonus weaker. This is okay, but another trick could be to roll multiple activations into one (e.g., ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg): +2/+2). On his own he seems to have many options available to him, and gold counters in the environment only complicate things. I would consider moving this to uncommon.
 
 TML: The worst part of gold counters, in my opinion, is the fact that they can also replace life payments. Paying life is something that reads sadly, and most people will get a bad first impression from that. They'll later learn that their gold counters help, but that bad first impression will never go away. I would consider just making gold counters a mana store.
 
@@ -273,7 +273,7 @@ KEN: I feel obligated to point out that hireling whiffs completely on the Mercen
 
 GTH: Twice was this cast then taken back because the caster thought it said "less than or equal". I would take that as a cue to follow expectations and change it. The flavor of beating up someone smaller than you is good, but I think it can be modified if the card plays better. I do like the triple-dip here if using gold counters. It is very clear what you want to do with this card.
 
-TML: Okay, so this is your uncommon Nekrataal. I was sad that this was ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), as several times I wanted to spend more gold counters than I was allowed to. I might consider making the card ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) to get the card to the people who can use it best in draft and make it cooler for those people when it works out.
+TML: Okay, so this is your uncommon Nekrataal. I was sad that this was ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg), as several times I wanted to spend more gold counters than I was allowed to. I might consider making the card ![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg) to get the card to the people who can use it best in draft and make it cooler for those people when it works out.
 
 Also note that the flavor works really well on this card compared to the spider.
 
@@ -285,7 +285,7 @@ Goldbreather (Uncommon)
  6/2  
  Pay one gold counter: Regenerate CARDNAME.
 
-KEN: The parasiticism never ceases! I'd surely put this ability on a hireling. There was a good opportunity here for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) 6/2 common I would have given points for.
+KEN: The parasiticism never ceases! I'd surely put this ability on a hireling. There was a good opportunity here for ![5 generic mana](/assets/mana/colorless5.svg)![Black mana](/assets/mana/black.svg) 6/2 common I would have given points for.
 
 GTH: Is this a gold elemental? That's an odd concept. Hireling is already directly parasitic on gold counters, so I'm not sure adding even more is the best approach. I feel the Houseguard's Sledge does this better by allowing you an alternate way to pay.
 
@@ -299,11 +299,11 @@ Loyal Baloth (Uncommon)
  4/4  
  Vigilance
 
-KEN: Another designer feels this is a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) common. Potentially, both of you are correct for your respective sets.
+KEN: Another designer feels this is a ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) common. Potentially, both of you are correct for your respective sets.
 
 GTH: I like how many of the larger generic creatures have only C in their cost, to maximize gold counter usage. This one in particular gives nice dreams. I think he could be common.
 
-TML: Funny that two of you guys made 4/4 green vigilance guys. This thing is a house. I may steal it for sets I work on, as it did the right kind of things for a high quality green common. I would make this ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) though, so that other colors couldn't steal it from the deserving green mages.
+TML: Funny that two of you guys made 4/4 green vigilance guys. This thing is a house. I may steal it for sets I work on, as it did the right kind of things for a high quality green common. I would make this ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) though, so that other colors couldn't steal it from the deserving green mages.
 
 MR: This is one of those designs that you look at and go "Obviously we've already made this card" and then you check [Gatherer](https://web.archive.org/web/20110209000000/http://gatherer.wizards.com/Pages/Default.aspx) and go "Wow, we haven't." Good catch and good design.
 
@@ -315,7 +315,7 @@ Soul of the Orchard (Uncommon)
 
 KEN: This looks like a card from *Rise of the Eldrazi*. Look at that toughness! Randomly has haste! Green haste is a strong tool for Constructed green cards (Vengevine), so spending it here might not be ideal.
 
-GTH: This is a great target for gold counters, and he seems like a fun creature on his own. I automatically read it as 8/5 for the first few reads because I'm so used to seeing that pattern alongside haste and/or trample. I didn't get to cast him as a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) 10/13, but I wanted to keep playing until I did so.
+GTH: This is a great target for gold counters, and he seems like a fun creature on his own. I automatically read it as 8/5 for the first few reads because I'm so used to seeing that pattern alongside haste and/or trample. I didn't get to cast him as a ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) 10/13, but I wanted to keep playing until I did so.
 
 TML: These numbers are deeply bizarre. I think that's okay, but man is it weird.
 
@@ -344,13 +344,13 @@ Blood Contract (Common)
 
 KEN: Ouch. This one hurts. Luckily, there's gold to the rescue! This is more like what I like to see in the set.
 
-GTH: This is a strange Vendetta variant. It gives far more options, making the play a bit complicated during combat situations. It also looks odd next to Doom Blade. I have a feeling the life payment is there just to make sense of the other aspect of gold counters. I would opt for a removal card more different from Doom Blade. I would suggest ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) -X/-X until end of turn, however I'm not the biggest fan of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) at common.
+GTH: This is a strange Vendetta variant. It gives far more options, making the play a bit complicated during combat situations. It also looks odd next to Doom Blade. I have a feeling the life payment is there just to make sense of the other aspect of gold counters. I would opt for a removal card more different from Doom Blade. I would suggest ![X generic mana](/assets/mana/x.svg)![Black mana](/assets/mana/black.svg) -X/-X until end of turn, however I'm not the biggest fan of ![X generic mana](/assets/mana/x.svg) at common.
 
 TML: This card is very similar to Vendetta. Vendetta reads much better because the cool part—destroying the creature—is first, and then the downside is second. Here, you get downside first, and you're not even guaranteed to destroy the creature.
 
 For intro purposes, compare this to Doom Blade. "Destroy target creature" is much simpler and more appealing on day one of playing **Magic** than this. This is not a card you want in your Intro Pack, gold counters or otherwise.
 
-MR: I like the card but I would not put it at common. One, because I don't like ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) spells at common (yes we do them infrequently, but only when we feel it's very important) and two, because paying life as a cost tends not to read well so I wouldn't want to take up one of the common removal slots with it.
+MR: I like the card but I would not put it at common. One, because I don't like ![X generic mana](/assets/mana/x.svg) spells at common (yes we do them infrequently, but only when we feel it's very important) and two, because paying life as a cost tends not to read well so I wouldn't want to take up one of the common removal slots with it.
 
 Common – Streetwise  
  \[by Kallisti - Labs:Gds/gds2/Utopia/CommonGround/Submissions\]  
@@ -389,7 +389,7 @@ Hoard (Uncommon)
 
 KEN: Iceberg, yeah! Not sure what the dev team things about Pentad Prism nowadays, but this card should be in the design file anyway.
 
-GTH: This is the card I found myself most thinking about after playing this deck. As a scalable Dark Ritual with suspend 1, I can imagine this powering out all sorts of insane things in casual games. It is quite exciting and a bit scary, which tells me it is definitely worth trying out. In this particular deck, I had some difficult decisions using this card. Do I cast it for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) on turn two so I can cast Callous Enforcer next turn and kill your Bear? Reconciling the time lost casting this versus the time gained casting larger things for cheap later was a heady process.
+GTH: This is the card I found myself most thinking about after playing this deck. As a scalable Dark Ritual with suspend 1, I can imagine this powering out all sorts of insane things in casual games. It is quite exciting and a bit scary, which tells me it is definitely worth trying out. In this particular deck, I had some difficult decisions using this card. Do I cast it for ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg) on turn two so I can cast Callous Enforcer next turn and kill your Bear? Reconciling the time lost casting this versus the time gained casting larger things for cheap later was a heady process.
 
 As a side note, I would have absolutely used all of my gold counters to pay for this card. That sounds both fun and funny.
 
@@ -417,11 +417,11 @@ Vineyard Blessing (Uncommon)
 
 KEN: Ugh. I don't like this kind of card at all. Maybe it's perfectly balanced numerically, but it's just ugly to parse because we never do this. I've cast a Winter Blast in my time, but I've cast far more Hurricanes.
 
-GTH: This appears to be something for you to spend your extra gold counters on. However, the creatures in this deck tended to grow big rather than numerous, so the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) was fairly fixed.
+GTH: This appears to be something for you to spend your extra gold counters on. However, the creatures in this deck tended to grow big rather than numerous, so the ![X generic mana](/assets/mana/x.svg) was fairly fixed.
 
 TML: This is a strange card. For Intro purposes, you're better served by Symbiosis than this. The costing is a little aggressive, but the effect is cool enough that I'd be happy to make the card, albeit not in an Intro Pack.
 
-MR: This card was fun in playtests. It was another ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) spell that I often used without the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) having to be all that high.
+MR: This card was fun in playtests. It was another ![X generic mana](/assets/mana/x.svg) spell that I often used without the ![X generic mana](/assets/mana/x.svg) having to be all that high.
 
 My biggest note prompted by this card is that I've now gotten to the last green card and I don't have a great sense of what green is up to. Sure, it's aggressive and likes attacking but I feel like it just doesn't have the richness that black has with gold. (Pun, as always, intended.)
 
@@ -437,7 +437,7 @@ KEN: Ugh. I'm not a fan of the "attach" clause on Equipment. It's a power and to
 
 GTH: I like this take of specifically referencing gold counters more than on Goldbreather. However, I think adding with it the complexity of instant speed equipping may be a bit much. This effect is tricky because at first glance many players will not even realize the different between the two activated abilities. I would recommend something like "+3/+3, equip 4, pay 2 gold counters: attach." Even the beginner playing this Intro Deck can see a sizeable part of the benefit.
 
-TML: If you're going to include an Equipment in an Intro Pack, you want something simple like Trusty Machete instead of this. The extra bonus instant equip clause just isn't necessary, and will confuse a new player about when the equip ability can actually be used. I also don't like onboard tricks like this. Cranial Plating's ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) instant equip cost was bad enough with Chromatic Spheres and Glimmervoids, and here I have to ask about your gold counters rather than look for untapped lands. The instant equip line is not helping this card.
+TML: If you're going to include an Equipment in an Intro Pack, you want something simple like Trusty Machete instead of this. The extra bonus instant equip clause just isn't necessary, and will confuse a new player about when the equip ability can actually be used. I also don't like onboard tricks like this. Cranial Plating's ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) instant equip cost was bad enough with Chromatic Spheres and Glimmervoids, and here I have to ask about your gold counters rather than look for untapped lands. The instant equip line is not helping this card.
 
 MR: My biggest strike against this card is also that it can instantly equip. (When all four judges say the same thing—pay attention.) Trial and error has shown us that one of the strongest parts about Equipment is that it doesn't get too fiddly. You give a guy a sword and then everyone knows he has the sword. As soon as he can toss it midcombat to whomever needs it, it starts becoming a headache to track. I do like the idea of an Equipment that likes you using gold, but this version doesn't do it for me.
 

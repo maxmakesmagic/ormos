@@ -253,7 +253,7 @@ During "devign" (the section of time in between design and development), the des
 
   
 
-The key to making miracles was to pick effects that players would be excited to topdeck. When their back was to the wall, players could pray for a miracle and hope something awesome happened. One effect that seemed like a shoo-in was taking an extra turn. Miracles allow players to have the dream of casting an actual [Time Walk](https://web.archive.org/web/20120409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk), an extra turn, for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif).
+The key to making miracles was to pick effects that players would be excited to topdeck. When their back was to the wall, players could pray for a miracle and hope something awesome happened. One effect that seemed like a shoo-in was taking an extra turn. Miracles allow players to have the dream of casting an actual [Time Walk](https://web.archive.org/web/20120409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk), an extra turn, for ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg).
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=131"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=131"></a></div></div></td><td><img src="https://i.ormos.uk/4b/72/4b720850915caeff9772e0efdb7ff5515249a8f37e7423f18c9a5363ccecc4c6.jpg"></td></tr></tbody></table>
 

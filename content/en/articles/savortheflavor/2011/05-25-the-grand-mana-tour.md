@@ -172,7 +172,7 @@ At this distance, I don't think I was forming a mana bond with the massive volca
 
 ![](https://i.ormos.uk/d4/bd/d4bd00bf32d5a913ca7d3d2c6c004196dbd8e1d020780a4105fdcecbd9254239.jpg)  
 
-Still, a good quest it was, with four solid quest counters chalked up. I headed back to town, enveloping myself once more in the artificial biome of concrete, glass, and steel. Having fallen short of the full set of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) mana, though, I still felt empty. I fueled up with the next best thing to red mana: *caffeine*.
+Still, a good quest it was, with four solid quest counters chalked up. I headed back to town, enveloping myself once more in the artificial biome of concrete, glass, and steel. Having fallen short of the full set of ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg) mana, though, I still felt empty. I fueled up with the next best thing to red mana: *caffeine*.
 
 ![](https://i.ormos.uk/99/60/9960f9850d2f6c7e42fc1f79caaf54907351f5d586d10eb53379ce4dd2bea2ce.jpg)  
 ![](https://i.ormos.uk/9f/09/9f09305efb87beac7530e097bcc5dbfb99968e81684f80a5d7296672fefd76a8.jpg)  

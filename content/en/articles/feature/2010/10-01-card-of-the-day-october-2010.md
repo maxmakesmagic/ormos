@@ -67,7 +67,7 @@ render_recovery: []
 
 ![Su-Chi](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Su-Chi)
 
-**[Su-Chi](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Su-Chi)** – *Masters Edition* rare. [Su-Chi](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Su-Chi) is a 4/4 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif) that provides four mana when it dies. Its name came from the word for "four" in two different languages.
+**[Su-Chi](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Su-Chi)** – *Masters Edition* rare. [Su-Chi](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Su-Chi) is a 4/4 for ![4 generic mana](/assets/mana/colorless4.svg) that provides four mana when it dies. Its name came from the word for "four" in two different languages.
 
 ![Three Wishes](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Three+Wishes)
 
@@ -135,7 +135,7 @@ render_recovery: []
 
 ![Memnite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memnite)
 
-**[Memnite](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite)** – *Scars of Mirrodin* uncommon. [Memnite](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite) is the first pure 1/1 creature for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif) in the history of **Magic**. Is it safe? Well, [Ornithopter](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) was a 0/2 flier for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif), and [Dryad Arbor](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Arbor) was a 1/1 that used up a land drop. So ... probably?
+**[Memnite](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite)** – *Scars of Mirrodin* uncommon. [Memnite](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite) is the first pure 1/1 creature for ![0 generic mana](/assets/mana/colorless0.svg) in the history of **Magic**. Is it safe? Well, [Ornithopter](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) was a 0/2 flier for ![0 generic mana](/assets/mana/colorless0.svg), and [Dryad Arbor](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Arbor) was a 1/1 that used up a land drop. So ... probably?
 
 ![Golem Foundry](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golem+Foundry)
 

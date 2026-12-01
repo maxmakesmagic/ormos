@@ -121,7 +121,7 @@ That change was made fairly late in the development cycle—so late, in fact, th
 Brian Tinsman, being the fountain of wackiness that he is, came up with this doozy:
 
 **\[Autospell\]**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Enchantment  
  Remove the first instant or sorcery you resolve from the game. At the beginning of your upkeep, put a copy of that spell on the stack.
 
@@ -218,7 +218,7 @@ The two cards formed the basis of the imprint mechanic, which developed into one
 Not just yet. Autospell was put into the *Mirrodin* design file as a card called “Autospell Orb,” an artifact that looked like this:
 
 **\[Autospell Orb\]**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
  Artifact  
  When CARDNAME comes into play, imprint the next instant or sorcery card you play that isn't countered. (To imprint a card, remove it from the game. As long as that card is removed from the game, it is linked to this card.)  
  At the beginning of your upkeep, if all the imprinted card's targets can be chosen, put a copy of that card onto the stack. If it has X in its mana cost, X is 0.
@@ -228,7 +228,7 @@ Quite a mess, really. There's a lot of unnecessary text there, and no one really
 Eventually it was switched to something more like its current incarnation:
 
 **\[Autospell Orb\]**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
  Artifact  
  X, T: Put any card imprinted by CARDNAME into its owner's graveyard. Imprint a instant or sorcery card in your hand. X is that card's mana cost.  
  At the beginning of your upkeep, if all the imprinted card's targets can be chosen, put a copy of that card onto the stack.

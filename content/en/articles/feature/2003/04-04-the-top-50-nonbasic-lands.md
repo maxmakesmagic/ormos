@@ -196,7 +196,7 @@ Dual lands are lands which can produce two colors of mana. There have been many 
 
 ### 31\. Contested Cliffs
 
-[Arena](https://web.archive.org/web/20030404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arena) came back years later with a vengeance. This time, you chose which creature of your opponent's you hit, and the mana cost ended up being ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) instead of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Beast decks came out in force at Pro Tour - Venice, and are poised to make a splash at Regionals this year.
+[Arena](https://web.archive.org/web/20030404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arena) came back years later with a vengeance. This time, you chose which creature of your opponent's you hit, and the mana cost ended up being ![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg) instead of ![3 generic mana](/assets/mana/colorless3.svg). Beast decks came out in force at Pro Tour - Venice, and are poised to make a splash at Regionals this year.
 
 ### 30\. *Mirage* Fetch Lands
 

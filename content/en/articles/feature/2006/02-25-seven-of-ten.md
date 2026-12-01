@@ -98,7 +98,7 @@ Send your rules questions to Level Four Judge John Carter. Can't find the answer
 
 ![Leyline of Lightning](https://i.ormos.uk/98/22/9822ef69168b553b8d07a3530e00d5adb1138f98abf96ea362618de14e7317e6.jpg)
 
-**Q**: If I have [Leyline of Lightning](https://web.archive.org/web/20060225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Lightning) out on the board and I play a creature with bloodthirst, does the creature get its bloodthirst if I pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to do damage to an opponent? --Jordan F.
+**Q**: If I have [Leyline of Lightning](https://web.archive.org/web/20060225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Lightning) out on the board and I play a creature with bloodthirst, does the creature get its bloodthirst if I pay ![1 generic mana](/assets/mana/colorless1.svg) to do damage to an opponent? --Jordan F.
 
 **A**: Yes, the Leyline trigger goes on the stack on top of the thirsty creature spell. By the time the creature arrives, your opponent has been bloodied.
 
@@ -149,15 +149,15 @@ Send your rules questions to Level Four Judge John Carter. Can't find the answer
 
 **A**: As is Blue's style, [Stifle](https://web.archive.org/web/20060225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle) can't stop the creatures themselves, but it can stop the triggered ability from ever creating them.
 
-**Q**: If I were to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif) into [Thoughtpicker Witch](https://web.archive.org/web/20060225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtpicker+Witch), does this ability happen one-by-one for each mana, or does it just inflate once? --Giles H.
+**Q**: If I were to pay ![1 generic mana](/assets/mana/colorless1.svg)![0 generic mana](/assets/mana/colorless0.svg) into [Thoughtpicker Witch](https://web.archive.org/web/20060225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtpicker+Witch), does this ability happen one-by-one for each mana, or does it just inflate once? --Giles H.
 
-**A**: You'll pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) ten times and do the effect ten times in a row. Don't forget there's also a cost of sacrificing a creature that you must ay as well - once per activation.
+**A**: You'll pay ![1 generic mana](/assets/mana/colorless1.svg) ten times and do the effect ten times in a row. Don't forget there's also a cost of sacrificing a creature that you must ay as well - once per activation.
 
 **\*Extra\***: Because you're looking at two and removing one, any next resolution in sequence you'll be looking at the one you left there and the second one down. You'll have to wait for the top card to change before reactivating it if you want to look at two new cards.
 
 **Q**: My opponent enchanted my [Greater Mossdog](https://web.archive.org/web/20060225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Mossdog) with [Stasis Cell](https://web.archive.org/web/20060225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Cell). Later I sacrificed the Mossdog to [Golgari Rotwurm](https://web.archive.org/web/20060225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Rotwurm). He argued that he could move the Cell before SBEs were checked. Who is correct? --Ethan T.
 
-**A**: State-based effects (SBEs) are checked just before a player gets priority. Your opponent can't event try to activate the Cell after you sacrifice the Mossdog. You'll announce the Rotwurm ability, spend ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) and put the Mossdog in the graveyard, SBEs will put the Cell in the graveyard, and then the active player gets priority.
+**A**: State-based effects (SBEs) are checked just before a player gets priority. Your opponent can't event try to activate the Cell after you sacrifice the Mossdog. You'll announce the Rotwurm ability, spend ![Black mana](/assets/mana/black.svg) and put the Mossdog in the graveyard, SBEs will put the Cell in the graveyard, and then the active player gets priority.
 
 **Q**: Can I activate [Sparksmith](https://web.archive.org/web/20060225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) and a use [Reroute](https://web.archive.org/web/20060225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reroute) to change the target of the ability so my opponent would take damage instead of me? --Tristan W.
 

@@ -172,7 +172,7 @@ On top of all this, these are the guidelines I'll be using to build and play my 
 *   Play whatever creatures with evasion I have in my colours, and whatever creature kill I can find.
 *   Play about 17 land, maybe 18 if I have a lot of expensive spells.
 *   Sit back on removal a bit. There will be time and targets to use it.
-*   I won't go crazy on the expensive spells, but there is a good chance that if I have a card that costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif), I will try and find a way to play it.
+*   I won't go crazy on the expensive spells, but there is a good chance that if I have a card that costs ![1 generic mana](/assets/mana/colorless1.svg)![5 generic mana](/assets/mana/colorless5.svg), I will try and find a way to play it.
 
 If all goes well, then at the end of the day I'll have won more than I've lost, and I'll be ready to eat some pie. To be honest, with all the new cards to play with and all the people to see, Prereleases pretty much always go well.
 

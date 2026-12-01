@@ -155,12 +155,12 @@ The net result of all this is that cards that feel gold tend to have more words 
 
 Here's a problem that might not be obvious at first blush. Since multicolored cards, by definition, have to have two different color mana symbols, it means that every card must cost, at minimum, two mana. How much does that matter? Well, let's take a look at a bunch of recent small sets and see how many cards they have with a converted mana cost of 1:
 
-*Conflux* – 19 (counting the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) spell [Banefire](https://web.archive.org/web/20090413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banefire))  
+*Conflux* – 19 (counting the ![X generic mana](/assets/mana/x.svg) spell [Banefire](https://web.archive.org/web/20090413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banefire))  
 *Eventide* – 17  
 *Morningtide* – 12  
 *Future Sight* – 11  
-*Planar Chaos* – 22 (counting ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) spells [Timecrafting](https://web.archive.org/web/20090413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timecrafting) and [Venarian Glimmer](https://web.archive.org/web/20090413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venarian+Glimmer))  
-*Coldsnap* – 17 (counting ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) spell [Balduvian Rage](https://web.archive.org/web/20090413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balduvian+Rage))
+*Planar Chaos* – 22 (counting ![X generic mana](/assets/mana/x.svg) spells [Timecrafting](https://web.archive.org/web/20090413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timecrafting) and [Venarian Glimmer](https://web.archive.org/web/20090413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venarian+Glimmer))  
+*Coldsnap* – 17 (counting ![X generic mana](/assets/mana/x.svg) spell [Balduvian Rage](https://web.archive.org/web/20090413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balduvian+Rage))
 
 At the low ebb, the number is still in double digits. The average is just above 16. Suffice to say, that's a lot of cards to be unable to do. It messes with the mana curve. It restricts small effects. It's yet another thing that designers have learned to rely on that they can't for this set.
 

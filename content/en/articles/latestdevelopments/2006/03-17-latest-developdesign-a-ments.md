@@ -127,7 +127,7 @@ Probably my all-time favorite card is [Sylvan Library](https://web.archive.org/w
 
 I had to agree with him. In fact they seemed downright blue and black respectively. 
 
-“What about a functional reprint that cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)?” I suggested. 
+“What about a functional reprint that cost ![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)?” I suggested. 
 
 Aaron cocked his head and I am pretty sure I saw his pupils dilate – little did I know that there was a gold set in development. “You should mention that to Mark.”
 
@@ -158,7 +158,7 @@ Once again – for only the fourth time in 10 years – my [Seedborn Muse](https
 >  Greedy's Grasp may not – under any circumstances – block fliers.  
 >  1/3
 
-I think this card has a decent chance to make it through development should Mike win the Invitational. I toyed with the idea at costing it at ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) but if it permanently gave you control of the land that seemed way too good. I thought about making it a nightmare a la [Mesmeric Fiend](https://web.archive.org/web/20060317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend) with imprint a la [Chrome Mox](https://web.archive.org/web/20060317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) but that seemed way too complicated. Besides, at three mana the card does not seem grossly unfair and with an elf or bird you could still reasonably cast it on turn two. 
+I think this card has a decent chance to make it through development should Mike win the Invitational. I toyed with the idea at costing it at ![Green mana](/assets/mana/green.svg)![Black mana](/assets/mana/black.svg) but if it permanently gave you control of the land that seemed way too good. I thought about making it a nightmare a la [Mesmeric Fiend](https://web.archive.org/web/20060317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend) with imprint a la [Chrome Mox](https://web.archive.org/web/20060317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) but that seemed way too complicated. Besides, at three mana the card does not seem grossly unfair and with an elf or bird you could still reasonably cast it on turn two. 
 
 You may be wondering about the incongruity between the creature type and the second line of rules text. That is because Jon Becker is one of my favorite reluctant writers in the game. It seems that the only time he writes these days is to protest the mistreatment of his beloved spiders. I figure that if this saw print as is it would actually prompt him to produce a couple thousand words. 
 

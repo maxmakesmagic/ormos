@@ -106,7 +106,7 @@ It was with that story in mind that I set out to uncover the mysteries of Turn &
 
 ### Turn & Burn and The Power of Three
 
-Which of these things is worth a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) (and a card)?
+Which of these things is worth a ![White mana](/assets/mana/white.svg) (and a card)?
 
 *   Target creature gains first strike until end of turn
 *   Gain 2 life
@@ -126,13 +126,13 @@ Top Decks is mostly a Constructed column, so let's switch gears a sec.
 
  
 
-In making Day Two of the same Extended Pro Tour, I (1) lived through an [Illusions of Grandeur](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions+of+Grandeur) + [Donate](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate), (2) "countered" multiple [Replenish](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Replenish)es, and (3) sent a [Hunted Wumpus](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Wumpus) past multiple blockers for lethal. No one in his right mind plays any of those effects in Constructed—let alone Extended—as separate cards, even at a meager ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif). But all on one card? Possibilities that wouldn't come up else-when suddenly started flowering.
+In making Day Two of the same Extended Pro Tour, I (1) lived through an [Illusions of Grandeur](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions+of+Grandeur) + [Donate](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate), (2) "countered" multiple [Replenish](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Replenish)es, and (3) sent a [Hunted Wumpus](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Wumpus) past multiple blockers for lethal. No one in his right mind plays any of those effects in Constructed—let alone Extended—as separate cards, even at a meager ![Black mana](/assets/mana/black.svg). But all on one card? Possibilities that wouldn't come up else-when suddenly started flowering.
 
 ![Emerald Charm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emerald+Charm)
 
  
 
-I am sure somebody some-when has grounded an angry [Morphling](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) into a bad block but I can't say I ever had... but I have untapped many a [Thawing Glaciers](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thawing+Glaciers) and put away everything from [Illusions of Grandeur](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions+of+Grandeur) to [Survival of the Fittest](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest) for just a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif).
+I am sure somebody some-when has grounded an angry [Morphling](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) into a bad block but I can't say I ever had... but I have untapped many a [Thawing Glaciers](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thawing+Glaciers) and put away everything from [Illusions of Grandeur](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions+of+Grandeur) to [Survival of the Fittest](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest) for just a ![Green mana](/assets/mana/green.svg).
 
 And none of these even touches King [Funeral Charm](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Funeral+Charm)!
 
@@ -192,4 +192,4 @@ Cards like these give you means you might never have had before. We all of us Sp
 
 Mages will die. They will think they have a turn to live but you will have a bad [Shock](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) and a [Snapcaster Mage](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and that will be that. Burn will do that. You wanted to play Burn to burn creatures but hey, sometimes you just gotta give your [Hunted Wumpus](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Wumpus) fear, am I right?
 
-Turn & Burn is challenging. It is not a card that screams "play me" like certain other ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) & ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) split cards. But R&D got us good, didn't they? This split card with its three distinct and differently costed modes... well, it is absolutely charming.
+Turn & Burn is challenging. It is not a card that screams "play me" like certain other ![Blue mana](/assets/mana/blue.svg) & ![Red mana](/assets/mana/red.svg) split cards. But R&D got us good, didn't they? This split card with its three distinct and differently costed modes... well, it is absolutely charming.

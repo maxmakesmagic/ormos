@@ -129,7 +129,7 @@ So what can't red do (normally)?
 
 ![Magma Jet](https://i.ormos.uk/6d/13/6d13d968baad085fa70295d258e171f0e31d4238f2b80468d352cb6101a5625a.jpg)
 
-One red card that has been showing up in Standard and Block lately is the scry burn spell [Magma Jet](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet). It seems simple enough -- for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), deal 2 damage to something and scry 2. The damage effect is what makes the card playable, but it's the scry effect that makes it good.
+One red card that has been showing up in Standard and Block lately is the scry burn spell [Magma Jet](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet). It seems simple enough -- for ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg), deal 2 damage to something and scry 2. The damage effect is what makes the card playable, but it's the scry effect that makes it good.
 
 Many deck analyses I've read on various **Magic** websites always say something akin to the following about [Magma Jet](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet): "This card is exactly what this deck needed. With so few ways to smooth out your draws, the scry ability really shines and lets you keep up the pressure."
 
@@ -145,7 +145,7 @@ The card was designed exactly as it was printed, except it was common. When we f
 
 To quote one member of the dev team: "strongly dislike scry in red. Just seems like it blurs the color flavor in a way we don't like, but this is rehashing."
 
-Then-lead designer of **Magic** Bill Rose insisted that the card's cost be raised to ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) before it was handed over to development, partly to appease nay-sayers, and partly because he, too, was a little jarred by the card.
+Then-lead designer of **Magic** Bill Rose insisted that the card's cost be raised to ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg) before it was handed over to development, partly to appease nay-sayers, and partly because he, too, was a little jarred by the card.
 
 Many arguments followed. I was one of the guys firmly on the side of scry; I likened it to other overarching minor card-manipulation mechanics such as cycling and cantrips (cards like [Zap](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zap) that replace themselves). My stance almost backfired. "You're right," one developer said, "maybe red shouldn't have cantrips anymore, either."
 

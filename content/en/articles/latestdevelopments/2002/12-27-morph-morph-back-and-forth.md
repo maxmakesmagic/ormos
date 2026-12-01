@@ -84,12 +84,12 @@ When you flip over [Weaver of Lies](https://web.archive.org/web/20021227000000/h
 We had a bunch of conversations about [Weaver of Lies](https://web.archive.org/web/20021227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weaver+of+Lies) during development, and I find it interesting to look back on how much it changed. Here's the version that came in from design:
 
 > \[Not Morphling\]  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature -- Illusion  
 >  3/3  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): CARDNAME becomes the creature type of your choice until end of turn.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Turn target creature with morph face down.  
->  Morph ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)*(You may play this face down as a 2/2 creature for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*
+> ![1 generic mana](/assets/mana/colorless1.svg): CARDNAME becomes the creature type of your choice until end of turn.  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg): Turn target creature with morph face down.  
+>  Morph ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)*(You may play this face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*
 
 So it actually started out as a Mistform creature, but we decided that just didn't have anything to do with it other abilities. It also started out 3/3 (and cheaper), but the set had a bunch of other blue creatures in the 3/3 range, so we decided to make it bigger. It needed a new creature type now that it wasn't an Illusion anyway, and a blue Beast seemed like a reasonable thing to have running around, so voilà.
 

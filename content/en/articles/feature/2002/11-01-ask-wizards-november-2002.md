@@ -94,9 +94,9 @@ render_recovery:
 
 ### November 27, 2002
 
-**Q:** "I heard at Friday Night **Magic** a while back that [Fireball](https://web.archive.org/web/20021101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)'s official cost had been changed from ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) to ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)Y![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) and the text to: 'Fireball deals X damage divided evenly, rounded down, among Y plus one target creatures and/or players.'
+**Q:** "I heard at Friday Night **Magic** a while back that [Fireball](https://web.archive.org/web/20021101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)'s official cost had been changed from ![X generic mana](/assets/mana/x.svg)![Red mana](/assets/mana/red.svg) to ![X generic mana](/assets/mana/x.svg)Y![Red mana](/assets/mana/red.svg) and the text to: 'Fireball deals X damage divided evenly, rounded down, among Y plus one target creatures and/or players.'
 
-"I clicked on the card name one day while reading an article, and lo and behold, yes, [Fireball](https://web.archive.org/web/20021101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)'s cost is ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)Y![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif). Why was this change made? Was the card, as printed, thought to be too confusing? Or is Wizards planning to make more cards with multiple variable casting costs?"  
+"I clicked on the card name one day while reading an article, and lo and behold, yes, [Fireball](https://web.archive.org/web/20021101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)'s cost is ![X generic mana](/assets/mana/x.svg)Y![Red mana](/assets/mana/red.svg). Why was this change made? Was the card, as printed, thought to be too confusing? Or is Wizards planning to make more cards with multiple variable casting costs?"  
  --Nick Bottomley, Oakland CA
 
 **A:** From **Paul Barclay**, TCG Rules Manager:  
@@ -248,7 +248,7 @@ render_recovery:
  -- Matthias Ludewig, Bremen, Germany
 
 **A:** From **Randy Buehler**, Director of **Magic** R&D:  
- The trailing 'o's are a signal to the typesetter that he needs to put a backcircle behind the text that's about to follow because it's a special symbol, and not just ordinary text. So, for example, if you see 'o1' that comes out as '![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)' -- otherwise known as one generic mana. Similarly 'oG', after it goes through typesetting, comes out as '![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)'. In the case of the tap symbol, there's more to it than just adding a backcircle. The typesetter also has to put in the tap symbol itself so he translates 'ocT:' as 'backcircle plus the T-character and then a colon' or ':'. Voila ..."
+ The trailing 'o's are a signal to the typesetter that he needs to put a backcircle behind the text that's about to follow because it's a special symbol, and not just ordinary text. So, for example, if you see 'o1' that comes out as '![1 generic mana](/assets/mana/colorless1.svg)' -- otherwise known as one generic mana. Similarly 'oG', after it goes through typesetting, comes out as '![Green mana](/assets/mana/green.svg)'. In the case of the tap symbol, there's more to it than just adding a backcircle. The typesetter also has to put in the tap symbol itself so he translates 'ocT:' as 'backcircle plus the T-character and then a colon' or ':'. Voila ..."
 
   
 

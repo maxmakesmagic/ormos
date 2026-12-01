@@ -160,7 +160,7 @@ They generally are. Consolation prizes are great, but that's assuming you weren'
 
 "Yes! And—oh, wait. Your friend over here just stopped you from getting a million dollars. But instead, you'll get a check for two hundred and fifty dollars. You're not mad, right? Right?"
 
-That said, [Arcane Denial](https://web.archive.org/web/20071002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Denial) is good in some circumstances because a) it's a hard counter, b) it's ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), and c) it does draw you a card. I've seen it used well in some decks. I've seen it used terribly in a lot more. 
+That said, [Arcane Denial](https://web.archive.org/web/20071002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Denial) is good in some circumstances because a) it's a hard counter, b) it's ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg), and c) it does draw you a card. I've seen it used well in some decks. I've seen it used terribly in a lot more. 
 
 ![Armageddon](https://i.ormos.uk/99/48/9948575d3a03b391e675bc1395aec70777e19c5d00f4bcbaf09ef69959901db8.jpg)
 

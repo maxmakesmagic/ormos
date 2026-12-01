@@ -77,7 +77,7 @@ Well, maybe. Because it turns out that R&D doesn't always use stickers for its p
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/493_cards.jpg)  
 
-The first question this raises, of course, is "Where in the color pie is '3'?" Also, "Why does '3' cost both ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) and ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)?"
+The first question this raises, of course, is "Where in the color pie is '3'?" Also, "Why does '3' cost both ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) and ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)?"
 
 Okay, the question it actually raises is "What are each of those cards?" Because it turns out that the "3" in question means something else *each time*.
 
@@ -91,12 +91,12 @@ Well, that makes sense to abbreviate as "3". Sure.
 
   
 
-Also logical. What *else* would a 3 that cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) mean?
+Also logical. What *else* would a 3 that cost ![Red mana](/assets/mana/red.svg) mean?
 
 ![Mana Leak](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
 
   
 
-And that would be our ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). Interestingly, if that card had had a 1/1 added to it, it could have stood in for [Augury Owl](https://web.archive.org/web/20100714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augury+Owl).
+And that would be our ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg). Interestingly, if that card had had a 1/1 added to it, it could have stood in for [Augury Owl](https://web.archive.org/web/20100714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augury+Owl).
 
 So let this be a warning to you! Even if you *do* become invisible and sneak into R&D to watch playtests, you might still not know what's going on.

@@ -101,7 +101,7 @@ In addition to being a good blocker, if [Gavony Ironwright](https://web.archive.
 
 If you have an active [Gavony Ironwright](https://web.archive.org/web/20120404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Ironwright), the only ways your opponents will be able to win are by swarming you, burning you out, killing your [Gavony Ironwright](https://web.archive.org/web/20120404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Ironwright), or attacking through with evasion. And while it isn't particularly unlikely for your opponents to be able to do one of those things, there are a lot of times when they simply won't be able to kill you before you win the game with your plus-sized creatures.
 
-Would this be good enough for a five-casting-cost creature? Maybe, maybe not. But the amount of upside that you get for only ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) makes [Gavony Ironwright](https://web.archive.org/web/20120404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Ironwright) a great addition to almost any deck that can cast it.
+Would this be good enough for a five-casting-cost creature? Maybe, maybe not. But the amount of upside that you get for only ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg) makes [Gavony Ironwright](https://web.archive.org/web/20120404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Ironwright) a great addition to almost any deck that can cast it.
 
 ### Saving Grasp
 

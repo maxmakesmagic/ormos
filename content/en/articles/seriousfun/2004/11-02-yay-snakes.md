@@ -198,7 +198,7 @@ Some neat tricks already – not bad for a creature type that only gets mention 
 
 **Snakes fly!** Really! And despite what you may have seen in [Ribbon Snake](https://web.archive.org/web/20041102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ribbon%2BSnake), they don't need wings! Check out [these videos](http://www.flyingsnake.org/video/video.html) (especially the gliding ones further down the page). I really do want to know about those people who rush in after the snake has landed, though: who *runs after* a snake that can fly? Cripes. Isn't nature trying to tell you something, right there? These people wouldn't last ten seconds in the Amazon.
 
-*Flavor translation*: Wizards should do a gliding snake – one that can block as though it had flying. (I have no problem kicking spiders to the curb for a set or two.) It would rock, as long as it wasn't a disappointing 1/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif). (Those guys never make it anywhere, unless they can pump to 3/3 and let you play them for free when you discard it.)
+*Flavor translation*: Wizards should do a gliding snake – one that can block as though it had flying. (I have no problem kicking spiders to the curb for a set or two.) It would rock, as long as it wasn't a disappointing 1/1 for ![Green mana](/assets/mana/green.svg). (Those guys never make it anywhere, unless they can pump to 3/3 and let you play them for free when you discard it.)
 
 ### But What About Elves?
 

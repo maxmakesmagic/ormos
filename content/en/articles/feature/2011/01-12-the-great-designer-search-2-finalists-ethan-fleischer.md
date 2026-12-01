@@ -118,7 +118,7 @@ The +1/+0 and first strike here is very powerful defensively. I've playtested se
 
 MJG: This card feels off to me. Essentially, the first strike makes me think "Fast" and the additional cost of tapping a creature makes me think "Slow." This keeps the card from feeling cohesive and as such I wouldn't put it in one of my decks over another Equipment.
 
-MP: Simple and flavorful. ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif)-mana-cost cards are exciting, and this one seems very balanced.
+MP: Simple and flavorful. ![0 generic mana](/assets/mana/colorless0.svg)-mana-cost cards are exciting, and this one seems very balanced.
 
 MR: While I like the idea of simple Equipment to let you show evolution through the block, I'll be honest that I don't quite get the "tap the creature" as alternate cost. It adds text, is a little confusing (some players won't get that they can't cast this if they don't have an untapped creature in play) and doesn't, for me at least, seem to capture any flavor.
 
@@ -236,7 +236,7 @@ Art: A shaman inspects the organs of a vivisected sacrificial victim, while a re
 
 KEN: This seems like a dumpy card to have in the booster. Perhaps it's doing all the correct zone-changes for the mechanics and color (and [Khabál Ghoul](https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khab%C3%A1l+Ghoul)), but sacrificing creatures to save mana for card advantage is not something I want to see in my booster, my deck, or my set.
 
-I would expect to see something more like, "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) Sorcery Target player discards a card. If you control the creature with the highest power among creatures on the battlefield, draw a card." Maybe not that exactly, but something that looks like it at least belongs in your decidedly Timmy dinosaur set.
+I would expect to see something more like, "![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg) Sorcery Target player discards a card. If you control the creature with the highest power among creatures on the battlefield, draw a card." Maybe not that exactly, but something that looks like it at least belongs in your decidedly Timmy dinosaur set.
 
 MJG: Ah—a sacrifice outlet! Still not enough to excite me, but I like how you put these two cards next to each other in this ideal pack! I'll keep my eyes open to see if there is something more to build a deck around.
 
@@ -310,7 +310,7 @@ Flipped Half
 
 Art: A brightly-patterned Eryops sitting on a log. Flipped, the log becomes a blowgun.
 
-KEN: This card is selling itself on cuteness, and ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) 1/1 deathtouch would be cuter.
+KEN: This card is selling itself on cuteness, and ![Black mana](/assets/mana/black.svg) 1/1 deathtouch would be cuter.
 
 You have to meld a black creature and a noncreature artifact on the same frame. Maybe that's super-easy for you to photochop, but I'll mention inventing wild and crazy frames requires input and effort from many other people that normally aren't involved so early in the process. *Worldwake* has one weird frame treatment ([Jace, the Mind Sculptor](https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor)). *Rise of the Eldrazi* has tons of new frame treatments, but I'd wager that Eldrazi, level up, and Eldrazi Spawn added up to selling a large expansion's worth of cards.
 

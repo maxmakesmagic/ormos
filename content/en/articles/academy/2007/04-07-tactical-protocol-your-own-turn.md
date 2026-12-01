@@ -107,7 +107,7 @@ Each turn has five distinct phases, some containing multiple steps. The signific
 
 *   **Upkeep-spillover:** Again, sometimes, in order to potentially make use of extra information, you'll wait until your draw step to spend mana added during the upkeep.
 
-    *Example*:During your upkeep, your opponent targets your [Llanowar Elves](https://web.archive.org/web/20070407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) with [Master Decoy](https://web.archive.org/web/20070407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Decoy). You tap it to add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to your pool. You draw your card, and then tap three land and play [Lightning Blast](https://web.archive.org/web/20070407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Blast).
+    *Example*:During your upkeep, your opponent targets your [Llanowar Elves](https://web.archive.org/web/20070407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) with [Master Decoy](https://web.archive.org/web/20070407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Decoy). You tap it to add ![Green mana](/assets/mana/green.svg) to your pool. You draw your card, and then tap three land and play [Lightning Blast](https://web.archive.org/web/20070407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Blast).
 
 **2\. First Main Phase**
 

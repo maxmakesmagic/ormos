@@ -84,7 +84,7 @@ First, a few questions fresh from the Grand Prix floor:
 
 **Q**: Does a [Chalice of the Void](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) set to 2 counter a flashedback [Deep Analysis](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis)?
 
-**A**: No, the converted mana cost is still 4 even though you're only paying ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) (and three life) to play it.
+**A**: No, the converted mana cost is still 4 even though you're only paying ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg) (and three life) to play it.
 
 ![engineered plague](https://i.ormos.uk/f2/0e/f20e6e628094835cbc5343464a4ffafc6d46d0086ba2eafb030ef5b523899067.jpg)
 

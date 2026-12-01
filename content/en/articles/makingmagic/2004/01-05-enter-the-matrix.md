@@ -178,30 +178,30 @@ When we first started designing *Mirrodin*, I knew I wanted to have a couple of 
 I knew that I wanted a lord for these two races, so I created one for each. My first attempt was:
 
 **Gnome Lord**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)  
  Artifact Creature - Gnome  
  1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), Sacrifice an artifact: Put a 1/1 artifact gnome token into play.  
+![2 generic mana](/assets/mana/colorless2.svg), Sacrifice an artifact: Put a 1/1 artifact gnome token into play.  
  Sacrifice two gnomes: Return target artifact card in your graveyard to your hand.
 
 But I knew something was missing. An artifact lord needed to be different from a normal lord. But how? Well, what if the artifact lord wasn’t a creature. What if it was just a machine that made myr? Meanwhile, Bill and I had just had our indestructible discussion, so I came up with the following card: (note that during this time design was trying out different reminder text templates)
 
 ![](https://i.ormos.uk/d7/b1/d7b168ea03c30e91faed9145e4cb74e555be6e9fdfc575d98bcd91af800f049b.jpg)**Indestructible Gnome Machine**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
  Artifact  
  Indestructible (*Whenever this card would be put into the graveyard from play, instead return it to play.*)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif), : Put an indestructible artifact 1/1 gnome token into play. 
+![4 generic mana](/assets/mana/colorless4.svg), : Put an indestructible artifact 1/1 gnome token into play. 
 
 So, we played with it and learned something very important. Certain indestructible cards are very annoying. The gnome machine was just unstoppable. It kept making more gnomes and you just couldn’t get rid of them. This card taught us something very important about indestructible artifacts. We had to be very careful about what kinds of cards we granted indestructibility. Indestructible cards had to be cards you wanted to keep around, but they couldn’t be too aggressive. Players could be frustrated by the indestructible cards but had to have time to work around them. 
 
 This led to the next version of the card:
 
 **\[Gnome Maker\]**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
  Artifact  
  Indestructible (*If this card would be put into the graveyard from play, instead leave this card in play. This ability does not work if this card is sacrificed.*)  
  All gnomes get +1/+1.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif), : Put an artifact 1/1 gnome creature token into play.
+![6 generic mana](/assets/mana/colorless6.svg), : Put an artifact 1/1 gnome creature token into play.
 
 I liked the idea of the machine being indestructible but decided that the tokens themselves needed to be vulnerable. But to play up the lord quality, I added a +1/+1 to all myr. This also made the card essentially creating 2/2 token creatures. As you can see from the preview card, the development team strengthened the card, both by lowing the activation from 6 to 5 and by making it a poly activated effect.
 

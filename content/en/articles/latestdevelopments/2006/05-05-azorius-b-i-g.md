@@ -90,27 +90,27 @@ In other instances, players had no real idea what to expect, and had to base gue
 And then we come to Azorius. Ah, Azorius… the “control colors.” Everyone had an idea about what this guild would look like, and those ideas were all basically the same. Cards like these were dancing about in people's heads…
 
 > **Wrath of Leknif**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Sorcery  
 >  Destroy all creatures. They can't be regenerated. You may untap up to four lands.
 > 
 > **Absorb**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Instant  
 >  Counter target spell. Gain 3 life.
 > 
 > **Nice Creature N00b**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Instant  
 >  Remove target creature from the game. Draw a card.
 > 
 > **Prahv, Griefers' Paradise**  
 >  Land  
 > : Add 1 to your mana pool.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), : Target player cannot play spells this turn.
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg), : Target player cannot play spells this turn.
 > 
 > **Isperia, Azorius Win Condition**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Legendary Creature – Sphinx  
 >  3/4  
 >  You may play Isperia, Azorius Win Condition any time you could play an instant.  
@@ -120,7 +120,7 @@ And then we come to Azorius. Ah, Azorius… the “control colors.” Everyone h
 
 That stuff's supposed to be funny, folks. Every card on that list other than [Absorb](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb) is unprintably insane. I don't mean to offend people that had actual realistic views of Azorius control prior to the set's release, but I simply want to make the point that reality cannot often live up to expectations.
 
-What exactly was the reality of the Azorius? Flavor descriptions on this very website made it very clear that the guild was fond of the law and control. “Action through inaction” and all that. Design did its best to follow through on that vision, including a powerful [Wrath of God](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) variant with the forecast ability to make a creature indestructible (*Get it?!*), a weird White/Blue board sweeper that had card drawing mixed in, and a powerful counterspell that cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). So those trappings were all in place at the beginning.
+What exactly was the reality of the Azorius? Flavor descriptions on this very website made it very clear that the guild was fond of the law and control. “Action through inaction” and all that. Design did its best to follow through on that vision, including a powerful [Wrath of God](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) variant with the forecast ability to make a creature indestructible (*Get it?!*), a weird White/Blue board sweeper that had card drawing mixed in, and a powerful counterspell that cost ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg). So those trappings were all in place at the beginning.
 
 Additionally, design included some of the more flavorful control-oriented creatures like [Court Hussar](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Court+Hussar), [Grand Arbiter Augustin IV](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Arbiter+Augustin+IV), and [Minister of Impediments](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minister+of+Impediments) (check out [Matt Cavotta's article this week](https://web.archive.org/web/20060505000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc37) for a wonderful explanation of how Azorius' creatures execute the law). And, of course, there were a bunch of little fliers that filled out the guild—a great mechanical fit, since white and blue are the top two flying colors in the game.
 
@@ -134,7 +134,7 @@ Granted, the set contains the most important piece for that deck's success: [Hal
 
 Understand that none of this was done to make people unhappy, or to give long-time fans of control decks “what for.” It was just a matter of not being able to afford the redundancy that additional versions of a lot of quintessential control cards would create. A second good Wrath would put too much pressure on creature decks. A third two-mana counter would give permission decks critical mass. Another creature on par with Meloku is practically out of the question.
 
-We almost printed the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) counterspell, though; it wasn't even the archetypal White/Blue control deck that killed it. No, we couldn't make the card because of how insane it was with [Sunforger](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger). I'm not going to tell you what the card did, because I want to print it the next time we do a gold set, but suffice to say that it was powerful enough that the somewhat-clunky White/Red hammer reached new levels with it. It greatly saddened me and many others on the team to see the card become [Swift Silence](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swift+Silence) (with a five-mana price tag keeping it safely out of [Sunforger](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger) decks). I guess it shouldn't have surprised me, though; I remember the day we finalized the numbers on [Sunforger](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger) and Brian Schneider said, “This card is going to prevent us from making stuff we want to make in the next two years.” He was right.
+We almost printed the ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) counterspell, though; it wasn't even the archetypal White/Blue control deck that killed it. No, we couldn't make the card because of how insane it was with [Sunforger](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger). I'm not going to tell you what the card did, because I want to print it the next time we do a gold set, but suffice to say that it was powerful enough that the somewhat-clunky White/Red hammer reached new levels with it. It greatly saddened me and many others on the team to see the card become [Swift Silence](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swift+Silence) (with a five-mana price tag keeping it safely out of [Sunforger](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger) decks). I guess it shouldn't have surprised me, though; I remember the day we finalized the numbers on [Sunforger](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger) and Brian Schneider said, “This card is going to prevent us from making stuff we want to make in the next two years.” He was right.
 
  
 

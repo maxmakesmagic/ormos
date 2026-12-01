@@ -123,7 +123,7 @@ render_recovery: []
 
 ![Spawnsire of Ulamog](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spawnsire+of+Ulamog)
 
-**[Spawnsire of Ulamog](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnsire+of+Ulamog)** – *Rise of the Eldrazi* rare. [Spawnsire of Ulamog](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnsire+of+Ulamog) is the first card in **Magic** history to have an activation cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif). It's also (in a casual game) the only card that can put a theoretically unbounded number of creatures into play without any help!
+**[Spawnsire of Ulamog](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnsire+of+Ulamog)** – *Rise of the Eldrazi* rare. [Spawnsire of Ulamog](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnsire+of+Ulamog) is the first card in **Magic** history to have an activation cost of ![2 generic mana](/assets/mana/colorless2.svg)![0 generic mana](/assets/mana/colorless0.svg). It's also (in a casual game) the only card that can put a theoretically unbounded number of creatures into play without any help!
 
 ![Gideon Jura](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gideon+Jura)
 

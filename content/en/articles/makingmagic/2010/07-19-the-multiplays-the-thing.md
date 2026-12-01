@@ -94,7 +94,7 @@ Card #1
 ![](https://i.ormos.uk/4e/12/4e12ec72f28d0e4546b0c75d0e37a2a8a35919beb75e85a16f4ae5f092db6ebd.jpg)  
 
 > **Divination**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Sorcery  
 >  Draw two cards.
 
@@ -103,7 +103,7 @@ Okay, what do we do to this card to make it more multiplayer friendly?
 Click here to see the answer.
 
 > **Divination (multiplayer version)**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Sorcery  
 >  Target player draws two cards.
 
@@ -120,7 +120,7 @@ Card #2
 ![](https://i.ormos.uk/bd/6e/bd6ed7b6f85b0af365a4e5b7f3ec354acafb3ad7be8010a652e942542e8db09d.jpg)  
 
 > **Day of Judgment**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 >  Sorcery  
 >  Destroy all creatures.
 
@@ -129,7 +129,7 @@ What can you change about this card to make it better for multiplayer play?
 Click here to see the answer.
 
 > **Day of Judgment**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 >  Sorcery  
 >  Destroy all creatures.
 
@@ -144,7 +144,7 @@ Card #3
 ![](https://i.ormos.uk/37/1e/371e1e8974984e6631ea6d61181be3f9fb4bad774dd90b539a56cf946afc4b01.jpg)  
 
 > **Apply Knowledge**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Instant  
 >  Draw a card for each spell you cast this turn.
 
@@ -153,7 +153,7 @@ What can you do to make this more multiplayer friendly?
 Click here to see the answer.
 
 > **Apply Knowledge (multiplayer version)**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Instant  
 >  Draw a card for each spell cast this turn.
 
@@ -164,7 +164,7 @@ Card #4
 ![](https://i.ormos.uk/0a/28/0a28cc2b426ceabe8b494e67d56dc0ad32631cd17161be09a3a85991ab1f5394.jpg)  
 
 > **Mind Rot**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
 >  Sorcery  
 >  Target opponent discards two cards.
 
@@ -173,7 +173,7 @@ What could you do to this card to make it more multiplayer friendly?
 Click here to see the answer.
 
 > **Mind Rot (multiplayer version)**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
 >  Sorcery  
 >  All opponents discard two cards.
 
@@ -190,7 +190,7 @@ Card #5
 ![](https://i.ormos.uk/8f/2b/8f2bd7043de0e8c7d9c918082b00a85ad0238fa693a4986d32c14ba17550ba89.jpg)  
 
 > **Congregate**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
 >  Instant  
 >  Target player gains 2 life for each creature on the battlefield.
 
@@ -201,7 +201,7 @@ Wait, you say. Wasn't this card designed to be for multiplayer play? It was, but
 Click here to see the answer.
 
 > **Congregate (improved multiplayer version)**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
 >  Instant  
 >  Target player gains 2 life for each creature on the battlefield controlled by another target player.
 
@@ -218,7 +218,7 @@ Card #6
 ![](https://i.ormos.uk/b3/d7/b3d7d25271f0d2acf77d65c776aaaf909924c7ea28da0c117c44376faf946ce7.jpg)  
 
 > **Blow 'Em Up**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Sorcery  
 >  Destroy two nonblack creatures.
 
@@ -227,7 +227,7 @@ Here's a card that hasn't quite existed before (although [Reckless Spite](https:
 Click here to see the answer.
 
 > **Blow 'Em Up (multiplayer version)**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Sorcery  
 >  Destroy four nonblack creatures.
 
@@ -240,7 +240,7 @@ Card #7
 ![](https://i.ormos.uk/a7/23/a723a8d96855d28dbb017b732630a470e03d808837b0550d819004743adfabb6.jpg)  
 
 > **Rot Away**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![Green mana](/assets/mana/green.svg)  
 >  Instant  
 >  Destroy target artifact or enchantment. You lose life equal to its converted mana cost.
 
@@ -249,7 +249,7 @@ What do we do to make this more multiplayer friendly?
 Click here to see the answer.
 
 > **Rot Away (multiplayer version)**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![Green mana](/assets/mana/green.svg)  
 >  Instant  
 >  Destroy target artifact or enchantment. Target opponent gains life equal to its converted mana cost.
 
@@ -262,18 +262,18 @@ Card #8
 ![](https://i.ormos.uk/99/79/9979400b5bf1e2ae899b6cd17bc58927262a317fd9d8dc1509b9231f107cf65e.jpg)  
 
 > **Magical Experience**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Enchantment  
->  Whenever you cast a spell, you may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif). If you do, draw a card.
+>  Whenever you cast a spell, you may pay ![2 generic mana](/assets/mana/colorless2.svg). If you do, draw a card.
 
 What do you do with this card?
 
 Click here to see the answer.
 
 > **Magical Experience (multiplayer version)**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Enchantment  
->  Whenever a player casts a spell, that player may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif). If that player does, he or she draws a card.
+>  Whenever a player casts a spell, that player may pay ![2 generic mana](/assets/mana/colorless2.svg). If that player does, he or she draws a card.
 
 **Magic** historians will realize that I've changed the card into *Odyssey*'s [Unifying Theory](https://web.archive.org/web/20100719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unifying+Theory). Why the change? Because I've turned the card from a card that attracts attacks to one that discourages them. The original card helped only you, thus it was a threat. The changed version helps everyone so instead of making people worried it makes them happy.
 
@@ -284,7 +284,7 @@ Card #9
 ![](https://i.ormos.uk/8f/51/8f51eddbe5b9897b81a2759381b75549aedaf78671a56565fdade8ba0bc2818e.jpg)  
 
 > **Big Beastie**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
 >  Creature – Beast  
 >  Shroud, trample  
 >  6/6
@@ -294,7 +294,7 @@ Let's try a French vanilla creature (Ramp;D-speak for a creature with only basic
 Click here to see the answer.
 
 > **Big Beastie (multiplayer version)**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless8.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![8 generic mana](/assets/mana/colorless8.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
 >  Creature – Beast  
 >  Shroud, Trample  
 >  12/12
@@ -308,7 +308,7 @@ Card #10
 ![](https://i.ormos.uk/19/31/19316e91129131c0fb4913a80470df2401cf7085bcfee1d18a36cc3ad1e3da40.jpg)  
 
 > **Lava Axe**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)  
 >  Sorcery  
 > [Lava Axe](https://web.archive.org/web/20100719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe) deals 5 damage to target player.
 
@@ -317,7 +317,7 @@ What tweak do you make to this card?
 Click here to see the answer.
 
 > **Lava Axe (multiplayer version)**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![6 generic mana](/assets/mana/colorless6.svg)![Red mana](/assets/mana/red.svg)  
 >  Sorcery  
 > [Lava Axe](https://web.archive.org/web/20100719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe) deals 5 damage to each opponent.
 
@@ -330,7 +330,7 @@ The simple answer is to do a tweak I talked about above. Turn one opponent into 
 Click here to see the answer.
 
 > **Soothing Balm (multiplayer version)**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
 >  Instant  
 >  Target player gains 5 life.
 

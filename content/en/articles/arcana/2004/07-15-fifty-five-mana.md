@@ -53,13 +53,13 @@ archive_source:
   sha256: 9f3fd6eeaa82869b29531c5acadfc2ca236005defe0c30a298a69d2f4cb48320
 render_recovery: []
 ---
-Back when [Aladdin's Lamp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aladdin%27s+Lamp) was originally printed in *Arabian Nights*, "10" could not be typeset into one mana symbol. Instead, it was printed as ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif).
+Back when [Aladdin's Lamp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aladdin%27s+Lamp) was originally printed in *Arabian Nights*, "10" could not be typeset into one mana symbol. Instead, it was printed as ![5 generic mana](/assets/mana/colorless5.svg)![5 generic mana](/assets/mana/colorless5.svg).
 
  
 
 ![Aladdins Lamp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aladdins+Lamp)
 
-When the Lamp was later reprinted in *Revised* and *Fourth Edition*, the newer ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif) mana symbol was used.
+When the Lamp was later reprinted in *Revised* and *Fourth Edition*, the newer ![1 generic mana](/assets/mana/colorless1.svg)![0 generic mana](/assets/mana/colorless0.svg) mana symbol was used.
 
 ![Aladdins Lamp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aladdins+Lamp)
 

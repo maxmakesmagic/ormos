@@ -100,7 +100,7 @@ There is a cycle of artifacts from *Tempest* I'm rather fond of: [the medallions
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf161_5Cards1.jpg)  
 
-Each one reduces the cost of the appropriate color of spells for you, and they work in tandem to make multicolored spells even easier. There have been many subsequent takes on mana reduction, but the most recent one appears in *Innistrad*: Heartless Summoning. All your creatures cost a whopping ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) less to cast with the "detriment" of making all your creatures weaker by -1/-1. Flavorfully, you're ripping creatures through the Æther faster, but damaging them in the process.
+Each one reduces the cost of the appropriate color of spells for you, and they work in tandem to make multicolored spells even easier. There have been many subsequent takes on mana reduction, but the most recent one appears in *Innistrad*: Heartless Summoning. All your creatures cost a whopping ![2 generic mana](/assets/mana/colorless2.svg) less to cast with the "detriment" of making all your creatures weaker by -1/-1. Flavorfully, you're ripping creatures through the Æther faster, but damaging them in the process.
 
 This might seem like a bad thing to do, but sometimes it's a welcomed *feature*. You can see where this is going.
 
@@ -159,7 +159,7 @@ The aforementioned Heartless Summoning does a few things for us:
 > *   [Dryad Arbor](https://web.archive.org/web/20110920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Arbor), [Sylvan Ranger](https://web.archive.org/web/20110920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Ranger), and [Viridian Emissary](https://web.archive.org/web/20110920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Emissary) hop to the graveyard posthaste.
 > *   An early Bloodgift Demon or Reaper from the Abyss is deliciously devastating as well.
 > *   Just a single mana for [Auramancer](https://web.archive.org/web/20110920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer) or [Yavimaya Granger](https://web.archive.org/web/20110920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Granger) is sweet too.
-> *   We can cast a kicked [Citanul Woodreaders](https://web.archive.org/web/20110920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Citanul+Woodreaders) for just ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)!
+> *   We can cast a kicked [Citanul Woodreaders](https://web.archive.org/web/20110920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Citanul+Woodreaders) for just ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)!
 
 ![](https://i.ormos.uk/40/27/4027e2c6c486ba6812fd7cb0d09d84f03f0df3edee1326ed8995941ff7865e04.jpg)  
 

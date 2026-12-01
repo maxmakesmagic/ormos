@@ -113,7 +113,7 @@ All seemed well for a time ....
 
 ### "Carnage" Gets Devoured
 
-Carnage existed for months as Jund's mechanic, but over times we grew less happy with it. Similar to prey, we liked some of the cards but wanted to lower the numbers, partly because some of the designs were weak and partly because having lots of triggered abilities going off all the time lead to overly complex games. An example of a card we weren't thrilled with was the predecessor to what eventually became Thunder-Trash Elder. This was a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) 3/2 that read:
+Carnage existed for months as Jund's mechanic, but over times we grew less happy with it. Similar to prey, we liked some of the cards but wanted to lower the numbers, partly because some of the designs were weak and partly because having lots of triggered abilities going off all the time lead to overly complex games. An example of a card we weren't thrilled with was the predecessor to what eventually became Thunder-Trash Elder. This was a ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg) 3/2 that read:
 
 > CARDNAME does not untap during your untap step.  
 >  Carnage – Whenever another creature goes to the graveyard from play you may untap CARDNAME.
@@ -144,7 +144,7 @@ Additionally, we started to play Future Future League Standard with *Shards of A
 >  KEN 1/16: \[DELETED – SPOILER\]  
 >  KEN 2/13: Want to try 2GG, on the grounds that this is the most fun card in the set.
 
-(We never tried ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), but I'm pretty sure that turn-three devouring a [Llanowar Elves](https://web.archive.org/web/20081205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) to make a 6/6 [Mycoloth](https://web.archive.org/web/20081205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycoloth) would have been too much)
+(We never tried ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg), but I'm pretty sure that turn-three devouring a [Llanowar Elves](https://web.archive.org/web/20081205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) to make a 6/6 [Mycoloth](https://web.archive.org/web/20081205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycoloth) would have been too much)
 
 Comments like Ken's can go a long way in affecting a set, and this time they did. Eventually it was decided to bring back devour and kill the ability word carnage. But as we did when we first killed devour, we kept a lot of the carnage guys we liked, just without the word—cards like [Deathgreeter](https://web.archive.org/web/20081205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathgreeter), [Hissing Iguanar](https://web.archive.org/web/20081205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hissing+Iguanar), and [Algae Gharial](https://web.archive.org/web/20081205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Algae+Gharial).
 

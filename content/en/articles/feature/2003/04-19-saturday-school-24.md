@@ -231,7 +231,7 @@ However, if you do manage to get an Avatar into the graveyard - for example, by 
 
 **A:** Death Pit Offering comes into play, it doesn't matter if you don't have any creatures. As Death Pit Offering comes into play, you're asked to sacrifice all the creatures you have. There are none, so nothing is sacrificed. The sacrifice is not a cost or requirement to put it into play, it's a detrimental side-effect that happens when Death Pit Offering comes into play. 
 
-**Q:** I play a spell and my opponent casts **[Force Spike](https://web.archive.org/web/20030419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike)**. If I pay the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), can my opponent play another Force Spike, or does my spell resolve? What is the window for countering spells?
+**Q:** I play a spell and my opponent casts **[Force Spike](https://web.archive.org/web/20030419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike)**. If I pay the ![1 generic mana](/assets/mana/colorless1.svg), can my opponent play another Force Spike, or does my spell resolve? What is the window for countering spells?
 
 **A:** Your opponent may play another Force Spike. After a spell has resolved, players receive priority to play more spells and abilities. The top spell on the stack only resolves when both players pass priority in succession without doing anything. There is no “window” for countering spells, unlike older version of the rules. A spell can be countered any time before it resolves.
 

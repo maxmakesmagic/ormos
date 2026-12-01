@@ -72,7 +72,7 @@ Card advantage? Tempo advantage? Life advantage? Those categories have *nothing*
 
 Of course, it's never really that easy. To get such a dramatic, powerful, and, well, truly *game-ending* effect, you have to jump through some hoops. Usually blazing hoops made from piranha teeth that have winged cobras circling above.
 
-In this case, you just have to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) and wait until your upkeep.
+In this case, you just have to pay ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) and wait until your upkeep.
 
 ...and have 200 or more cards in your library.
 

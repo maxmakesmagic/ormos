@@ -122,7 +122,7 @@ Cave Bear (common)
 
 KEN: Cave Bear is back for Challenge #5.
 
-GTH: Evolve's power is high, and should probably be brought down a bit. The idea is fun, though, and the ones that felt the best to me were the three- and four-mana 2/2s. This guy was fun to smash as a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) 4/4 the first few times, but it was feeling too easy after then.
+GTH: Evolve's power is high, and should probably be brought down a bit. The idea is fun, though, and the ones that felt the best to me were the three- and four-mana 2/2s. This guy was fun to smash as a ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg) 4/4 the first few times, but it was feeling too easy after then.
 
 TML: This is simple and elegant. A fine card, Intro Pack or no.
 
@@ -151,7 +151,7 @@ Eohippus (uncommon)
 
 KEN: You've solved my previous critique when this guy was 0/1—it required two math operations instead of one to calculate its P/T. You made it better, and Woah Nelly what a smasher!
 
-Mark Rosewater designed [Scythe Tiger](https://web.archive.org/web/20110209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scythe+Tiger). I designed [Wild Nacatl](https://web.archive.org/web/20110209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl). I guess it's only fair if every designer gets to create a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) 3-power creature.
+Mark Rosewater designed [Scythe Tiger](https://web.archive.org/web/20110209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scythe+Tiger). I designed [Wild Nacatl](https://web.archive.org/web/20110209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl). I guess it's only fair if every designer gets to create a ![Green mana](/assets/mana/green.svg) 3-power creature.
 
 I'm not one to nerf green creatures that attack and block, but what you're asking for here is no jokes.
 
@@ -498,7 +498,7 @@ Regarding reprints, playtesting revealed the need of a cheap burn spell, but Epo
 
 Many thanks to everyone who contributed!
 
-KEN: This deck was overpowered in the playtest. Now, overpowered = fun for most of **Magic**'s audience, but this Intro Pack missed the mark by a rather big margin. More than half the time my opponent took more than 10 damage on a Starving Deinonychus turn. If the rares weren't killing them, the raw efficiency of Eohippus and Cave Bear ensured my opponent could never outcurve me. On top of that, there's red's best Standard card [Lightning Bolt](https://web.archive.org/web/20110209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) x2. Rounding out the burn suite is ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)[Terminate](https://web.archive.org/web/20110209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) and a Blaze. Is this the all first-pick Intro Pack?
+KEN: This deck was overpowered in the playtest. Now, overpowered = fun for most of **Magic**'s audience, but this Intro Pack missed the mark by a rather big margin. More than half the time my opponent took more than 10 damage on a Starving Deinonychus turn. If the rares weren't killing them, the raw efficiency of Eohippus and Cave Bear ensured my opponent could never outcurve me. On top of that, there's red's best Standard card [Lightning Bolt](https://web.archive.org/web/20110209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) x2. Rounding out the burn suite is ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)[Terminate](https://web.archive.org/web/20110209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) and a Blaze. Is this the all first-pick Intro Pack?
 
 I don't believe we name decks with a card's name (Tooth and Claw).
 
@@ -513,9 +513,9 @@ Why go to such lengths to first make disgustingly bad cards, then include one in
 If you do it just right, a new player will take out a card and put in a card they like better from their booster pack. This is the behavior we want to teach players who purchase Intro Packs. Every day, new players take this first step in learning **Magic** deck-building.
 
 GTH: The evolve mechanic has some fun aspects. I really like stacking counters on my creatures, and the focus was strong enough that I never forgot to do so. Dreams of a pile of counters covering the entire card are possible. Dinosaurs and Mammoths are very fun to play out, and I could get into the "Tooth and Claw" feel.  
- During play it quickly became apparent that the pile of counters will probably never happen, because my army of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) 3/3, ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) 3/3, and ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) 3/3 (plus a 3/1 dork) would end the game fast. There were few decisions to make piloting the deck. You always make your creatures bigger. One time I contemplated burning a blocker or dropping another creature in order to make everyone big enough to not care.
+ During play it quickly became apparent that the pile of counters will probably never happen, because my army of ![Green mana](/assets/mana/green.svg) 3/3, ![Red mana](/assets/mana/red.svg) 3/3, and ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg) 3/3 (plus a 3/1 dork) would end the game fast. There were few decisions to make piloting the deck. You always make your creatures bigger. One time I contemplated burning a blocker or dropping another creature in order to make everyone big enough to not care.
 
-I liked the power level of evolve best in the area of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) 2/2 evolve. The one-mana creatures, while exciting, just rush out too fast to enjoy building up. I think with the right cards this mechanic could be done.
+I liked the power level of evolve best in the area of ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg) 2/2 evolve. The one-mana creatures, while exciting, just rush out too fast to enjoy building up. I think with the right cards this mechanic could be done.
 
 TML: Ethan, you made by far the best Intro Pack of the four. You had two vanillas, you had lots of simple cards, the mechanic was grokkable, and the deck played like the same baseline **Magic** that I want new **Magic** players to expect.
 

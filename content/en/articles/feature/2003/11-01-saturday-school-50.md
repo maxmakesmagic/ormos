@@ -161,7 +161,7 @@ So, you keep the mana in your pool until Armageddon has resolved, and then use i
 
  **Q:** If I were to imprint the **[Deranged Hermit](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deranged+Hermit)** with the **[Soul Foundry](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Foundry)**, what if anything, would I pay for the echo cost? 
 
- **A:** Soul Foundry creates a token creature that's an exact copy of a Deranged Hermit, including its mana cost and abilities. You will have to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) during your upkeep, or sacrifice the token.
+ **A:** Soul Foundry creates a token creature that's an exact copy of a Deranged Hermit, including its mana cost and abilities. You will have to pay ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) during your upkeep, or sacrifice the token.
 
  **Q:** *Mirrodin* introduced a new text on basic lands, that is "Basic Land - Island" for example. If I use **[Mind Bend](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Bend)** to change that text "island" to "swamp" for instance, does it means that the island is going to produce black mana?
 

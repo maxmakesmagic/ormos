@@ -119,7 +119,7 @@ Okay, so you've procured a new Avatar or two from the Release Events; what are t
 
 ![](https://i.ormos.uk/a8/db/a8db56d3dee47dcb528d60bdbf87ef7e4f2fcac5e3a440cd5a5ce078a9f856a2.jpg)***Hell's Caretaker**  
  Hand +0, Life +4  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), Sacrifice a creature: Return target creature card from your graveyard to play.*
+![3 generic mana](/assets/mana/colorless3.svg), Sacrifice a creature: Return target creature card from your graveyard to play.*
 
 Your participation avatar embodies the flavor of this classic card originally printed in *Legends*, sacrificing one puny, insignificant creature for some threatening monster that can dominate the board or make short work of your opponent's life total. While the actual **Magic** card forces you to make that decision during your upkeep, the Avatar frees you from the bounds of a particular phase and gives you the option of swapping critters at the most opportune time. The most obvious would be when one of your creatures takes lethal damage in combat or becomes targeted by creature removal. You can also use the ability after you send all your creatures to attack but need to make sure you have some blockers available, swapping your tapped attackers for untapped blockers from the graveyard. Don't forget about trickiness like reanimating [Mystic Snake](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) while a spell is on the stack you don't want to see, or downright silliness with [Fecundity](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity).
 

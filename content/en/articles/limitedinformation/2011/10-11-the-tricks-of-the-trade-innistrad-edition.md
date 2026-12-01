@@ -164,7 +164,7 @@ Will you always be able to play around [Smite the Monstrous](https://web.archive
 
 Of course not.
 
-But if your opponent has ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) available and you have the choice between casting a 3/2 flier or a 4/4, then do yourself a favor and cast the 3/2 flier rather than let your opponent kill your bigger creature on the spot.
+But if your opponent has ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg) available and you have the choice between casting a 3/2 flier or a 4/4, then do yourself a favor and cast the 3/2 flier rather than let your opponent kill your bigger creature on the spot.
 
 Blue
 
@@ -176,13 +176,13 @@ Blue only has a single nonrare combat trick: [Hysterical Blindness](https://web.
 
   
 
-Blue is known for being one of the trickier colors, but in *Innistrad* Limited, you don't have all that much to worry about if your opponent has passed the turn to you with blue mana open. Yes, there are a few counterspells (you would do well to respect the possibility of Lost in Mist anytime your opponent passes the turn to you with ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) open), but this time around blue has no instant-speed bounce spells, no way to tap creatures at instant speed (other than a [Feeling of Dread](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread) in the graveyard, and you'll see that coming), and no removal spells.
+Blue is known for being one of the trickier colors, but in *Innistrad* Limited, you don't have all that much to worry about if your opponent has passed the turn to you with blue mana open. Yes, there are a few counterspells (you would do well to respect the possibility of Lost in Mist anytime your opponent passes the turn to you with ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) open), but this time around blue has no instant-speed bounce spells, no way to tap creatures at instant speed (other than a [Feeling of Dread](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread) in the graveyard, and you'll see that coming), and no removal spells.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frightful+Delusion)](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frightful+Delusion)
 
   
 
-While you shouldn't jump through any hoops to play around [Frightful Delusion](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frightful+Delusion) if you haven't already seen your opponent cast one, if it seems like your opponent has gone out of his or her way to leave up ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), and you have a reasonable spell to cast that will leave you with an extra mana left over, then you might as well respect the possibility that your opponent has [Frightful Delusion](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frightful+Delusion)s rather than watch one of your best spells get countered and another card hit the bin besides.
+While you shouldn't jump through any hoops to play around [Frightful Delusion](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frightful+Delusion) if you haven't already seen your opponent cast one, if it seems like your opponent has gone out of his or her way to leave up ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg), and you have a reasonable spell to cast that will leave you with an extra mana left over, then you might as well respect the possibility that your opponent has [Frightful Delusion](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frightful+Delusion)s rather than watch one of your best spells get countered and another card hit the bin besides.
 
 ![](http://media.wizards.com/images/magic/daily/li/li164_hysterical.jpg)  
 

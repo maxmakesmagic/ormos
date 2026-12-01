@@ -116,7 +116,7 @@ Click here to see Deity of Scars.
 
 I’ll answer a few questions about this card.
 
-#1. The rules for regeneration do allow you to activate the regeneration shield whenever you wish. This means that for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black-green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black-green.gif) you are able to turn the creature into a 7/7 whenever you wish.
+#1. The rules for regeneration do allow you to activate the regeneration shield whenever you wish. This means that for ![Black or green mana](/assets/mana/black-green.svg)![Black or green mana](/assets/mana/black-green.svg) you are able to turn the creature into a 7/7 whenever you wish.
 
 #2. Five mana for a 7/7 (even if all of that mana is colored) is definitely an aggressive costing.
 

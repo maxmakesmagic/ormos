@@ -97,7 +97,7 @@ As dangerous as Zendikar can be, there are ample rewards for those who brave its
 ... So, I'll be honest, the first time I read Luminarch Ascension, here's what I saw:
 
 > Blah blah blah blah blah blah blah blah, blah blah blah blah blah blah blah blah blah blah. *(Blah blah blah blah blah.)*  
-> **![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): Put a 4/4 white Angel creature token with flying onto the battlefield.** Blah blah blah blah blah blah blah blah.
+> **![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg): Put a 4/4 white Angel creature token with flying onto the battlefield.** Blah blah blah blah blah blah blah blah.
 
 *There's got to be a catch,* I thought, *because that sounds crazy.*
 
@@ -141,7 +141,7 @@ Once you've gotten to the end of your quest, you'll want to stay there. You can 
 
 ### Legion
 
-So you've achieved your goal and are poised to reap the rewards: an all-you-can-summon buffet of two-mana 4/4 Angels. That really is its own reward—when every ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) you can muster turns into a 4/4 flyer, your opponents are in serious trouble.
+So you've achieved your goal and are poised to reap the rewards: an all-you-can-summon buffet of two-mana 4/4 Angels. That really is its own reward—when every ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg) you can muster turns into a 4/4 flyer, your opponents are in serious trouble.
 
 But if you want to build a deck to take advantage of it, that ready source of creatures can do some crazy things. [Angelic Chorus](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Chorus) will gain you a lot of life, no matter what subsequently happens to your Angels. [Death Match](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Match), back in the white-black pair-up, could easily allow you to wipe the board, and [Pandemonium](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pandemonium) could be even sicker (though also riskier). [Aura Shards](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aura+Shards) deals with pesky artifacts and enchantments. [Juniper Order Ranger](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juniper+Order+Ranger) gets huge, while making your Angels 5/5s. [In the Web of War](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+the+Web+of+War) is a weird way to make 6/4s with haste. And [Kavu Lair](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Lair) is awesome, drawing you a card every time you make an Angel; the only danger is running out of cards! And there's always [Wheel of Sun and Moon](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Sun+and+Moon) for that ....
 

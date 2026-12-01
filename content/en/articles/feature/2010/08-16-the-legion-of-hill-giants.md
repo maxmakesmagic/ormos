@@ -61,7 +61,7 @@ archive_source:
   sha256: 3fcfc55513d9b6253b57961a1ab5354c967ab7c495786508bb327fa47c2d4804
 render_recovery: []
 ---
-Since the dawn of **Magic**, the term for a vanilla 3/3 that costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) has been "[Hill Giant](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant)."
+Since the dawn of **Magic**, the term for a vanilla 3/3 that costs ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg) has been "[Hill Giant](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant)."
 
 ![Hill Giant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hill+Giant)
 

@@ -115,7 +115,7 @@ Last week's question:
 
 New question:
 
-*What artifact's casting cost was originally printed as ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)?*
+*What artifact's casting cost was originally printed as ![5 generic mana](/assets/mana/colorless5.svg)![5 generic mana](/assets/mana/colorless5.svg)?*
 
 (Please do not e-mail me the answers. The correct answer will be posted in next week's column.)
 

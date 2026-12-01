@@ -98,7 +98,7 @@ If we took all of the multiplayer decks in the world and smooshed them togetherâ
 *   She's a member of a very popular tribe (clerics);
 *   She gains life (which appeals to many group players);
 *   The life gain is automatic and based on a very common occurrence; and
-*   You get all of this and a 1/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), which makes her cheap, too.
+*   You get all of this and a 1/1 for ![White mana](/assets/mana/white.svg), which makes her cheap, too.
 
 Add in her lovely artwork, and the fact that white mages who date back to *Exodus* also generally have access to board-clearing bombs like [Cataclysm](https://web.archive.org/web/20040504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cataclysm) and [Wrath of God](https://web.archive.org/web/20040504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), and you can see the appeal this creature would have to many white decks.
 

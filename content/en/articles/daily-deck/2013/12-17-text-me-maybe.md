@@ -93,7 +93,7 @@ If the name of a card changes, the new name would be shown in blue text since it
 
   
 
-The only time we would change the mana cost of a card is with an X spell on the stack. I could see a future where a [Mistcutter Hydra](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistcutter+Hydra) on the stack with an X of five shows "![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)", with the "5" in a blue font color within the colorless mana symbol. 
+The only time we would change the mana cost of a card is with an X spell on the stack. I could see a future where a [Mistcutter Hydra](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistcutter+Hydra) on the stack with an X of five shows "![5 generic mana](/assets/mana/colorless5.svg)![Green mana](/assets/mana/green.svg)", with the "5" in a blue font color within the colorless mana symbol. 
 
   
 
@@ -121,13 +121,13 @@ This tends to work for the current level of blue text in the game, but as we sta
 2.  **Counters:** Another line that would only appear in the right-click context menu. It simply lists the number and types of each counter on the card. While it's rare that a permanent will have a doom counter next to a dream counter, it's currently difficult to tell the difference between the two on the Wide Beta client.
 3.  **Keywords, simple static abilities, etc.:** This is where the bulk of the information you're used to seeing in blue text would be shown. It includes keywords (like "flying") and simple static abilities (like "can't be blocked by red creatures"), each separated by a comma.
 4.  **Complex static abilities:** Since paragraph #3 is a stack of abilities separated by commas, abilities that actually have a comma in them need to be split out into their own paragraphs. (For example: "When this creature becomes the target of a spell or ability, sacrifice it.")
-5.  **Activated abilities:** Lastly, all gained activated abilities are listed. If you enchant a creature with [Dragon Mantle](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle), this is where "![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): This creature gets +1/+0 until end of turn" would appear. This would be new functionality that the Wide Beta client doesn't currently do.
+5.  **Activated abilities:** Lastly, all gained activated abilities are listed. If you enchant a creature with [Dragon Mantle](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle), this is where "![Red mana](/assets/mana/red.svg): This creature gets +1/+0 until end of turn" would appear. This would be new functionality that the Wide Beta client doesn't currently do.
 
 If you put it all together, here's a crazy example of how an [Advocate of the Beast](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Advocate+of+the+Beast)'s text box might look if it gained a lot of abilities: 
 
-> X is 9, amplify 3, attacks each turn if able, can't block, echo ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), first strike, flying  
+> X is 9, amplify 3, attacks each turn if able, can't block, echo ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg), first strike, flying  
 >  When this creature becomes the target of a spell or ability, sacrifice it.  
-> ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): This creature deals 1 damage to target creature or player.  
+> ![Tap](/assets/mana/tap.svg): This creature deals 1 damage to target creature or player.  
 >  At the beginning of your end step, put a +1/+1 counter on target Beast creature you control.
 
 Ample Examples

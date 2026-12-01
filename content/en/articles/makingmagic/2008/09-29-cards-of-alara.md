@@ -222,7 +222,7 @@ Originally this card turned all your creatures into [Khabál Ghoul](https://web.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Minion+Reflector)](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minion+Reflector)
 
-Originally this card cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless7.gif) and made the copy for free. A little broken, but man was it fun. You can tell this is a Rosewater design due to its combination of copying things and making tokens—a strong theme through not just all of **Magic** but my *Shards of Alara* contributions in particular.
+Originally this card cost ![7 generic mana](/assets/mana/colorless7.svg) and made the copy for free. A little broken, but man was it fun. You can tell this is a Rosewater design due to its combination of copying things and making tokens—a strong theme through not just all of **Magic** but my *Shards of Alara* contributions in particular.
 
 **[Ooze Garden](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ooze+Garden)**
 

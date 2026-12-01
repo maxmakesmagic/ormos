@@ -83,7 +83,7 @@ render_recovery: []
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1996_World_Champion.jpg)
 
-**1996 World Champion** – One-of-a-kind rare. Although it's not in Gatherer, there is a card named 1996 World Champion. Given away to that year's winner, Tom Chanpheng, it has shroud and power/toughness equal to target opponent's life. And although it costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to cast, it can be tutored for at instant speed for no mana and a discarded hand.
+**1996 World Champion** – One-of-a-kind rare. Although it's not in Gatherer, there is a card named 1996 World Champion. Given away to that year's winner, Tom Chanpheng, it has shroud and power/toughness equal to target opponent's life. And although it costs ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg) to cast, it can be tutored for at instant speed for no mana and a discarded hand.
 
 ![Talruum Champion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talruum+Champion)
 

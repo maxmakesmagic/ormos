@@ -171,7 +171,7 @@ While I don't want to give everything away, I'm all about the tease. Here are so
 **All Sorts of Cool Cards –** Yes, it's time for the patented Rosewater partial information tease. Without further ado, some cards you'll see in *Lorwyn*.
 
 *   the next evolution of a popular cycle from *Mirage*
-*   a 10/2 creature for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) (okay, there might be another cost)
+*   a 10/2 creature for ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg) (okay, there might be another cost)
 *   a green enchantment that can keep the 10/2 from hurting you
 *   a cycle of creatures that lets you use a resource first seen in *Unglued*
 *   a card that makes all your Treefolk indestructible (I know you already know it; it's still cool)

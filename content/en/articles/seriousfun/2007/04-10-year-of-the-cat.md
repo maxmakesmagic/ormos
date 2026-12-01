@@ -123,7 +123,7 @@ Seriously, though, this is a pretty awesome card, and kudos to Wizards for print
 > Sincerely,  
 >  The Big Mucky-Mucks at Wizards
 
-All right, all right! And the truth is that Seht's Tiger is a *very good* card (particularly in multiplayer). For ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) it's got a pretty solid body at 3/3, and the whole "flash" thing is awesome. But the danger of Seht[\*](#footnote1) is that beginning players who do not understand the rules may think it is a Swiss Army Knife of protection spells.... Whereas actually, it's a beautifully crafted dagger. It can do some things very, *very* well. 
+All right, all right! And the truth is that Seht's Tiger is a *very good* card (particularly in multiplayer). For ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) it's got a pretty solid body at 3/3, and the whole "flash" thing is awesome. But the danger of Seht[\*](#footnote1) is that beginning players who do not understand the rules may think it is a Swiss Army Knife of protection spells.... Whereas actually, it's a beautifully crafted dagger. It can do some things very, *very* well. 
 
 So let's talk about the things that Seht's Tiger *can* do!
 
@@ -150,7 +150,7 @@ So let's talk about the things that Seht's Tiger *can* do!
 
 (Oh, you may not think that last one is critical, but *you* try reading a lapbreaker like *Jonathan Strange and Mr. Norrell* without a bookmark. But yeah, I acknowledge that's probably not going to win you many games.)
 
-Still. What we have here is a solid catch-all combat trick. In the worst case, you've just spent ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) to get a 3/3 and fizzle a single spell from an opponent. But in the best case, you've just stopped some combo player cold by preventing them from targeting you in the turn they go off, *or* you've just foiled someone's all-in attack, *or* you've just frozen a last-ditch [Corrupt](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupt) to your head. 
+Still. What we have here is a solid catch-all combat trick. In the worst case, you've just spent ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) to get a 3/3 and fizzle a single spell from an opponent. But in the best case, you've just stopped some combo player cold by preventing them from targeting you in the turn they go off, *or* you've just foiled someone's all-in attack, *or* you've just frozen a last-ditch [Corrupt](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupt) to your head. 
 
 Gosh, that sure sounds like a good card. If only there was some cheap way to return it to your hand again, to be reused at your leisure... Something that was... I dunno, maybe catlike....
 

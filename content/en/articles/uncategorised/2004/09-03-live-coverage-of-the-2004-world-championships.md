@@ -162,7 +162,7 @@ In addition to our text coverage, **magicthegathering.com** is taking you inside
 
 プレイグラウンドを見渡すと、やや事故気味、もとい、とてもとても事故気味のFabiano。なんせ場に3マナと《ゴブリンの喧嘩屋/[Goblin Brawler](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Brawler)》しかいないのである。対して、浅原の陣容は実に豪華絢爛なのだった。
 
-**マナソース**：![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+**マナソース**：![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 **クリーチャー**：《バンシーの刃/[Banshee's Blade](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banshee%27s+Blade)》と《レオニンのボーラ/[Leonin Bola](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola)》を纏った《空狩人の若人/[Skyhunter Cub](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub)》＋《ロクソドンの神秘家/[Loxodon Mystic](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Mystic)》＋《オーリオックの風歩き/[Auriok Windwalker](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Windwalker)》
 
 さすがにここから勝負がひっくりかえるということもなく、まもなく浅原は見事に初戦を勝利で飾ることに。浅原はこのままマッチに2-1という成績で勝利して…この日を5勝1敗というすばらしい成績で終えることとなった。
@@ -314,8 +314,8 @@ Nicolai Herzog…沈没。
 
 ### Game 3
 
-**Peset**：![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
-**鍛冶**：![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)
+**Peset**：![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
+**鍛冶**：![White mana](/assets/mana/white.svg)![Red mana](/assets/mana/red.svg)
 
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog26.jpg)
 

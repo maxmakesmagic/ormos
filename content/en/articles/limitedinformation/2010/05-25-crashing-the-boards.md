@@ -158,7 +158,7 @@ I will generally look to take [Prey's Vengeance](https://web.archive.org/web/201
 
 While that effect is fine, you would often be better off trying to spend that time furthering your board so that you can continue to press your advantage.
 
-If you are behind on life, then you will either have to sit on [Survival Cache](https://web.archive.org/web/20100525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+Cache) until you get ahead, or blow it for a mere 4 life. Either way, you won't be getting much value out of your ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) sorcery.
+If you are behind on life, then you will either have to sit on [Survival Cache](https://web.archive.org/web/20100525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+Cache) until you get ahead, or blow it for a mere 4 life. Either way, you won't be getting much value out of your ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg) sorcery.
 
 ![](https://i.ormos.uk/8b/ba/8bba0908e5a1cbc71057e42b408c40d46f42227f904ea72b3109986d21559d56.jpg)  
 

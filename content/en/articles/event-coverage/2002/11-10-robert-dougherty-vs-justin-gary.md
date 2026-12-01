@@ -92,7 +92,7 @@ render_recovery:
 
 《陰謀団式療法/[Cabal Therapy](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)》で「自分の」《幻影のニショーバ/[Phantom Nishoba](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Nishoba)》をDiscardし、それを《死体発掘/[Exhume](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume)》。これは《対抗呪文/[Counterspell](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)》されてしまうも、続く《再活性/[Reanimate](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate)》が通る。
 
-しかし、《魔力の乱れ/[Force Spike](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike)》対策のためにマナプールにういていた![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)はマナバーンとなる。
+しかし、《魔力の乱れ/[Force Spike](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike)》対策のためにマナプールにういていた![1 generic mana](/assets/mana/colorless1.svg)はマナバーンとなる。
 
 ･･･ということは。
 
@@ -150,7 +150,7 @@ render_recovery:
 
 後手Doughertyは2ターン目に長考。
 
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)をたてたJustin Garyに対してセット《裏切り者の都/[City of Traitors](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors)》からの《ファイレクシアの抹殺者/[Phyrexian Negator](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Negator)》を展開するべきかどうかを悩んだのである。
+![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)をたてたJustin Garyに対してセット《裏切り者の都/[City of Traitors](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors)》からの《ファイレクシアの抹殺者/[Phyrexian Negator](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Negator)》を展開するべきかどうかを悩んだのである。
 
 結局、Doughertyはセット《沼/[Swamp](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)》でターンを終了し、このエンドステップにGaryは《蓄積した知識/[Accumulated Knowledge](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge)》X=1。そのまま迎えるメインステップに《破滅的な行為/[Pernicious Deed](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed)》をプレイした。
 

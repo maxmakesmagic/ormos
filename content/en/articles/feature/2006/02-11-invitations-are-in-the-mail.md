@@ -118,7 +118,7 @@ Last weekend saw the official release of *Guildpact*. If your local store was an
 
 **Q**: If you imprinted [Gigadrowse](https://web.archive.org/web/20060211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse) on [Isochron Scepter](https://web.archive.org/web/20060211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter), could you pay the replicate cost as many times as you had mana for to lock down your opponent? --Nevin R.
 
-**A**: Yes. Activating the Scepter will cost you ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), and when you play the copy the Scepter makes, you can spend ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) as many times as you'd like for extra replications.
+**A**: Yes. Activating the Scepter will cost you ![2 generic mana](/assets/mana/colorless2.svg), and when you play the copy the Scepter makes, you can spend ![Blue mana](/assets/mana/blue.svg) as many times as you'd like for extra replications.
 
 **Q**: I play a [Brain Freeze](https://web.archive.org/web/20060211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Freeze) with [Djinn Illuminatus](https://web.archive.org/web/20060211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Djinn+Illuminatus) in play. I've already played three spells before the Freeze. If I replicate it three times, would I mill twenty-one cards or forty-eight? --Jeremy H.
 
@@ -172,7 +172,7 @@ Last weekend saw the official release of *Guildpact*. If your local store was an
 
 **\*Extra\***: The key question is "does the creature have a toughness greater than 0?" As long as the creature has one or more toughness, then it's lethal damage that's killing the creature. (Remember, damage stays with the creature until the turn ends, but it doesn't change the creature's toughness.) If the creature has had its toughness reduced to zero or less, then any amount of damage on it doesn't matter because it’s a lack of toughness that's sending the critter to the graveyard.
 
-**Q**: If my opponents are playing with their hands revealed, can I activate [Nebuchadnezzar](https://web.archive.org/web/20060211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nebuchadnezzar) for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif) and force my opponent to discard any of his copies of the named card since his hand is already revealed? --Todd
+**Q**: If my opponents are playing with their hands revealed, can I activate [Nebuchadnezzar](https://web.archive.org/web/20060211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nebuchadnezzar) for ![0 generic mana](/assets/mana/colorless0.svg) and force my opponent to discard any of his copies of the named card since his hand is already revealed? --Todd
 
 **A**: Only cards revealed by [Nebuchadnezzar](https://web.archive.org/web/20060211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nebuchadnezzar)'s effect, not some other effect, would be discarded. You might know that your opponent is holding a given card, but unless [Nebuchadnezzar](https://web.archive.org/web/20060211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nebuchadnezzar) sees it for himself, that card isn't going anywhere.
 

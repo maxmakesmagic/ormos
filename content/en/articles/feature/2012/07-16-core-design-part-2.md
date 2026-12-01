@@ -333,7 +333,7 @@ The biggest design challenge red Planeswalkers do have is that red currently has
 > 
 > [KnightDelSol](http://www.twitter.com/KnightDelSol) @maro254 Why is there a new Merfolk lord at UU, but not a new Goblin lord at RR?
 
-**Magic** is not about everybody getting the same thing. In fact, one of the key things that makes **Magic** tick is that different colors purposefully get different things. That doesn't mean we'll never make a Goblin lord for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) but it does mean that getting a Merfolk lord for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) does not increase its chances.
+**Magic** is not about everybody getting the same thing. In fact, one of the key things that makes **Magic** tick is that different colors purposefully get different things. That doesn't mean we'll never make a Goblin lord for ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) but it does mean that getting a Merfolk lord for ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) does not increase its chances.
 
 > ![](https://i.ormos.uk/e0/d4/e0d44429b9619c587b8bebf6abf9e0f1cf7b5a7f22d9549d93c9811f3e69c5a1.jpg)
 > 

@@ -204,7 +204,7 @@ Consider a card like [Fated Intervention](https://web.archive.org/web/2014060900
 
 How do you think about [Fated Intervention](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fated+Intervention) straight up? I think of it as a two-for-one. You use one actual piece of cardboard (the [Fated Intervention](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fated+Intervention)) and you get two 3/3 creatures. A 3/3 creature can be a real thing that someone wants to play, and the fact that these are token creatures ("virtual cards") instead of "real" (cardboard) ones generally matters only when the opponent has something along the lines of a [Voyage's End](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyage%27s+End) (bounce spells kill tokens dead).
 
-This gets even more interesting (or at least complicated from a counting perspective) when someone attacks into a mage with ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) open.
+This gets even more interesting (or at least complicated from a counting perspective) when someone attacks into a mage with ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) open.
 
 Like...
 

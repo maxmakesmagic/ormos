@@ -128,17 +128,17 @@ First things first: [the Vanilla Test](https://web.archive.org/web/2014090300000
 
 We have that as a baseline no matter what.
 
-For Temur Charger, we also have a 3/1 for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif). This is pretty good! [Oreskos Swiftclaw](https://web.archive.org/web/20140903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Swiftclaw) has been playable in *Theros* block and *Magic 2015*, and Temur Charger should be as well. If you really need that extra point of toughness, you can always cast this Horse for its morph cost anyway.
+For Temur Charger, we also have a 3/1 for ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg). This is pretty good! [Oreskos Swiftclaw](https://web.archive.org/web/20140903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Swiftclaw) has been playable in *Theros* block and *Magic 2015*, and Temur Charger should be as well. If you really need that extra point of toughness, you can always cast this Horse for its morph cost anyway.
 
 To turn it face up, all we have to do is reveal a green card from our hand. This means zero mana invested, and it's a scary prospect for our opponent. The downside for us is that if we don't have a green card in hand, we simply can't turn it face up until we draw one. Additionally, revealing a card from our hand may affect how our opponent plays the game. Giving the opponent more information is never a good thing.
 
 As you can see, when Temur Charger is turned face up, you get to give a creature trample until end of turn. There will be some percentage of the time that you will simply target the Charger itself, but the really good stuff happens when you have other huge green creatures on the battlefield. When your opponent chump blocks with a random 1/1 on your 5/5, he or she has to live in fear of you having this morph on the table.
 
-This card is good all around. A 3/1 for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) is good, the morph cost is easy and cheap, and the trample is in the right color to take advantage of it.
+This card is good all around. A 3/1 for ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg) is good, the morph cost is easy and cheap, and the trample is in the right color to take advantage of it.
 
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_qunnogdyqv.png)
 
-Watcher of the Roost is a 2/1 flying creature for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif). This definitely passes the Vanilla Test, but it doesn't do it with flying colors or anything. The bonus you get from turning it face up is nice, but not ground shaking either. Incidental life gain is something I am always a fan of, but it's never super powerful.
+Watcher of the Roost is a 2/1 flying creature for ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg). This definitely passes the Vanilla Test, but it doesn't do it with flying colors or anything. The bonus you get from turning it face up is nice, but not ground shaking either. Incidental life gain is something I am always a fan of, but it's never super powerful.
 
 Depending on how aggressive this set is, I could see Watcher of the Roost holding a nice slot in a fast deck. It will see play either way, given that just casting it is fine and turning it face up is quite fine. Especially when you consider that there is no mana involved with turning it face up.
 

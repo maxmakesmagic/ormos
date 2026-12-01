@@ -99,7 +99,7 @@ Goblin
 
 Crazed Goblin – Goblin Warrior. 
 
-How did those two types get together on that crazy goblin? The world will never know. I have looked at [Crazed Goblin](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crazed+Goblin) in the past and thought to myself, “Why would I ever play this over a 1/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) Goblin with a positive ability?”
+How did those two types get together on that crazy goblin? The world will never know. I have looked at [Crazed Goblin](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crazed+Goblin) in the past and thought to myself, “Why would I ever play this over a 1/1 for ![Red mana](/assets/mana/red.svg) Goblin with a positive ability?”
 
 Yet, I found the little guy attacking his way into my deck. Maybe it is because he is crazy, maybe because he's cute…but no matter what anyone may think, [Crazed Goblin](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crazed+Goblin) is a Warrior. The warrior deck is very tight on cards, and it wants as many warriors as possible to help fuel this card:
 

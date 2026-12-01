@@ -738,7 +738,7 @@ A little less efficient maybe—[Pestermite](https://web.archive.org/web/2010031
 
 ![](https://i.ormos.uk/5a/58/5a58ba18cb46500611f59acf0d0b7087c00ee18a109feca36977bca4af01e1b8.jpg)  
 
-But when night falls, and you get ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) available ... you might be breaking some mirrors.
+But when night falls, and you get ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) available ... you might be breaking some mirrors.
 
 ![](https://i.ormos.uk/33/77/337714f776e9c22cc013291b6727ed78a06528dfa97756d3512c7a9e8c71cf69.jpg)  
 

@@ -186,7 +186,7 @@ Got it. She makes Faerie Rogue creature tokens. You can see little faeries bloss
 
 2.  Oona is black- and blue-aligned
 
-Right-o. She costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue-black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue-black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue-black.gif) – fully castable in a blue deck, a black deck, or any combination thereof, thanks to the power of hybrid mana. She clearly outlines her race's color affiliation with her own mana cost while not making too many demands on either color. She's a monarch, but not a harsh one.
+Right-o. She costs ![3 generic mana](/assets/mana/colorless3.svg)![Blue or black mana](/assets/mana/blue-black.svg)![Blue or black mana](/assets/mana/blue-black.svg)![Blue or black mana](/assets/mana/blue-black.svg) – fully castable in a blue deck, a black deck, or any combination thereof, thanks to the power of hybrid mana. She clearly outlines her race's color affiliation with her own mana cost while not making too many demands on either color. She's a monarch, but not a harsh one.
 
 3.  Oona is the ultimate dream-stealer
 

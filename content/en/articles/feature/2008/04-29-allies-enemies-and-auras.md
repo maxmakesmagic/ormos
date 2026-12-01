@@ -110,16 +110,16 @@ My initial inclination was that it would be better to play an enemy-color deck.
 I thought this because playing an enemy-color Limited deck will, theoretically, give you access to more spells then if you were going for an allied-color deck. Having access to more spells is obviously appealing because it means that not only will it be very easy for you to put together 23 playable cards (regardless of whether you are drafting or playing Sealed Deck), but you will also have access to an overwhelming amount of good cards.
 
 **The Color PairsAllied Colors**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) White-Blue  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) Blue-Black  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) Black-Red  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) Red-Green  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) Green-White**Enemy Colors**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) White-Black  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) Blue-Red  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) Black-Green  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) Red-White  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) Green-BlueFor example, if you are playing a red-blue deck then you will be able to play with your [Inkfathom Infiltrator](https://web.archive.org/web/20080429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkfathom+Infiltrator), your [Curse of Chains](https://web.archive.org/web/20080429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Chains), your [Kulrath Knight](https://web.archive.org/web/20080429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kulrath+Knight), and your [Scuzzback Marauders](https://web.archive.org/web/20080429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuzzback+Marauders).
+![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg) White-Blue  
+![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg) Blue-Black  
+![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg) Black-Red  
+![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg) Red-Green  
+![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg) Green-White**Enemy Colors**  
+![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg) White-Black  
+![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg) Blue-Red  
+![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg) Black-Green  
+![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg) Red-White  
+![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg) Green-BlueFor example, if you are playing a red-blue deck then you will be able to play with your [Inkfathom Infiltrator](https://web.archive.org/web/20080429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkfathom+Infiltrator), your [Curse of Chains](https://web.archive.org/web/20080429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Chains), your [Kulrath Knight](https://web.archive.org/web/20080429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kulrath+Knight), and your [Scuzzback Marauders](https://web.archive.org/web/20080429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuzzback+Marauders).
 
 All of these cards are attractive, with [Kulrath Knight](https://web.archive.org/web/20080429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kulrath+Knight) being the best of the bunch, and it would seem like it would be more than worthwhile to try to put together a deck where you can take advantage of all of them.
 

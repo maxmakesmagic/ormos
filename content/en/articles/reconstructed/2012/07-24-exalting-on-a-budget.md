@@ -216,7 +216,7 @@ The answer is attacking with all three. Of course, there are reasons to attack w
 
 The way I view exalted is it's a nice bonus for combat and useful for dealing some extra damage—but I only want to play cards that are at least on the edge of Constructed playability without the exalted ability. A deck doesn't need to have a ton of exalted for the ability to have a worthwhile effect.
 
-For example, Servant of Neferox is a 3/1 with exalted for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif). Would I play a 3/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)? No. Exalted doesn't add enough to change that. On the other hand, a 2/1 with protection for two is certainly on the edge of Constructed playability. Toss in exalted, and you have a mighty fine card.
+For example, Servant of Neferox is a 3/1 with exalted for ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg). Would I play a 3/1 for ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)? No. Exalted doesn't add enough to change that. On the other hand, a 2/1 with protection for two is certainly on the edge of Constructed playability. Toss in exalted, and you have a mighty fine card.
 
 ![](http://media.wizards.com/images/magic/daily/rc/rc205_knight3.jpg)  
 

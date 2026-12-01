@@ -172,7 +172,7 @@ Antonは生涯で通算5回ものプロツアー決勝ラウンド進出を果�
 
 先手のAntonが開幕ターンに《涙の神/[Teardrop Kami](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teardrop+Kami)》でゲームをスタートし、後手の鍛冶が《霊光の養育者/[Ghost-Lit Nourisher](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost-Lit+Nourisher)》を3ターン目にプレイ。ここへAntonが4ターン目に《秘守り/[Secretkeeper](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secretkeeper)》を召喚したところで、鍛冶は《養育者》を突撃させ、Antonは《秘守り》との相討ちを受け容れた。しかし、鍛冶が戦闘後に4マナ4/4アタッカーである《手入れされた庭の神/[Kami of the Tended Garden](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Tended+Garden)》を呼び出すと、Antonは口をへの字に曲げた。
 
-5ターン目のAntonのアクションは《無神経な詐欺師/[Callous Deceiver](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Callous+Deceiver)》の召喚。鍛冶は![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)をアップキープに支払いながら《手入れされた庭の神》で攻撃し、盤面には《燃える眼のずべら/[Burning-Eye Zubera](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Eye+Zubera)》を追加した。
+5ターン目のAntonのアクションは《無神経な詐欺師/[Callous Deceiver](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Callous+Deceiver)》の召喚。鍛冶は![Green mana](/assets/mana/green.svg)をアップキープに支払いながら《手入れされた庭の神》で攻撃し、盤面には《燃える眼のずべら/[Burning-Eye Zubera](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Eye+Zubera)》を追加した。
 
 6ターン目になってもサイズ面でインパクトのある後続を引けないAntonは、《詐欺師》に空を飛ばせてアタックを宣言したのみでターンを終了。残した4マナで、鍛冶の後続である《聖鐘の僧団/[Order of the Sacred Bell](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+the+Sacred+Bell)》を《霊光の護法者/[Ghost-Lit Warder](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost-Lit+Warder)》の『魂力』によって打ち消すことに成功するが、7点のアタックを素通しすることになってしまう。
 
@@ -190,7 +190,7 @@ Antonは7ターン目に引き当てた《秘教の抑制/[Mystic Restraints](ht
 
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/jb_jonsson.jpg)*厳しいシチュエーションに挑む Anton Jonsson*
 
-黙々とデッキをシャッフルするだけのAntonとは対照的に、鍛冶はサイドボーディングで一枚のカードを交換した。それは![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)のソーサリーで、6点のライフと1枚のカードとをもたらしてくれるという、どちらかというと凡庸な部類に入る一枚だ。しかし、地上のファッティと航空部隊とによる「軸のずれた」殴り合いを見越して、鍛冶 友浩は《道三の最古の詠唱/[Dosan's Oldest Chant](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dosan%27s+Oldest+Chant)》を投入したのだ。
+黙々とデッキをシャッフルするだけのAntonとは対照的に、鍛冶はサイドボーディングで一枚のカードを交換した。それは![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)のソーサリーで、6点のライフと1枚のカードとをもたらしてくれるという、どちらかというと凡庸な部類に入る一枚だ。しかし、地上のファッティと航空部隊とによる「軸のずれた」殴り合いを見越して、鍛冶 友浩は《道三の最古の詠唱/[Dosan's Oldest Chant](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dosan%27s+Oldest+Chant)》を投入したのだ。
 
 そしてAntonが先攻を取り、鍛冶は期せずして2連続の後手スタート。しかしながら、Antonのその後8回のドローのうち6枚が土地であったために、《道三の最古の詠唱/[Dosan's Oldest Chant](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dosan%27s+Oldest+Chant)》の活躍も待たずして鍛冶 友浩が快勝することになった。
 

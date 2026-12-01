@@ -223,8 +223,8 @@ Aaron Brackmann, 3-0
 
 そう、その実力は海の向こうの猛者たちも認めるものなのだ。
 
-**中村**： ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
-**De Rosa**： ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)
+**中村**： ![White mana](/assets/mana/white.svg)![Red mana](/assets/mana/red.svg)![Black mana](/assets/mana/black.svg)  
+**De Rosa**： ![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)
 
 **Game 1**
 
@@ -242,7 +242,7 @@ De Rosaはなんとか《スラル》を《鷹》で相討ちにとり、《乗�
 
 **※CIP能力**：場に出たときに誘発される能力の略語。Comes Into Play Abilityの意。
 
-ひどい立ち上がりのわりには善戦したDe Rosaといえるが、中村はここで潤沢な ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) を背景に2体の4/1《オルドルーンの猛士/ [Ordruun Commando](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordruun+Commando) 》を展開。De Rosaはこれをチャンプブロックでしのぐのみというジリ貧に陥ってしまい、投了となった。
+ひどい立ち上がりのわりには善戦したDe Rosaといえるが、中村はここで潤沢な ![White mana](/assets/mana/white.svg) を背景に2体の4/1《オルドルーンの猛士/ [Ordruun Commando](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordruun+Commando) 》を展開。De Rosaはこれをチャンプブロックでしのぐのみというジリ貧に陥ってしまい、投了となった。
 
 **中村 1-0**
 
@@ -256,7 +256,7 @@ De Rosaはなんとか《スラル》を《鷹》で相討ちにとり、《乗�
 
 中村の計略によって一挙に3体のクリーチャーを失ってしまい、大きくカードアドバンテージをとられてしまったDe Rosaだが、3/4《覚醒石のガーゴイル/ [Wakestone Gargoyle](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wakestone+Gargoyle) 》で対抗し、つづく中村 修平のタッパーである《木戸番スラル/ [Ostiary Thrull](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ostiary+Thrull) 》を《蒸気核の奇魔》のCIP能力で葬った。今回は中村が一斉除去の機をうかがうために序盤のライフレースで遅れをとっていたため、De Rosaは《ガーゴイル》を「覚醒」させて上空からクロックを動かして勝利を目指した。《悪魔火/ [Demonfire](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire) 》のドローを視野に入れれば当然のアクションだっただろう。
 
-しかしながら、中村も2/1回避能力持ちの《野良剣歯猫/ [Sabertooth Alley Cat](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sabertooth+Alley+Cat) 》、 ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) のサポートをえた《オルドルーンの猛士》の2体目といった脅威を展開し、さらにそこへ決定的な一枚、タッパーの《妨害の公使/ [Minister of Impediments](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minister+of+Impediments) 》を送り込んでくる。
+しかしながら、中村も2/1回避能力持ちの《野良剣歯猫/ [Sabertooth Alley Cat](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sabertooth+Alley+Cat) 》、 ![White mana](/assets/mana/white.svg) のサポートをえた《オルドルーンの猛士》の2体目といった脅威を展開し、さらにそこへ決定的な一枚、タッパーの《妨害の公使/ [Minister of Impediments](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minister+of+Impediments) 》を送り込んでくる。
 
 一斉除去による盤上の制圧に成功し、タッパーにバックアップされたビートダウンを成し遂げた中村 修平。なんと、まさかの「このプロツアー・プラハでドラフトした中で最悪のデッキ」で2-0と準決勝進出に王手をかけることになった。
 
@@ -607,7 +607,7 @@ Aaronが特に何もアクションを起こせずにターンを終えると、
 
 Aaronは《隠れ潜む密通者/ [Lurking Informant](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Informant) 》を呼び出してみるのだが、ここへむけて大澤は《薄暗がりへの消失/ [Douse in Gloom](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Douse+in+Gloom) 》を唱え、除去の成功とともに残りライフを5点にまで回復。こうなると、とうとう大澤の最大の長所でもあるファッティの群れが押し寄せる時間となり、4/4《血族》でアタックを通してから、「移植」して6/5《ゴルガリの腐れワーム/ [Golgari Rotwurm](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Rotwurm) 》を召喚する。
 
-Aaronも《眼球の輪/ [Ocular Halo](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ocular+Halo) 》を《粘体マンタ》に纏わせてカードを引き、大澤が ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) を出せない隙をついて《夢のつなぎ紐/ [Dream Leash](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Leash) 》で3/3《血族》を奪い取るという好プレイをみせた。しかし、やはり古都プラハの風は大澤の背中を後押ししていたようだ。
+Aaronも《眼球の輪/ [Ocular Halo](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ocular+Halo) 》を《粘体マンタ》に纏わせてカードを引き、大澤が ![Black mana](/assets/mana/black.svg) を出せない隙をついて《夢のつなぎ紐/ [Dream Leash](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Leash) 》で3/3《血族》を奪い取るという好プレイをみせた。しかし、やはり古都プラハの風は大澤の背中を後押ししていたようだ。
 
 《連弾炎/ [Pyromatics](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromatics) 》によってドローエンジンとなったはずの《マンタ》をすぐさま焼かれてしまい、6/5《腐れワーム》をチャンプブロックすることしかできないAaron。やむをえず本体にダメージを通すことを選択すると、そこには血を求めて5/6《ゴーア族の野人/ [Ghor-Clan Savage](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Savage) 》があらわれ、続くターンには7/5となって《通り砕きのワーム/ [Streetbreaker Wurm](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Streetbreaker+Wurm) 》がやってくるという有様なのだ。
 
@@ -615,7 +615,7 @@ Aaronも《眼球の輪/ [Ocular Halo](https://web.archive.org/web/2006042800000
 
 大澤は大きく深呼吸をしてからエンドステップに2点の《連弾炎/ [Pyromatics](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromatics) 》をプレイし、《野人》を生贄にささげて《ゴルガリの腐れワーム/ [Golgari Rotwurm](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Rotwurm) 》の能力を起動。これでAaronの残りライフを1点にまで削り落とした。
 
-かくて、万感の思いをこめて18ターン目のアンタップステップを迎え、大澤 拓也は ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) を支払って《腐れワーム》の能力を起動した。
+かくて、万感の思いをこめて18ターン目のアンタップステップを迎え、大澤 拓也は ![Black mana](/assets/mana/black.svg) を支払って《腐れワーム》の能力を起動した。
 
 18回戦のマッチと6つのドラフトを戦い抜き、21歳の若者がプロツアーチャンピオンに輝いた瞬間だった。
 

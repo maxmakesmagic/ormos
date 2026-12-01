@@ -87,7 +87,7 @@ What comes to mind when you see this card? Does it seem viable? Think for a seco
 
 Done?
 
-[Dawn of the Dead](https://web.archive.org/web/20020117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+of+the+Dead) , which I heretofore call “Thriller” in recognition of its artwork, might seem a bit unwieldy at first. It costs five mana, it drains life while on the table, and that ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) is sure annoying for any 2- or more color deck. Still, it's a card I think has some fascinating implications in *Odyssey* Block and Type 2. Why? Because of the many cards that interact so well with it.
+[Dawn of the Dead](https://web.archive.org/web/20020117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+of+the+Dead) , which I heretofore call “Thriller” in recognition of its artwork, might seem a bit unwieldy at first. It costs five mana, it drains life while on the table, and that ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) is sure annoying for any 2- or more color deck. Still, it's a card I think has some fascinating implications in *Odyssey* Block and Type 2. Why? Because of the many cards that interact so well with it.
 
 Did any light bulbs go off when you first saw the card? For me, I had enough complimentary cards in my wee little brain that I had to get a pen and paper. Decklists followed.
 

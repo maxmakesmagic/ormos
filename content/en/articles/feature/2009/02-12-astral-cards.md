@@ -91,6 +91,6 @@ Some of these cards have a bit more text than will fit in the card windows. The 
 
 > Put a Spawn of Azar token into play. Treat this token as a black creature with a random power and toughness, each no less than 1 and no greater than 3, that has swampwalk. (If defending player controls any swamps this creature is unblockable.)
 
-Most of the other cards with rules text you can't read is pretty much what you'd expect, except for Rainbow Knights, which has the clause ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): +0/+0, +1/+0, or +2/+0 until end of turn, chosen at random.
+Most of the other cards with rules text you can't read is pretty much what you'd expect, except for Rainbow Knights, which has the clause ![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg): +0/+0, +1/+0, or +2/+0 until end of turn, chosen at random.
 
 Now, we said that these cards were created strictly for use in the MicroProse game, but that isn't entirely true. Aswan Jaguar was made as an oversized 6"x9" card, which means that if you're putting together an oversized deck, you can feel free to play it.

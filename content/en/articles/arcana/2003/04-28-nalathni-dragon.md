@@ -62,8 +62,8 @@ Not only is [Nalathni Dragon](https://web.archive.org/web/20030428000000/https:/
 Nalathni Dragon is legal in Type 1 tournaments. The card's Oracle text:
 
 **Nalathni Dragon**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature – Dragon  
  Flying, banding  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): Nalathni Dragon gets +1/+0 until end of turn. If this ability is played four or more times during this turn, sacrifice Nalathni Dragon at end of turn.  
+![Red mana](/assets/mana/red.svg): Nalathni Dragon gets +1/+0 until end of turn. If this ability is played four or more times during this turn, sacrifice Nalathni Dragon at end of turn.  
  1/1

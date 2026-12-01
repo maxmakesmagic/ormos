@@ -117,7 +117,7 @@ CR03 – Eager Cleaver (common)
  1/2  
  Whenever another creature enters the battlefield under your control, Eager Cleaver gets +1/+0 until end of turn.
 
-KEN: This is a pretty paltry bonus despite it being easy to trigger. Originally, landfall was just +1/+1 and [Steppe Lynx](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx) was a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) 1/1, etc. We found there weren't enough highs and lows in the game play for players to appreciate that they jumped through the hoop. I see living reflection next to this, but I'm thinking different stats with a bigger bonus is in order.
+KEN: This is a pretty paltry bonus despite it being easy to trigger. Originally, landfall was just +1/+1 and [Steppe Lynx](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx) was a ![White mana](/assets/mana/white.svg) 1/1, etc. We found there weren't enough highs and lows in the game play for players to appreciate that they jumped through the hoop. I see living reflection next to this, but I'm thinking different stats with a bigger bonus is in order.
 
 MR: I'm not quite sure what this card's role is in this set, but it's simple enough so I like it.
 
@@ -199,7 +199,7 @@ CR09 – Bloodthirsty Orc (common)
  3/3  
  Morph 4R (You may cast this face down as a 2/2 creature for 3. Turn it face up any time for its morph cost.) Bloodthirsty Orc's morph cost is 1R while blocked.
 
-KEN: Besides the fact that this doesn't work, I still question if the Trap cost is doing its job. Instead of a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) 3/3, you could have a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif) then ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) 3/3 that got through. While I'm sure the designer can appreciate the game play there, some of my coworkers only play **Magic** once a week at most, and I know [Hill Giant](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant) would bring more joy to their lives than Bloodthirsty Orc.
+KEN: Besides the fact that this doesn't work, I still question if the Trap cost is doing its job. Instead of a ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg) 3/3, you could have a ![3 generic mana](/assets/mana/colorless3.svg) then ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg) 3/3 that got through. While I'm sure the designer can appreciate the game play there, some of my coworkers only play **Magic** once a week at most, and I know [Hill Giant](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant) would bring more joy to their lives than Bloodthirsty Orc.
 
 MT: The "alternative morph cost" design is an attractive one, but unfortunately it doesn't work. The morph ability allows you to cast a spell face down, but it's actually the rules of the game that provide a way for you to turn a face-down permanent face up. So, when you take the special action to turn it face up, you reveal what the morph cost will be, but at this time it's still face down, so it doesn't have the static ability that gives it the cheaper morph cost.
 
@@ -284,7 +284,7 @@ CR16 – Blackout (common)
  Sorcery  
  Turn target land face down. (It is a 2/2 creature.)
 
-KEN: This kind of reads like a Stone Rain variant, but then again kind of like a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) 2/2 haster. Again, creating known morphs isn't high on my list of things to do. A cool part of morph is not knowing what lurks beneath.
+KEN: This kind of reads like a Stone Rain variant, but then again kind of like a ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) 2/2 haster. Again, creating known morphs isn't high on my list of things to do. A cool part of morph is not knowing what lurks beneath.
 
 MT: Turning noncreature permanents face down is unusual, but I don't see a big issue with it. This card may want more helpful reminder text, as in "It's a 2/2 creature and not a land."
 

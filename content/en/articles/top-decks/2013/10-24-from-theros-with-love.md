@@ -93,7 +93,7 @@ While each of *Theros*'s Gods and the assorted legendary creatures next to them 
 I love lands, and I love that you love lands too. [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) was the most common card you sent, for a variety of reasons:
 
 *   It makes a lot of mana for a monocolored deck.
-*   It turns any color's ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) spells into game-ending actions.
+*   It turns any color's ![X generic mana](/assets/mana/x.svg) spells into game-ending actions.
 *   Any land that can make more than one mana is a good land.
 *   My Commander deck already plays tons of permanents of a color anyway.
 

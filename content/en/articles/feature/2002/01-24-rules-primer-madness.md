@@ -134,7 +134,7 @@ The Flametongues do not have madness, so they go right into the graveyard. But F
 
 Let's say you remove both Fiery Tempers from the game. Now all four cards in your hand have been accounted for, and that's it for Persecute – it is considered fully resolved and should be placed in your opponent's graveyard. The next thing that happens is that the Fiery Tempers' madness triggered abilities go on the stack. Assuming no one has any effects once the triggers go on the stack, they will resolve.
 
-The first time you get priority after a card's madness trigger resolves, you can cast the spell. This is, in fact, the only window you have to cast it. Once the first Fiery Temper trigger resolves, let's say you tap your Mountain and cast it for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) (its madness cost) at your opponent. The spell goes on the stack, then resolves, and your opponent takes three points of damage. That Fiery Temper goes to the graveyard like any normal instant.
+The first time you get priority after a card's madness trigger resolves, you can cast the spell. This is, in fact, the only window you have to cast it. Once the first Fiery Temper trigger resolves, let's say you tap your Mountain and cast it for ![Red mana](/assets/mana/red.svg) (its madness cost) at your opponent. The spell goes on the stack, then resolves, and your opponent takes three points of damage. That Fiery Temper goes to the graveyard like any normal instant.
 
 Finally, the second Fiery Temper's madness trigger will resolve. You don't have the resources to cast it, so when you pass priority, it will also go to the graveyard.
 

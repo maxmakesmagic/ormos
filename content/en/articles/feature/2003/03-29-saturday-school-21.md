@@ -179,7 +179,7 @@ If the Tephraderm is attacking, these steps happens in reverse order, but both c
 **Q:** I understand how **[Helm of Awakening](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+Awakening)** can lower the cost of buyback and kicker along with normal mana costs because they are considered a part of the spell's cost. But how does it affect playing morph creatures face down? Does a Helm of Awakening act like a Dream Chisel?  
  --John
 
-**A:** Helm of Awakening will act as a Dream Chisel for face down spells, yes. When you play the face down spell, the play cost of it is ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), this can be modified by effects that increase or reduce the cost of spells.
+**A:** Helm of Awakening will act as a Dream Chisel for face down spells, yes. When you play the face down spell, the play cost of it is ![3 generic mana](/assets/mana/colorless3.svg), this can be modified by effects that increase or reduce the cost of spells.
 
 **Q:** Can you cast **[Artificial Evolution](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificial+Evolution)** on a face-down creature to give it a creature type, and if so, how does that affect the creature when it's turned face up?
 
@@ -216,7 +216,7 @@ In “real” **Magic**, this card would have the type Instant.
 
 **Q:** If I play **[Recoup](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recoup)** and target a **[Blaze](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze)** in my graveyard, can I play it with X being whatever I pay in mana or does X have to be 0?
 
-**A:** You get to choose the value of X when you play it. Recoup gives Blaze a Flashback cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), and when you play Blaze from the graveyard, you put it on the stack and choose X at that time.
+**A:** You get to choose the value of X when you play it. Recoup gives Blaze a Flashback cost of ![X generic mana](/assets/mana/x.svg)![Red mana](/assets/mana/red.svg), and when you play Blaze from the graveyard, you put it on the stack and choose X at that time.
 
 **Q:** If you draw a **[Shattering Pulse](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattering+Pulse)** through**[Temporal Aperture](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Temporal+Aperture)**'s ability, would the buyback cost be included as part of the spell? And if not, could you pay for it?  
  --Hy Pailakian, Qc, Canada

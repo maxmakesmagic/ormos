@@ -129,7 +129,7 @@ In *Mirage*, another coin flip Efreet was printed, this time with no real drawba
 
 Ironically enough, the most played coin flip card from *Arabian Nights* ended up being [Bottle of Suleiman](https://web.archive.org/web/20020807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+of+Suleiman), which creates a 5/5 flying Djinn token fifty percent of the time, against a potential five points of damage. Players built decks around [Circle of Protection: Artifacts](https://web.archive.org/web/20020807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Artifacts) and [Argivian Archaeologist](https://web.archive.org/web/20020807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Argivian+Archaeologist) to safely amass armies of Djinni.
 
-\[SPECIAL BONUS: There are no ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) cost creatures involving coin flips in *Eighth Edition*.\]
+\[SPECIAL BONUS: There are no ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) cost creatures involving coin flips in *Eighth Edition*.\]
 
 ### BROTHER, CAN I BORROW A MANA?
 

@@ -49,16 +49,16 @@ render_recovery: []
 ### Jose Barbero
 
 **Master of Destruction**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature — Goblin  
  2/2  
  When Master of Destruction comes into play, you may put up to two +1/+1 counters on another target Goblin.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), Sacrifice Master of Destruction: Master of Destruction deals 2 damage to target creature or player.
+![2 generic mana](/assets/mana/colorless2.svg), Sacrifice Master of Destruction: Master of Destruction deals 2 damage to target creature or player.
 
 ### Pierre Canali
 
 **Pedro, Salsa Master**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Human Wizard Dancer  
  2/2  
  You may play Pedro, Salsa Master any time you may play an instant.  
@@ -67,15 +67,15 @@ render_recovery: []
 ### Jeff Cunningham
 
 **Planter Mage**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Human Wizard Gardener  
  2/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), Sacrifice a creature: Search your library for a creature card, reveal it, and put it into your hand. Then shuffle your library.
+![Green mana](/assets/mana/green.svg), Sacrifice a creature: Search your library for a creature card, reveal it, and put it into your hand. Then shuffle your library.
 
 ### Antonino De Rosa
 
 **Bum Bum**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Human Wizard  
  0/4  
  Triggered abilities don't trigger.
@@ -83,7 +83,7 @@ render_recovery: []
 ### Mike Flores
 
 **Greedy's Grasp**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Spider  
  1/3  
  Greedy's Grasp can't block creatures with flying *(under any* *circumstances)*.  
@@ -92,10 +92,10 @@ render_recovery: []
 ### Tsuyoshi Fujita
 
 **Wayfarer's Treasure**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
  Artifact
 
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), Sacrifice Wayfarer's Treasure: Search your library for a basic land card, reveal it, and put it into your hand. Then shuffle your library.  
+![1 generic mana](/assets/mana/colorless1.svg), Sacrifice Wayfarer's Treasure: Search your library for a basic land card, reveal it, and put it into your hand. Then shuffle your library.  
  While you're searching your library of forty or fewer cards, you may remove Wayfarer's Treasure in your library from the game and discard two cards. If you do, reveal a basic land card from your library and put it into your hand.
 
 ### Frank Karsten
@@ -109,7 +109,7 @@ render_recovery: []
 ### Osyp Lebedowicz
 
 **Ebony Liespewer**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)  
  Creature — Human Wizard  
  1/1  
  Whenever Ebony Liespewer comes into play or is put into a graveyard from play, search your library for a nonland card with converted mana cost 2 or less, reveal it, put it into your hand, then discard a card. Then shuffle your library.
@@ -117,15 +117,15 @@ render_recovery: []
 ### Gabriel Nassif
 
 **Yellowhat**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Human Wizard  
  2/2  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Discard a card: Search your library for a card that shares a type with the discarded card, reveal it, and put it into your hand. Then shuffle your library. *(The card types are artifact, creature, enchantment, instant, land, and sorcery.)*
+![Tap](/assets/mana/tap.svg), Discard a card: Search your library for a card that shares a type with the discarded card, reveal it, and put it into your hand. Then shuffle your library. *(The card types are artifact, creature, enchantment, instant, land, and sorcery.)*
 
 ### Julien Nuijten
 
 **Knowledge Seeker**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Human Wizard  
  2/1  
  When Knowledge Seeker comes into play, choose land or nonland. Reveal the top three cards of your library. Put all the cards of the chosen kind into your hand and put the rest into your graveyard. Then discard a card for each card put into your hand this way.
@@ -133,7 +133,7 @@ render_recovery: []
 ### Antoine Ruel
 
 **Bibi**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
  Legendary Creature — Human Baby  
  0/1  
  Whenever you draw a card, put a year counter on Bibi.  
@@ -148,23 +148,23 @@ Legendary Creature — Human
 ### Olivier Ruel
 
 **Oli**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Human Wizard  
  1/3  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Flip Oli.  
+![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg): Flip Oli.  
  When Toutoune is flipped into Oli, sacrifice Oli and counter target spell.  
  ///  
 **Toutoune**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Creature — Horror  
  2/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Unflip Toutoune.  
+![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg): Unflip Toutoune.  
  When Oli is flipped into Toutoune, sacrifice Toutoune and Toutoune deals 2 damage to target creature or player and you gain 2 life.
 
 ### Geoffrey Siron
 
 **Lava Flow Master**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![Red mana](/assets/mana/red.svg)  
  Creature — Human Master  
  1/1  
  When Lava Flow Master comes into play, it deals 1 damage to target creature or player.  
@@ -173,7 +173,7 @@ Legendary Creature — Human
 ### Terry Soh
 
 **The Bluffmaster**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Human Wizard  
  2/3  
  When The Bluffmaster comes into play, name a card. Target opponent guesses whether a card with that name is in your hand. You may reveal your hand. If you do and that opponent guessed wrong, draw three cards. Otherwise, draw a card.
@@ -181,7 +181,7 @@ Legendary Creature — Human
 ### Kenji Tsumura
 
 **Avianomancer**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Human Wizard  
  1/3  
  Flying  
@@ -192,7 +192,7 @@ Legendary Creature — Human
 ### Dave Williams
 
 **Dark Evolver**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Creature — Zombie Wizard  
  2/1  
  Fear  

@@ -86,7 +86,7 @@ render_recovery:
 
 一方の"Broken Jens"。彼は1マナで《ゴブリンのそり乗り/Goblin Sledder》、2マナで《腐敗を導く者/[Shepherd of Rot](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot)》と順調に展開した上で《ナントゥーコの鞘虫/[Nantuko Husk](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)》を召喚。パンプアップをちらつかせたこのクリーチャーがWiseのライフを削り落としていく。もちろん《腐敗を導く者/[Shepherd of Rot](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot)》も淡々とお互いのライフトータルを蝕んでいく。
 
-悪いことに、Wiseの展開したマナベースは![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)という有様。同時に、相変わらずハンドは真っ白いのである。
+悪いことに、Wiseの展開したマナベースは![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)という有様。同時に、相変わらずハンドは真っ白いのである。
 
 さらに、爆弾1号。《テフラダーム/[Tephraderm](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tephraderm)》降臨。
 
@@ -94,7 +94,7 @@ render_recovery:
 
 **Game 2**
 
-またしても最初のパーマネントを出せたのは Thoren だったわけだが、今度はWiseも《締めつける綱/Choking Tethers》のサイクリング経由で![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)と展開し、《霧衣の夢幻/Mistform Dreamer》を召喚するスタート。ちなみに、後手のJens Thorenは《腐敗を導く者/Shepherd of Rot》、《変異/Morph》と戦線を拡大した。
+またしても最初のパーマネントを出せたのは Thoren だったわけだが、今度はWiseも《締めつける綱/Choking Tethers》のサイクリング経由で![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![White mana](/assets/mana/white.svg)と展開し、《霧衣の夢幻/Mistform Dreamer》を召喚するスタート。ちなみに、後手のJens Thorenは《腐敗を導く者/Shepherd of Rot》、《変異/Morph》と戦線を拡大した。
 
 Wiseの4ターン目の行動は「オレのデッキはテンポが命」と語っていたとおり、《上昇するエイヴン/Ascending Aven》の召喚だった。･･･しかし、このクリーチャーはThorenの《変異/Morph》が《スカークの猛士/Skirk Commando》であったために儚くも0.5ターンの命となった。
 

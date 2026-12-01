@@ -287,7 +287,7 @@ Cimeraが手札から《八ツ尾半/ [Eight-and-a-Half-Tails](https://web.archi
 
 《梅澤の十手/ [Umezawa's Jitte](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) 》を装備した猟犬をパンプアップさせながらCimeraはアタックを継続し、戦線には《古の法の神/ [Kami of Ancient Law](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law) 》を追加する。この時点での津村はライフ12点で、《梅澤の十手/ [Umezawa's Jitte](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) 》には3つカウンターが乗っている状態だ。
 
-4ターン目を迎えた後手の津村のセットランドは《平地/ [Plains](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) 》。 ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) と、とにかくメインカラーが遠い。
+4ターン目を迎えた後手の津村のセットランドは《平地/ [Plains](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) 》。 ![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![White mana](/assets/mana/white.svg) と、とにかくメインカラーが遠い。
 
 結局、続くターンのCimeraのアタックとパンプアップで津村の残りライフはたったの2点になってしまい、津村は《頭蓋の摘出/ [Cranial Extraction](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) 》をプレイして対戦相手のサイドボード後のデッキ内容をチェックしてからの投了となった。
 

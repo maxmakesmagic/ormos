@@ -172,7 +172,7 @@ DH 2/21: New card for flash symmetric cycle.
  TML 4/4/2013: I'd let it break first.  
  DH 4/9: Moved to 5 mana and now all your creatures, not just white ones.
 
-It didn't take long when testing with the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) version to really push the white aggro decks over the top. I think we found a much more interesting cost—one where you probably will run a few, but probably not run four in every weenie deck.
+It didn't take long when testing with the ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) version to really push the white aggro decks over the top. I think we found a much more interesting cost—one where you probably will run a few, but probably not run four in every weenie deck.
 
 ![Sightless Brawler](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sightless+Brawler)
 

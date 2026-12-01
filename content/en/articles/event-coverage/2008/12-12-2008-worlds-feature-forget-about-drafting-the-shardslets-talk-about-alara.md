@@ -56,7 +56,7 @@ Let’s try this with another card. [Puppet Conjurer](https://web.archive.org/we
 
 ![Puppet Conjurer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Puppet+Conjurer)
 
-It’s a black artifact with a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)-cost activated ability that makes artifact creatures. It combos incredibly well with [Etherium Astrolabe](https://web.archive.org/web/20081212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etherium+Astrolabe) and [Salvage Titan](https://web.archive.org/web/20081212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salvage+Titan). That seems like as pure an Esper card as you can get.
+It’s a black artifact with a ![Blue mana](/assets/mana/blue.svg)-cost activated ability that makes artifact creatures. It combos incredibly well with [Etherium Astrolabe](https://web.archive.org/web/20081212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etherium+Astrolabe) and [Salvage Titan](https://web.archive.org/web/20081212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salvage+Titan). That seems like as pure an Esper card as you can get.
 
 Consider this, though. As well as it works with those Esper cards, it also does wonders with [Fleshbag Marauder](https://web.archive.org/web/20081212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder) and [Rockslide Elemental](https://web.archive.org/web/20081212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rockslide+Elemental). Those cards are associated with Grixis and Jund.
 

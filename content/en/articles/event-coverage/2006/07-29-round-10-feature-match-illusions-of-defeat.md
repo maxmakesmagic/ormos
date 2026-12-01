@@ -72,7 +72,7 @@ Moreno 0 - Zoz 1
 
 ### Game 2
 
-Moreno started with a mulligan on the play, and then flatly declared a mulligan to five. Zoz kept, proving, of course, that Hymn to Tourach is overcosted at ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif).
+Moreno started with a mulligan on the play, and then flatly declared a mulligan to five. Zoz kept, proving, of course, that Hymn to Tourach is overcosted at ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg).
 
 Moreno opened with good mana in [Tresserhorn Sinks](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tresserhorn+Sinks) and three basic lands in his colors, but his turn-four [Simian Brawler](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Brawler) met [Flashfreeze](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze). Zoz got the illusion party started and began plinking away with another early [Krovikan Mist](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krovikan+Mist).
 

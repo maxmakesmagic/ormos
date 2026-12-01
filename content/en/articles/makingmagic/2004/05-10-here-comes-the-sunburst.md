@@ -187,7 +187,7 @@ During *Mirrodin* design we came up with various [Serrated Arrows](https://web.a
 Flash forward to *Fifth Dawn* design. We had just converted memorize to maximize and were looking for new cards. One of my posts to the team had the following card:
 
 **Serrated Darts**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)  
 Artifact  
 Maximize  
 , Remove a charge counter from CARDNAME: CARDNAME deals one damage to target creature or player.  
@@ -198,7 +198,7 @@ The idea behind the original card was that it had a weakening ability that could
 But the team kept fiddling with maximize cards trying to find different ways to make use of the +1/+1 and charge counters. One idea I had was to create cards that wound down. The maximize (aka sunburst) would set the top limit and it would wind down with each use. That lead to my second incarnation of Infused Arrows:
 
 **Maximize Darts**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
 Artifact  
 Maximize - charge counters  
 : CARDNAME deals X damage to target creature where X is the number of charge counters on CARDNAME. Remove a charge counter.
@@ -206,7 +206,7 @@ Maximize - charge counters
 Some members of the team weren't happy with the wind down version, so I tried a third approach: (Note by the way how the template for maximize got more exact as time went on.)
 
 **Maximize Arrows**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
 Artifact  
 Maximize - Charge counters (This comes into play with X charge counters on it, where X is the number of different colors of mana used to pay its mana cost.)  
 , Remove X charge counters from CARDNAME: Target creature gets -X/-X until end of turn.

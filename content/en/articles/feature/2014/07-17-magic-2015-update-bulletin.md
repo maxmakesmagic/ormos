@@ -119,13 +119,13 @@ Flying
 
 *Old wording:*
 
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): Until end of turn, Chimeric Sphere becomes a 2/1 Construct artifact creature with flying.  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): Until end of turn, Chimeric Sphere becomes a 3/2 Construct artifact creature without flying.
+![2 generic mana](/assets/mana/colorless2.svg): Until end of turn, Chimeric Sphere becomes a 2/1 Construct artifact creature with flying.  
+![2 generic mana](/assets/mana/colorless2.svg): Until end of turn, Chimeric Sphere becomes a 3/2 Construct artifact creature without flying.
 
 *New wording:*
 
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): Until end of turn, Chimeric Sphere becomes a 2/1 Construct artifact creature with flying.  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): Until end of turn, Chimeric Sphere becomes a 3/2 Construct artifact creature and loses flying.
+![2 generic mana](/assets/mana/colorless2.svg): Until end of turn, Chimeric Sphere becomes a 2/1 Construct artifact creature with flying.  
+![2 generic mana](/assets/mana/colorless2.svg): Until end of turn, Chimeric Sphere becomes a 3/2 Construct artifact creature and loses flying.
 
 * * *
 
@@ -153,13 +153,13 @@ Buried deep within this card's 700 pages of rules text was a peculiar way to ref
 
 Graft 4 *(This creature enters the battlefield with four +1/+1 counters on it. Whenever another creature enters the battlefield, you may move a +1/+1 counter from this creature onto it.)*  
  When Cytoplast Root-Kin enters the battlefield, put a +1/+1 counter on each other creature you control that has a +1/+1 counter on it.  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): Move a +1/+1 counter from target creature you control onto Cytoplast Root-Kin.
+![2 generic mana](/assets/mana/colorless2.svg): Move a +1/+1 counter from target creature you control onto Cytoplast Root-Kin.
 
 *New wording:*
 
 Graft 4 *(This creature enters the battlefield with four +1/+1 counters on it. Whenever another creature enters the battlefield, you may move a +1/+1 counter from this creature onto it.)*  
  When Cytoplast Root-Kin enters the battlefield, put a +1/+1 counter on each other creature you control with a +1/+1 counter on it.  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): Move a +1/+1 counter from target creature you control onto Cytoplast Root-Kin.
+![2 generic mana](/assets/mana/colorless2.svg): Move a +1/+1 counter from target creature you control onto Cytoplast Root-Kin.
 
 * * *
 
@@ -253,11 +253,11 @@ The reminder text for convoke changed last year when the details of how the abil
 
 Old reminder text:
 
-*(Each creature you tap while casting this spell pays for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) or one mana of that creature's color.)*
+*(Each creature you tap while casting this spell pays for ![1 generic mana](/assets/mana/colorless1.svg) or one mana of that creature's color.)*
 
 New reminder text:
 
-*(Your creatures can help cast this spell. Each creature you tap while casting this spell pays for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) or one mana of that creature's color.)*
+*(Your creatures can help cast this spell. Each creature you tap while casting this spell pays for ![1 generic mana](/assets/mana/colorless1.svg) or one mana of that creature's color.)*
 
 Thirteen cards received this update in Oracle. Five other cards received the update just by being reprinted in M15.
 
@@ -304,12 +304,12 @@ Playing for ante is the long-forgotten way your grandparents used to play *Magic
 *Old [Amulet of Quoz](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Quoz) wording:* 
 
 Remove Amulet of Quoz from your deck before playing if you're not playing for ante.  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Sacrifice Amulet of Quoz: Target opponent may add the top card of his or her library to the ante. If he or she doesn't, you flip a coin. If you win the flip, that player loses the game. If you lose the flip, you lose the game. Activate this ability only during your upkeep.
+![Tap](/assets/mana/tap.svg), Sacrifice Amulet of Quoz: Target opponent may add the top card of his or her library to the ante. If he or she doesn't, you flip a coin. If you win the flip, that player loses the game. If you lose the flip, you lose the game. Activate this ability only during your upkeep.
 
 *New [Amulet of Quoz](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Quoz) wording:* 
 
 Remove Amulet of Quoz from your deck before playing if you're not playing for ante.  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Sacrifice Amulet of Quoz: Target opponent may ante the top card of his or her library. If he or she doesn't, you flip a coin. If you win the flip, that player loses the game. If you lose the flip, you lose the game. Activate this ability only during your upkeep.
+![Tap](/assets/mana/tap.svg), Sacrifice Amulet of Quoz: Target opponent may ante the top card of his or her library. If he or she doesn't, you flip a coin. If you win the flip, that player loses the game. If you lose the flip, you lose the game. Activate this ability only during your upkeep.
 
 *Old [Contract from Below](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contract+from+Below) wording:* 
 
@@ -324,23 +324,23 @@ Remove Contract from Below from your deck before playing if you're not playing f
 *Old [Jeweled Bird](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeweled+Bird) wording:* 
 
 Remove Jeweled Bird from your deck before playing if you're not playing for ante.  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Put Jeweled Bird into the ante. If you do, put all other cards you own from the ante into your graveyard, then draw a card.
+![Tap](/assets/mana/tap.svg): Put Jeweled Bird into the ante. If you do, put all other cards you own from the ante into your graveyard, then draw a card.
 
 *New [Jeweled Bird](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeweled+Bird) wording:* 
 
 Remove Jeweled Bird from your deck before playing if you're not playing for ante.  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Ante Jeweled Bird. If you do, put all other cards you own from the ante into your graveyard, then draw a card.  
+![Tap](/assets/mana/tap.svg): Ante Jeweled Bird. If you do, put all other cards you own from the ante into your graveyard, then draw a card.  
  Additionally, Tempest Efreet received the same text Timmerian Fiends has to remind you that the exchange in ownership is permanent.
 
 *Old [Tempest Efreet](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempest+Efreet) wording:* 
 
 Remove Tempest Efreet from your deck before playing if you're not playing for ante.  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Sacrifice Tempest Efreet: Target opponent may pay 10 life. If that player doesn't, he or she reveals a card at random from his or her hand. Exchange ownership of the revealed card and Tempest Efreet. Put the revealed card into your hand and Tempest Efreet from anywhere into that player's graveyard.
+![Tap](/assets/mana/tap.svg), Sacrifice Tempest Efreet: Target opponent may pay 10 life. If that player doesn't, he or she reveals a card at random from his or her hand. Exchange ownership of the revealed card and Tempest Efreet. Put the revealed card into your hand and Tempest Efreet from anywhere into that player's graveyard.
 
 *New [Tempest Efreet](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempest+Efreet) wording:* 
 
 Remove Tempest Efreet from your deck before playing if you're not playing for ante.  
-![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Sacrifice Tempest Efreet: Target opponent may pay 10 life. If that player doesn't, he or she reveals a card at random from his or her hand. Exchange ownership of the revealed card and Tempest Efreet. Put the revealed card into your hand and Tempest Efreet from anywhere into that player's graveyard. This change in ownership is permanent.
+![Tap](/assets/mana/tap.svg), Sacrifice Tempest Efreet: Target opponent may pay 10 life. If that player doesn't, he or she reveals a card at random from his or her hand. Exchange ownership of the revealed card and Tempest Efreet. Put the revealed card into your hand and Tempest Efreet from anywhere into that player's graveyard. This change in ownership is permanent.
 
 [Introduction](#page1)  
 [Oracle Changes](#page2)  

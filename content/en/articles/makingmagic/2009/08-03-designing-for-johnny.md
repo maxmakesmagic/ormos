@@ -183,7 +183,7 @@ Another popular design vein is cards that make you jump through a hoop or two. A
 
   
 
-[Leveler](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler) provides a sweet reward up front—a 10/10 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)—and then forces the players to deal with a hideous limitation: the loss of your library. This card is a Johnny card because it throws down the gauntlet. It says, "I dare you to figure out how to use me."
+[Leveler](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler) provides a sweet reward up front—a 10/10 for ![5 generic mana](/assets/mana/colorless5.svg)—and then forces the players to deal with a hideous limitation: the loss of your library. This card is a Johnny card because it throws down the gauntlet. It says, "I dare you to figure out how to use me."
 
 This kind of challenge plays right into Johnny's key motivations. It allows him to be creative as it is an open-ended problem. It grants him the ability show off his solution as the challenge of the card is available for all to see. And it gives him focus as the card outlines what needs to be done.
 

@@ -124,22 +124,22 @@ render_recovery: []
  "During early design, [Flicker](https://web.archive.org/web/20020902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flicker) (then called Refresh) was an instant but was later changed to a sorcery to fit better into a three card cycle in white (one common, one uncommon, and one rare); the instant use of the new mechanic was left for the rare card. Here are the cards as they appeared in an early version of design: (note that the original version of the mechanic didn't actually remove it from play)
 
 **Refresh**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)  
  Sorcery  
  Treat target permanent as though it has just come into play.
 
 **Serra Hypnotist**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
  Summon Cleric  
  2/3  
  Echo  
  When CARDNAME comes into play, treat target permanent as though it had just come into play.
 
 **Master Hypnotist**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
  Summon Wizard  
  1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif),: Treat target permanent as though it was just cast.
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg),: Treat target permanent as though it was just cast.
 
 "The idea of removing the permanent from play and the returning it as a means of 'refreshing' a card was discovered later in design. Development decided that this mechanic was confusing enough that they wanted to start with just one rare card so they moved Refresh (aka [Flicker](https://web.archive.org/web/20020902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flicker)) to rare. For similar reasons, the team felt best for first try out the mechanic at sorcery speed. The mechanic proved popular and has been since used on other cards (such as [Liberate](https://web.archive.org/web/20020902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liberate) and [Anurid Brushhopper](https://web.archive.org/web/20020902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Brushhopper)) at instant speed.
 
@@ -189,9 +189,9 @@ render_recovery: []
 
 "Say you have a card that is amazing unless your opponent is playing blue. Do you really start that card against a field that is 80% blue, like the recent Worlds field? In the cases where cards with narrow abilities get played maindeck, they are usually good enough to play without the extra ability. Players generally never sideboarded out [River Boa](https://web.archive.org/web/20020902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Boa) if the opponent was not playing islands, since a 2/1 regenerator is very good against a lot of different deck types. And many of the pro white and pro black white and black weenie cards like [White Knight](https://web.archive.org/web/20020902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight) where generally not sideboarded out if the opponent was not playing white or black.
 
-"We have actually done a couple cards like what you are suggesting. A classic one was [Mtenda Lion](https://web.archive.org/web/20020902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mtenda+Lion), which was a 2/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) that your opponent could pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) to neutralize its combat damage during any turn. Against decks that could not provide ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), it was [Savannah Lions](https://web.archive.org/web/20020902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions), but against decks with blue, it was hideously awful. Because it is only marginally better than a vanilla creature, it is usually not worth the risk to play these types of cards main deck since the relative value against decks where they are good versus an average creature is much less than the relative loss against decks they are bad against.
+"We have actually done a couple cards like what you are suggesting. A classic one was [Mtenda Lion](https://web.archive.org/web/20020902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mtenda+Lion), which was a 2/1 for ![Green mana](/assets/mana/green.svg) that your opponent could pay ![Blue mana](/assets/mana/blue.svg) to neutralize its combat damage during any turn. Against decks that could not provide ![Blue mana](/assets/mana/blue.svg), it was [Savannah Lions](https://web.archive.org/web/20020902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions), but against decks with blue, it was hideously awful. Because it is only marginally better than a vanilla creature, it is usually not worth the risk to play these types of cards main deck since the relative value against decks where they are good versus an average creature is much less than the relative loss against decks they are bad against.
 
-"Say we had a card that was ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): Deal 4 damage to target creature or player unless your opponent has a swamp or a forest in play. Compared to [Shock](https://web.archive.org/web/20020902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) you get an extra 2 damage when you use it, versus 2 fewer damage if the situation occurs. So if 50 percent of your opponents are playing swamps or forest it is worse, and if not it is better. Some other factors weigh in, like how often do you need to do 4 damage versus 2 do kill a creature, and if you are playing land destruction you might be able to suppress swamps and forests. In general, players don't like to rely on the field accommodating their deck by playing the right colors so these cards are more novelty than playable, so we don't tend to do them that often."
+"Say we had a card that was ![Red mana](/assets/mana/red.svg): Deal 4 damage to target creature or player unless your opponent has a swamp or a forest in play. Compared to [Shock](https://web.archive.org/web/20020902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) you get an extra 2 damage when you use it, versus 2 fewer damage if the situation occurs. So if 50 percent of your opponents are playing swamps or forest it is worse, and if not it is better. Some other factors weigh in, like how often do you need to do 4 damage versus 2 do kill a creature, and if you are playing land destruction you might be able to suppress swamps and forests. In general, players don't like to rely on the field accommodating their deck by playing the right colors so these cards are more novelty than playable, so we don't tend to do them that often."
 
   
 
@@ -204,9 +204,9 @@ render_recovery: []
  "No. [Heartstone](https://web.archive.org/web/20020902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone) only reduces the cost of creatures' activated abilities.
 
 **[Heartstone](https://web.archive.org/web/20020902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact  
- Creatures' activated abilities cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) less to play. If this would make an ability cost 0 or less mana to play, it costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), plus any nonmana costs.
+ Creatures' activated abilities cost ![1 generic mana](/assets/mana/colorless1.svg) less to play. If this would make an ability cost 0 or less mana to play, it costs ![1 generic mana](/assets/mana/colorless1.svg), plus any nonmana costs.
 
 "Morph isn't an activated ability, because it doesn't use a colon (':'). So, [Heartstone](https://web.archive.org/web/20020902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone) won't change how much it costs to play a spell face down, and it won't change how much it costs to turn a face-down creature face up."
 

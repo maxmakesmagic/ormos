@@ -244,7 +244,7 @@ Common Card #9 –
 
 Art: Flames rise from a funeral pyre, twisting into a spike.
 
-KEN: This is from a common cycle with Rise from Ruin? The card is nice, but I'd be more generous with manacost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif).
+KEN: This is from a common cycle with Rise from Ruin? The card is nice, but I'd be more generous with manacost ![Red mana](/assets/mana/red.svg).
 
 MJG: I like this requiem card, too, and can see putting this into any existing burn deck. I also like it with Mogg Fanatic, a card that I can see fitting in nicely in your set.
 
@@ -263,7 +263,7 @@ Premium Rare Card –
 
 Art: A giant, wielding two axes, leads a bloodsoaked horde.
 
-KEN: Nice! That's quad strike?! This reads more like an intro pack rare to me, though. ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) 5/5 haste [Relentless Assault](https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Assault), squarely on top of [Hellkite Charger](https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellkite+Charger) (a card I designed).
+KEN: Nice! That's quad strike?! This reads more like an intro pack rare to me, though. ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) 5/5 haste [Relentless Assault](https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Assault), squarely on top of [Hellkite Charger](https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellkite+Charger) (a card I designed).
 
 MJG: BAM! This guy looks fun in an aggro deck. He might be a little tricky to get to work at six mana, but I'm sure development can get him in the right spot!
 

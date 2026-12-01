@@ -215,7 +215,7 @@ Like [Experiment One](https://web.archive.org/web/20130716000000/https://gathere
 
  
 
-Exava is one of the core elements of this deck. Not only are her stats impressive—a 4/4 creature with haste and first strike for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)—but she works so well with the rest of your deck. Haste is one of the most powerful abilities an aggressive deck can have, and Exava provides it to most of your creatures!
+Exava is one of the core elements of this deck. Not only are her stats impressive—a 4/4 creature with haste and first strike for ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Black mana](/assets/mana/black.svg)—but she works so well with the rest of your deck. Haste is one of the most powerful abilities an aggressive deck can have, and Exava provides it to most of your creatures!
 
 Even though Exava is a legend, she is so powerful in this deck that I am okay playing four. You want to draw one every game, and if your opponent doesn't kill the first one then you are probably sitting in a solid position anyway.
 

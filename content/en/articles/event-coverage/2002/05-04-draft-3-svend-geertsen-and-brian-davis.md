@@ -65,7 +65,7 @@ Svend opened a rather "blah" first pack; none of the cards were great other than
 
 Davis took a Repel and passed a Psychatog and a Second Thoughts. Davis claimed he took the Repel to keep his options open, but the Psychatog is good enough that by passing it, he almost guaranteed a fight for blue. If Svend could have peered into the future, he would have take Second Thoughts. But instead he took the more powerful 'Tog, showing a willingness to abandon white immediately.
 
-Now, not only had Davis taken a blue card first, but Mikko passed him a Shadowmage Infiltrator, opting for a mediocre green card instead for signaling purposes. So just as Svend was picking Psychatog, Davis was taking a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) creature of his own.
+Now, not only had Davis taken a blue card first, but Mikko passed him a Shadowmage Infiltrator, opting for a mediocre green card instead for signaling purposes. So just as Svend was picking Psychatog, Davis was taking a ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Blue mana](/assets/mana/blue.svg) creature of his own.
 
 Davis's draft went smoothly from there; he took Painbringer, Aven Windreader, Predict, and Dusk Imp. But Svend's dislike of white was making waves farther down.
 

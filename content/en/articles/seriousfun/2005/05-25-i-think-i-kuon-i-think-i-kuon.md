@@ -112,7 +112,7 @@ Abyss effects are wonderful in multiplayer because they get around some of the w
 
 Folks, black has an awful lot of ways to kill creatures. I'm not going to mention them all. I'm not even going to mention more than a dozen or so.
 
-And the cards that aren't black (or artifacts)? Frankly, they probably don't belong in a deck with a card that costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif). I suppose it's nice to dream, but this approach has its limits.
+And the cards that aren't black (or artifacts)? Frankly, they probably don't belong in a deck with a card that costs ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg). I suppose it's nice to dream, but this approach has its limits.
 
 So after reading this article, if you write to me to tell me I "missed" a card, I won't exactly be apologetic.
 

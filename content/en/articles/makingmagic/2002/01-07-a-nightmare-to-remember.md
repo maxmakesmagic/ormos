@@ -134,20 +134,20 @@ Early in any design process, I encourage all the members of the team to submit a
 First, was a set of white creatures:
 
 Lifeman  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)  
 Creature – Aide  
 1/1  
 Gain 4 life when Lifeman comes into play. Lose 4 life when Lifeman leaves play.
 
 Lifeknight  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 Creature – Knight  
 2/2  
 Gain 6 life when Lifeknight comes into play. Lose 6 life when Lifeknight leaves play.  
 First strike.
 
 Lifeangel  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 Creature – Angel  
 4/4  
 Gain 12 life when Lifeangel comes into play. Lose 12 life when Lifeangel leaves play.
@@ -159,20 +159,20 @@ The life creatures had a simple flavor: They brought temporary strength to their
 The next evolution requires a little info about Richard. You see, Richard is a big fan of "mirrored" spells – that is, two spells that are reflections of one another. (Examples from *Alpha* – what one could call Richard’s best set – are [White Knight](https://web.archive.org/web/20020107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight)/[Black Knight](https://web.archive.org/web/20020107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight), [Blue Elemental Blast](https://web.archive.org/web/20020107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blue+Elemental+Blast)/[Red Elemental Blast](https://web.archive.org/web/20020107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red+Elemental+Blast), [Deathgrip](https://web.archive.org/web/20020107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathgrip)/[Lifeforce](https://web.archive.org/web/20020107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifeforce), etc.) As such, Richard came up with a way to mirror this ability in black:
 
 Deathman  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)  
 Creature – Aide  
 2/2  
 Lose 4 life when Deathman comes into play. Gain 4 life when Deathman leaves play.
 
 Deathknight  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 Creature – Knight  
 3/3  
 Lose 6 life when Deathknight comes into play. Gain 6 life when Deathknight leaves play.  
 First strike.
 
 Deathangel  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 Creature – Angel  
 6/5  
 Lose 12 life when Deathangel comes into play. Gain 12 life when Deathangel leaves play.
@@ -180,13 +180,13 @@ Lose 12 life when Deathangel comes into play. Gain 12 life when Deathangel leave
 From there, Richard came up with another tweak. What if the black creatures forced your *opponent* to lose something instead of you? This thought process led to the next two cards:
 
 Strangleman  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)  
 Creature – Aide  
 1/1  
 Opponent loses 2 life when Strangleman comes into play. Opponent gains 2 life when Strangleman leaves play.
 
 Strangleknight  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 Creature – Knight  
 2/2  
 Opponent loses 3 life when Strangleknight comes into play. Opponent gains 3 life when Strangleknight leaves play.  

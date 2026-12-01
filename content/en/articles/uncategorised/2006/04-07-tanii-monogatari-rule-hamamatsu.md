@@ -226,7 +226,7 @@ A席の大澤はアジア圏のグランプリでたびたびベスト８入賞�
 
 **谷井**　「っていうか、ぼくイジられ役なので…」
 
-そんな23歳谷井のデッキはいわゆるセレズニアのコントロールで、![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)もでる構成である。おそらくタッチ黒からの《屈辱/[Mortify](https://web.archive.org/web/20060407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify)》あたりを想像なさる方が多いと思うが、実際はサイドに3本刺さっている《大牙の衆の忍び/[Okiba-Gang Shinobi](https://web.archive.org/web/20060407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi)》のみ。また、斉藤（26歳）と2枚ずつわけあうかたちでの《梅澤の十手/[Umezawa's Jitte](https://web.archive.org/web/20060407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)》投入も印象的だ。
+そんな23歳谷井のデッキはいわゆるセレズニアのコントロールで、![Black mana](/assets/mana/black.svg)もでる構成である。おそらくタッチ黒からの《屈辱/[Mortify](https://web.archive.org/web/20060407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify)》あたりを想像なさる方が多いと思うが、実際はサイドに3本刺さっている《大牙の衆の忍び/[Okiba-Gang Shinobi](https://web.archive.org/web/20060407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi)》のみ。また、斉藤（26歳）と2枚ずつわけあうかたちでの《梅澤の十手/[Umezawa's Jitte](https://web.archive.org/web/20060407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)》投入も印象的だ。
 
 **斉藤**　「心理的にすごくきいたんじゃないかと思いますよ。二箇所から十手が出てくるというわけですからね」
 
@@ -590,7 +590,7 @@ Seat AのGame１が終了するのと前後する形で、浅原がコンボパ�
 
 ここで谷井から《ロクソドンの教主/[Loxodon Hierarch](https://web.archive.org/web/20060407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch)》が光臨し、ライフは余裕の安全圏へ。しかしながら八十岡は《黒焦げ/[Char](https://web.archive.org/web/20060407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char)》をプレイして即応。一進一退の展開だ。
 
-しかしながら、次なる谷井の脅威は文字通りのフィニッシャーとなってしまった。なぜなら、それは火力の対象に取れない大型クリーチャーであり、八十岡は《神の怒り/[Wrath of God](https://web.archive.org/web/20060407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)》のプレイに必要な![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)に恵まれなかったからだ。
+しかしながら、次なる谷井の脅威は文字通りのフィニッシャーとなってしまった。なぜなら、それは火力の対象に取れない大型クリーチャーであり、八十岡は《神の怒り/[Wrath of God](https://web.archive.org/web/20060407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)》のプレイに必要な![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)に恵まれなかったからだ。
 
 《北の樹の木霊/[Kodama of the North Tree](https://web.archive.org/web/20060407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree)》が単体ですべてを制圧してしまった第1ゲーム。
 
@@ -620,7 +620,7 @@ Seat AのGame１が終了するのと前後する形で、浅原がコンボパ�
 
 もう一枚。もう一枚ドローできるではないか。
 
-そして、![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)というマナコストをもつ魔法は最後までプレイされることなく閉幕となり、チーム谷井物語は谷井自身の手によって王手をかけることとなった。
+そして、![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)![2 generic mana](/assets/mana/colorless2.svg)というマナコストをもつ魔法は最後までプレイされることなく閉幕となり、チーム谷井物語は谷井自身の手によって王手をかけることとなった。
 
 ## Sunday, April 9: 7:23 p.m. - 決勝B席:北山 雅也(Stardust Crusaders) vs. 片山 貴裕（谷井物語）
 

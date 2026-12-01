@@ -477,7 +477,7 @@ The weaker of the two free counterspells on this list, [Misdirection](https://we
 
 ![Stroke of Genius](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stroke+of+Genius)
 
-The kill card in many a combo deck, [Stroke of Genius](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stroke+of+Genius) also doubles as an instant [Braingeyser](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braingeyser). Blue hates tapping out to draw cards, so Stroke gives them an easy out—just wait until the end of your opponent's turn, and give yourself a big ol' helping of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif).
+The kill card in many a combo deck, [Stroke of Genius](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stroke+of+Genius) also doubles as an instant [Braingeyser](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braingeyser). Blue hates tapping out to draw cards, so Stroke gives them an easy out—just wait until the end of your opponent's turn, and give yourself a big ol' helping of ![X generic mana](/assets/mana/x.svg).
 
 ### 6) Fact or Fiction
 
@@ -495,7 +495,7 @@ The wishes changed the way people played tournament **Magic** by making the side
 
 ![Counterspell](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)
 
-Good old [Counterspell](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). For ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), it stops anything in the game cold, give or take [Obliterate](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate), [Urza's Rage](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage), and a couple of other uncounterables. From the very beginning, players learned that an opponent with two islands untapped meant the threat of a [Counterspell](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) loomed overhead. And this finished only fourth on the blue instants list!
+Good old [Counterspell](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). For ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg), it stops anything in the game cold, give or take [Obliterate](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate), [Urza's Rage](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage), and a couple of other uncounterables. From the very beginning, players learned that an opponent with two islands untapped meant the threat of a [Counterspell](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) loomed overhead. And this finished only fourth on the blue instants list!
 
 ### 3) Mana Drain
 

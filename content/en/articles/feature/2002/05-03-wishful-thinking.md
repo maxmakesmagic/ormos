@@ -96,7 +96,7 @@ People all over the office have been asking me questions about the Wishes for mo
 
 **Q:** Do the Wishes work just like [Ring of Ma'ruf](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ring+of+Ma%27ruf)?  
 **A:** Yes. In fact, we’re going to match up the text of [Ring of Ma'ruf](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ring+of+Ma%27ruf) up to the text of the Wishes. It will read:  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif), , Remove Ring of Ma'ruf from the game: The next time you would draw a card this turn, instead choose a card you own from outside the game and put it into your hand.
+![5 generic mana](/assets/mana/colorless5.svg), , Remove Ring of Ma'ruf from the game: The next time you would draw a card this turn, instead choose a card you own from outside the game and put it into your hand.
 
 **Q:** Why can’t I get a card from my collection if I’m playing casually in **Magic** Online?  
 **A:** At the moment, it’s not possible for us to implement such functionality. There are all kinds of tricky questions that have to be answered before we can enable that particular feature. The only cards that the computer will let you play in a game are the ones you submitted in your deck and sideboard. We are planning to upgrade **Magic** Online to allow you to get cards from your collection in casual play, but we have to prioritize our work.

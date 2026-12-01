@@ -142,7 +142,7 @@ The idea seemed really cool, but dangerous. I had come this far, though, so I th
 To add that extra oomph, I gave the creature first strike so that it would kill off creatures before most creatures could damage it. (The development team would later remove this and add the anti-reanimator drawback.) Because I wanted the Basilisk ability to matter, I chose to make the creature medium sized (either 4/4 or 5/5, I don't remember) rather than giant. The reason this is from memory is that I sent the original creature off in an email that I no longer have. So, to the best of my memory, here's the earliest version:
 
 Super Basilisk  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 Creature -- Basilisk  
 5/5  
 First strike  

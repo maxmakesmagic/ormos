@@ -152,7 +152,7 @@ Blue is traditionally the color with the most flying creatures anyway, but with 
 
 I'm not sure what happened here. We had this nice, clean cycle where every Paragon had an activated ability that (A) costs one mana and (B) wasn't really effective at targeting itself anyway.
 
-Enter Paragon of Open Graves. The activated ability is all the way up to ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), and it would matter quite a lot if it could target itself with this ability. Since it costs triple the mana of the other four, we would expect a much better ability. And it does have a better ability than the others, depending on the board state.
+Enter Paragon of Open Graves. The activated ability is all the way up to ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg), and it would matter quite a lot if it could target itself with this ability. Since it costs triple the mana of the other four, we would expect a much better ability. And it does have a better ability than the others, depending on the board state.
 
 Granting deathtouch to your other black creatures means they all become insane blockers and it makes combat an absolute nightmare for your opponent.
 

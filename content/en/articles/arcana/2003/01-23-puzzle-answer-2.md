@@ -55,9 +55,9 @@ render_recovery: []
 ---
 As expected, there were multiple answers to [Tuesday's puzzle](https://web.archive.org/web/20030123000000/https://magic.wizards.com/en/articles/archive/magic-puzzle-2003-01-21). Some are a little crazier than others. All of the solutions begin with:
 
-1.  Tap [Brushland](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brushland) and two other painlands for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif).
+1.  Tap [Brushland](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brushland) and two other painlands for ![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg).
 
-2.  Play [Living Wish](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish) and copy it with [Mirari](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari), leaving ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) in your mana pool.
+2.  Play [Living Wish](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish) and copy it with [Mirari](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari), leaving ![Green mana](/assets/mana/green.svg) in your mana pool.
 
 From there, all that changes are the Wish targets. One of the targets must be used to either fix your mana or gain you life, and the other is used to win the game. Death from mana burn must also be taken into consideration. Here are the ten viable combinations we could find.
 

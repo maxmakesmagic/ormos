@@ -223,15 +223,15 @@ The chart on page 13 explains the mana symbols, and the relationships between th
 
 ### Mana Chart
 
-**![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) Black Magic**: The black magician's power stems from the swamps and bogs. Black magic is the magic of death. The often self destructive lore of black magic is regarded by most as best left unknown. The traditional enemies of black are white and green.
+**![Black mana](/assets/mana/black.svg) Black Magic**: The black magician's power stems from the swamps and bogs. Black magic is the magic of death. The often self destructive lore of black magic is regarded by most as best left unknown. The traditional enemies of black are white and green.
 
-**![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) Blue Magic**: The blue magician taps the islands for energy. Blue magic is mental in nature. The fortes of the blue magician are artifice, illusion, and deception, as well as the elemental forces of air and water. The traditional enemies of blue are red and green.
+**![Blue mana](/assets/mana/blue.svg) Blue Magic**: The blue magician taps the islands for energy. Blue magic is mental in nature. The fortes of the blue magician are artifice, illusion, and deception, as well as the elemental forces of air and water. The traditional enemies of blue are red and green.
 
-**![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) Green Magic**: The green magician draws energy from the forest. Many magicians have been lulled into complacency by green magic's peaceful exterior, the magic of life, and have been caught unaware by the vast destructive capability of its nature. Green's traditional enemies are blue and black.
+**![Green mana](/assets/mana/green.svg) Green Magic**: The green magician draws energy from the forest. Many magicians have been lulled into complacency by green magic's peaceful exterior, the magic of life, and have been caught unaware by the vast destructive capability of its nature. Green's traditional enemies are blue and black.
 
-**![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) Red Magic**: The red magician gets power from the mountains. Red magic is a destructive magic, the magic of earth and of fire, of chaos and of war. The traditional enemies of red are blue and white.
+**![Red mana](/assets/mana/red.svg) Red Magic**: The red magician gets power from the mountains. Red magic is a destructive magic, the magic of earth and of fire, of chaos and of war. The traditional enemies of red are blue and white.
 
-**![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) White Magic**: The white magician draws energy from the plains. Spells of healing and protection are the white magician's specialty, though chivalrous war magic is not unfamiliar. White's traditional enemies are red and black.
+**![White mana](/assets/mana/white.svg) White Magic**: The white magician draws energy from the plains. Spells of healing and protection are the white magician's specialty, though chivalrous war magic is not unfamiliar. White's traditional enemies are red and black.
 
 -13-
 
@@ -239,13 +239,13 @@ Each of your lands provides one mana of the appropriate color at the beginning o
 
 Mana drawn from any source is put in your *mana pool*, which is simply the mana you have ready to use. Most of the time, you simply remember what mana you have in your pool, though you can write it down if you have a large series of spells being cast. Adding mana to your mana pool is always considered an interrupt. You lose all of the mana in your mana pool if you do not use it before a phase ends. The mana pool is also cleared when an attack begins and when an attack ends. You lose a life point for each mana lost in this manner. However, you cannot be deprived of a chance to use the mana in your pool. If a card provides more than one mana, you must draw the full amount into your pool when you use it.
 
-The cost to cast a spell, listed in the upper right-hand corner of the card, is shown in the form of a number and/or mana symbols. The mana symbols indicate the amount needed of a particular mana color, while the number indicates how much additional mana, which can be any color or no color, is also required. For example, ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) means the spell costs 2 white mana
+The cost to cast a spell, listed in the upper right-hand corner of the card, is shown in the form of a number and/or mana symbols. The mana symbols indicate the amount needed of a particular mana color, while the number indicates how much additional mana, which can be any color or no color, is also required. For example, ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) means the spell costs 2 white mana
 
 -14-
 
 plus 1 mana of any or no color. The *total cost* of a spell is the total number of mana needed to cast the spell—in this example, 3. If the cost includes an X, you can choose what number X will be by spending that much mana from your mana pool.
 
-*Example: A player casts Fireball, which costs X![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) and does X damage to one or more targets. The player spends one red mana plus three mana for X, thus doing three points of damage to the targets.*
+*Example: A player casts Fireball, which costs X![Red mana](/assets/mana/red.svg) and does X damage to one or more targets. The player spends one red mana plus three mana for X, thus doing three points of damage to the targets.*
 
 ### Spell Types
 
@@ -257,7 +257,7 @@ Some permanents have costs associated with them. In this case, the spell descrip
 
 cost. For example, *3: Do one damage to any target*, would mean that for three mana (of no particular color), you could do one damage to any target. Sometimes these effects may require you to tap the permanent as well.
 
-You cannot cast a spell or use a fast effect if a target is needed and is not available. For example, the effect ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): Destroy a black card in play cannot be used if no black cards are in play.
+You cannot cast a spell or use a fast effect if a target is needed and is not available. For example, the effect ![White mana](/assets/mana/white.svg): Destroy a black card in play cannot be used if no black cards are in play.
 
 The term "you" on a spell always means the person currently controlling the spell. The controller is usually the person who cast the spell, but this occasionally can change through a card effect. If a spell has a cost associated with it, only the controller of the spell can pay that cost.
 
@@ -413,7 +413,7 @@ does not have this ability until it is successfully summoned. If, for example, y
 
 **First Strike**: Creatures with *first strike* have the ability to hit their blockers, or the creatures they are attacking, before being damaged themselves. During the dealing damage phase of an attack, first strikers deal their damage first, simultaneously. Afterwards, surviving creatures without first strike deal their damage.
 
-**Mana Enhanced Power/Toughness**: You may be able to increase the power or toughness of some creatures by spending mana. This enhancement lasts until the end of the turn. You may spend as much mana of the appropriate type as you like to increase the creature's characteristic. For example, if a creature's characteristics are listed as "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): +1/+0", you could increase the creature's power by 1 for each added black mana, but you could not increase its toughness.
+**Mana Enhanced Power/Toughness**: You may be able to increase the power or toughness of some creatures by spending mana. This enhancement lasts until the end of the turn. You may spend as much mana of the appropriate type as you like to increase the creature's characteristic. For example, if a creature's characteristics are listed as "![Black mana](/assets/mana/black.svg): +1/+0", you could increase the creature's power by 1 for each added black mana, but you could not increase its toughness.
 
 ### Timing
 

@@ -270,11 +270,11 @@ If you pay 11 life to the Minion, you will lose the game from having zero life. 
 
 **A:** This is true. Doing it like this will cause your Sprite to end up dead from the Last Laugh damage before the counters are put on it. The counter is removed from the Spike when you activate the ability, and isn't put on the targeted creature until it resolves. The best way to move the counters is to move one, let it resolve, then move the others, that way the Sprite will survive.
 
-**Q:** I have **[Spirit Cairn](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Cairn)** in play and four Plains. I pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) to cycle **[Akroma's Blessing](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Blessing)**; can I pay the other 3 mana to put three 1/1 Spirit tokens into play? Or is this ability limited to only one Spirit per card cycled?
+**Q:** I have **[Spirit Cairn](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Cairn)** in play and four Plains. I pay ![White mana](/assets/mana/white.svg) to cycle **[Akroma's Blessing](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Blessing)**; can I pay the other 3 mana to put three 1/1 Spirit tokens into play? Or is this ability limited to only one Spirit per card cycled?
 
 --Alan Hernandez, Mexico City
 
-**A:** You can only pay once for each card cycled. Spirit Cairn's ability is triggered, and when the ability resolves, it asks if you want to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif). You are only asked once, you can't pay more.
+**A:** You can only pay once for each card cycled. Spirit Cairn's ability is triggered, and when the ability resolves, it asks if you want to pay ![White mana](/assets/mana/white.svg). You are only asked once, you can't pay more.
 
 **Q:** If my opponent has a **[Compost](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compost)** (or two) in play and I cast **[Duress](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)** or **[Cabal Therapy](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)**, does he/she draw the cards before Duress resolves? At what point does a card go to the graveyard in the spell resolution process?
 

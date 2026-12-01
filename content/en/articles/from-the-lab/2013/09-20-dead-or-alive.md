@@ -349,7 +349,7 @@ During his upkeep, Ash sacrificed one [Hell's Caretaker](https://web.archive.org
 
 Well folks, it looks like tonight's winner is Morty! Come on down here, Morty, and let's see what you've won. Voice-Over Guy, take it away.
 
-**Voice-Over Guy**: And tonight's prize is... A new bow! With this fine shortbow from Nylea, you can gain life, add counters, and even mow down blockers like a Gorgon! With four unique settings to choose from, you'll be prepared for nearly any situation. Nylea! From the makers of *Theros*. Retail value: ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)!
+**Voice-Over Guy**: And tonight's prize is... A new bow! With this fine shortbow from Nylea, you can gain life, add counters, and even mow down blockers like a Gorgon! With four unique settings to choose from, you'll be prepared for nearly any situation. Nylea! From the makers of *Theros*. Retail value: ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)!
 
 ![](http://media.wizards.com/images/magic/daily/ftl/ftl266_winnerwinnerchickendinner.jpg)
 

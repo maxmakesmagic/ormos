@@ -155,7 +155,7 @@ The Aura cycle showed up in Limited and got a little bit of attention. It would 
 
   
 
-This rare cycle was all sorceries that had the added ability that you could pay an extra ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) to be able to cast them at any time an instant could be cast. Note that this didn't change them into instants (Getting the rules to pull this off would be complicated.) but rather allowed them to be cast when an instant could normally be played.
+This rare cycle was all sorceries that had the added ability that you could pay an extra ![2 generic mana](/assets/mana/colorless2.svg) to be able to cast them at any time an instant could be cast. Note that this didn't change them into instants (Getting the rules to pull this off would be complicated.) but rather allowed them to be cast when an instant could normally be played.
 
 Instead of punishing you for playing these as "instants," this cycle chose to require an additional cost. This is better than the *Mirage* cycle, but doesn't do much to encourage you to play them on your turn, especially if you have the mana. In addition, we broke up the mana cost 3/2 so three of them have two colored mana in their cost and two have only one. Looking the cards over, I'm pretty sure [Ghitu Fire](https://web.archive.org/web/20140310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghitu+Fire) was the culprit that kept all of them from having two colored mana in their cost.
 
@@ -202,7 +202,7 @@ I originally turned "flow" down but Aaron convinced me that we should at least p
 
 ![](https://i.ormos.uk/f9/9d/f99dc766e4cf936fa25d9de0c2933df0f1ab3d93f54fa8d39568142a32d8a38e.jpg)  
 
-Nine cards had [scry in *Fifth Dawn*](https://web.archive.org/web/20140310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=cn+amp;output=spoileramp;method=visualamp;action=advancedamp;set=%5B%22Fifth%20Dawn%22%5Damp;text=%5Bscry%5D). All of them used scry 2, but we chose to write it out because it was clear that there was potential for different scry numbers in the future. With one exception ([Eyes of the Watcher](https://web.archive.org/web/20140310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyes+of+the+Watcher), which was an enchantment that allowed you to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to scry 2 whenever you played an instant or sorcery), all of the cards in the set were instants or sorceries and the scrying was always a rider on a basic effect.
+Nine cards had [scry in *Fifth Dawn*](https://web.archive.org/web/20140310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=cn+amp;output=spoileramp;method=visualamp;action=advancedamp;set=%5B%22Fifth%20Dawn%22%5Damp;text=%5Bscry%5D). All of them used scry 2, but we chose to write it out because it was clear that there was potential for different scry numbers in the future. With one exception ([Eyes of the Watcher](https://web.archive.org/web/20140310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyes+of+the+Watcher), which was an enchantment that allowed you to pay ![1 generic mana](/assets/mana/colorless1.svg) to scry 2 whenever you played an instant or sorcery), all of the cards in the set were instants or sorceries and the scrying was always a rider on a basic effect.
 
 Three years later, while leading the design for *Future Sight*, I made use of scry for a second time.
 
